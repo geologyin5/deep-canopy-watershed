@@ -48,7 +48,8 @@ def parse_payload(payload):
         if valid is not None:out[valid[0]]=valid[1]
     return out
 
-def load_archive(path=CSV_PATH):
+def load_archive(path=None):
+    path = CSV_PATH if path is None else path
     if not path.exists():return {}
     out={}
     with path.open(newline="",encoding="utf-8") as f:

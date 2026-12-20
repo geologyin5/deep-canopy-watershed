@@ -6,7 +6,7 @@ An open-source, research-first platform for exploring rainfall, hydrology, field
 
 ## Status
 
-**Foundation / pre-validation.** This repository includes a public observatory interface and a reproducible rainfall collector. It **does not yet contain a validated water-quality risk model**, monitoring-station archive or calibrated watershed CDR results. Empty charts and unavailable indicators are intentionally labeled as such.
+**Pilot / pre-validation.** The regional boundary, surface-water station inventory and initial 2023 source results have been retrieved from USGS and EPA. No validated water-quality risk model or calibrated watershed CDR exists.
 
 ## What is implemented
 
@@ -34,7 +34,7 @@ To start collection without editing code: open **Actions → Watershed rainfall 
 
 ## Research guardrails
 
-1. **Watershed boundary:** the current coordinate is a *pilot sampling point* near the Clear Creek/Clear Lake corridor, **not a watershed mean** or a delineated watershed polygon. Basin-wide claims await a verified boundary and appropriate spatial aggregation.
+1. **Watershed boundary:** the rainfall coordinate remains a *pilot sampling point* near Clear Creek/Clear Lake, **not a watershed mean**. The water-quality explorer uses the broader USGS HUC10 1204020401, not the precise H-GAC plan boundary. Basin-wide claims await a verified boundary and appropriate spatial aggregation.
 2. **Water quality:** bacteria, oxygen and nutrients require actual station data. Satellite reflectance cannot directly measure bacteria. No fabricated readings.
 3. **CDR:** spectral condition and proportional reference retention must be evaluated with explicit vegetation masks, observation thresholds, baseline sensitivity and field-independent validation. It is not interchangeable with ecosystem health.
 4. **Attribution:** precipitation is gridded reanalysis. Dates are UTC for this provisional daily archive; users should not directly compare with station local dates without adjustment.
@@ -42,8 +42,8 @@ To start collection without editing code: open **Actions → Watershed rainfall 
 
 ## Planned phases
 
-- Verify a Clear Creek watershed polygon and monitoring-station identifiers with authoritative source data.
-- Import quality-assured H-GAC/TCEQ/USGS measurements with parameter codes, units, QA flags and collection dates.
+- Obtain the precise H-GAC plan polygon for a separate spatial mask; the broader USGS HUC10 boundary is already integrated.
+- Expand EPA source-record archive and independently compare with H-GAC quality-assured datasets before research-grade analysis.
 - Build satellite-derived riparian vegetation trajectories and test CDR sensitivity against conventional indices.
 - Evaluate time-lagged relationships with rainfall and station observations using held-out years or stations, uncertainty intervals and confounder controls.
 - Add downloadable geospatial results, data provenance and a cross-watershed replication protocol for Amazon field sites.
@@ -53,3 +53,16 @@ To start collection without editing code: open **Actions → Watershed rainfall 
 Rainfall: [Open-Meteo Historical Weather API](https://open-meteo.com/en/docs/historical-weather-api) for ERA5-based historical estimates. Check provider terms and attribution when redistributing outputs. The project is not a government monitoring service, forecast or public safety alert.
 
 Code: MIT licensed. © DeepCanopy Studio.
+
+## Regional geographic explorer and historical water-quality archive
+
+- USGS Watershed Boundary Dataset HUC10 **1204020401**, Clear Creek–Frontal Galveston Bay (771.2 km² in the retrieved WBD record): [official layer](https://hydro-wfs.nationalmap.gov/arcgis/rest/services/wbd/MapServer/5). This is broader than the [H-GAC plan area](https://www.h-gac.com/watershed-based-plans/clear-creek).
+- EPA [Water Quality Portal](https://waterqualitydata.epa.gov/webservices_documentation/): discover STORET stations in a WBD bounding box, retain surface-water locations inside the polygon, and independently match TCEQMAIN station identifiers listed in the [H-GAC modeling QAPP](https://www.h-gac.com/getmedia/01fd87da-ac5d-41fc-b12d-9f0c0b5b67bc/Clear-Creek-Modeling-QAPP).
+- Initial live pilot: 263 regional locations, 15 matched priority stations, 1,001 source records from 2023. Counts can change as sources are revised.
+- Original annual CSV columns, including activity IDs, media, methods, status, qualifiers, detection conditions and units, are retained without imputing missing values or deduplicating possible replicates. The explorer groups by characteristic/fraction/unit but makes no safety or compliance determinations.
+- Geographic coordinates use provider values (datum metadata retained; no transformation applied). The regional inventory is not a verified complete plan station list.
+- Annual archive begins at 2000; the weekly collector refreshes the current and prior year and backfills two missing historical years (configurable 0–5). A retrieved year is a successful query, not a guarantee of complete records. Older revisions require explicit reruns.
+- `data/watersheds/clear-creek/manifest.json` records versioned query URLs, station scope, retrieval times, SHA-256 and record counts. The full annual CSV can be downloaded independently of the website.
+- For quality-assured data and local management context consult [H-GAC surface water monitoring data](https://www.h-gac.com/clean-rivers-program/data/surface-water-monitoring-data). WQP data are source observations, not a substitute for project-specific QA. The pilot uses STORET only; USGS flow data and newer WQX profiles are future integrations.
+- Run `python -m scripts.collect_watershed --year 2023` for a single-year refresh, or `python -m scripts.collect_watershed --backfill-years 2` for ongoing collection. Config lives in `config/clear-creek.json`; different watershed IDs use separate archive directories. The current frontend is explicitly Clear Creek.
+- When Pages is enabled in repository Settings → Pages → GitHub Actions, the publication workflow rebuilds after successful collection. The archive workflows share a write concurrency group.

@@ -1,0 +1,84 @@
+{
+  "watershed": "clear-creek",
+  "radii_m": [
+    1000,
+    500
+  ],
+  "riparian_distance_m": 300,
+  "min_land_samples": 8,
+  "min_field_dates": 1,
+  "min_correlation_stations": 5,
+  "minimum_train_rows": 30,
+  "minimum_test_rows": 10,
+  "minimum_train_years": 3,
+  "minimum_stations": 5,
+  "outcomes": [
+    {
+      "id": "oxygen",
+      "name": "Dissolved oxygen",
+      "characteristic": "Oxygen",
+      "fraction": "Dissolved",
+      "unit": "mg/L"
+    },
+    {
+      "id": "temperature",
+      "name": "Water temperature (source sample temperature)",
+      "characteristic": "Temperature, sample",
+      "fraction": "",
+      "unit": "deg C"
+    },
+    {
+      "id": "conductance",
+      "name": "Specific conductance",
+      "characteristic": "Specific conductance",
+      "fraction": "",
+      "unit": "uS/cm"
+    },
+    {
+      "id": "solids",
+      "name": "Total suspended solids",
+      "characteristic": "Total suspended solids",
+      "fraction": "",
+      "unit": "mg/L"
+    },
+    {
+      "id": "phosphorus",
+      "name": "Total phosphorus",
+      "characteristic": "Phosphorus",
+      "fraction": "Total",
+      "unit": "mg/L"
+    },
+    {
+      "id": "nitrogen",
+      "name": "Total nitrogen",
+      "characteristic": "Nitrogen",
+      "fraction": "Total",
+      "unit": "mg/L"
+    },
+    {
+      "id": "nitrate",
+      "name": "Total nitrate",
+      "characteristic": "Nitrate",
+      "fraction": "Total",
+      "unit": "mg/L"
+    },
+    {
+      "id": "ecoli_mpn",
+      "name": "E. coli (MPN)",
+      "characteristic": "Escherichia coli",
+      "fraction": "",
+      "unit": "MPN/100mL"
+    },
+    {
+      "id": "ecoli_count",
+      "name": "E. coli (count)",
+      "characteristic": "Escherichia coli",
+      "fraction": "",
+      "unit": "#/100mL"
+    }
+  ],
+  "min_observed_fraction": 0.5,
+  "min_cdr_land_fraction": 0.5,
+  "min_model_field_dates": 2,
+  "spatial_block_m": 5000
+}

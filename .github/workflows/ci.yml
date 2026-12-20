@@ -18,10 +18,10 @@ jobs:
           node-version: '22'
       - run: pip install -r requirements-satellite.txt
       - run: python -m unittest discover -s tests -v
-      - run: node --check assets/watershed.js && node --check assets/rainfall.js && node --check assets/analysis.js && node --check assets/satellite.js && node --check assets/validation.js && node --check assets/reference.js && node --check assets/cdr-map.js && node --check assets/landscape.js && node --check assets/experiments.js
+      - run: node --check assets/watershed.js && node --check assets/rainfall.js && node --check assets/analysis.js && node --check assets/satellite.js && node --check assets/validation.js && node --check assets/reference.js && node --check assets/cdr-map.js && node --check assets/landscape.js && node --check assets/experiments.js && node --check assets/portal.js && node --check assets/navigation.js
       - run: python -m scripts.build_validation --output /tmp/watershed-validation
       - run: python -m scripts.reference_study --output /tmp/watershed-reference
       - run: python -m scripts.cdr_maps --output /tmp/watershed-cdr-map
       - run: python -m scripts.landscape_research --output /tmp/watershed-landscape
       - run: python -m scripts.disturbance_research --output /tmp/watershed-experiments
-      - run: node --test tests/test_analysis.js tests/test_validation.js tests/test_cdr_map.js
+      - run: node --test tests/test_*.js

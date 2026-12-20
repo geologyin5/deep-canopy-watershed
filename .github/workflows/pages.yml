@@ -4,7 +4,7 @@ on:
     branches: [main]
   workflow_dispatch:
   workflow_run:
-    workflows: ["Watershed rainfall archive", "Watershed station and water-quality archive", "Watershed hydrology and regional rainfall"]
+    workflows: ["Watershed rainfall archive", "Watershed station and water-quality archive", "Watershed hydrology and regional rainfall", "Watershed satellite archive"]
     types: [completed]
     branches: [main]
 permissions:

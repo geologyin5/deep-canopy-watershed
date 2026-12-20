@@ -1,0 +1,15 @@
+{
+  "watershed": "clear-creek",
+  "epsg": 32615,
+  "spacing_m": 120,
+  "first_year": 1984,
+  "baseline_start": 1990,
+  "baseline_end": 2013,
+  "minimum_baseline_years": 12,
+  "baseline_ndvi_min": 0.3,
+  "weights": [0.6, 0.4],
+  "riparian_buffers_m": [100, 300],
+  "max_scenes": 4,
+  "stac": "https://planetarycomputer.microsoft.com/api/stac/v1/search",
+  "flowlines": "https://hydro.nationalmap.gov/arcgis/rest/services/NHDPlus_HR/MapServer/3/query"
+}

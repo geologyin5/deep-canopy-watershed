@@ -40,10 +40,10 @@ function render(){
  }
  const corr=good.length>=report.config.min_correlation_stations?rho(good.map(r=>r[key]),good.map(r=>r.value)):null;
  $("v-correlation").textContent=finite(corr)?"Descriptive Spearman ρ = "+fmt(corr,3)+" (n="+good.length+" stations). No p-value or independence assumption.":"Spearman correlation withheld: insufficient stations or constant values.";
- $("v-message").textContent=key==="cdr"&&!good.length?"CDR unavailable for this selection: baseline or local pixel eligibility is insufficient.":good.length?"Exploratory only. Spatial association is not causation; same quarter does not mean same sampling day.":"No eligible satellite-field pairs for this selection.";
+ $("v-message").textContent=key.startsWith("cdr")&&!good.length?"CDR unavailable for this selection: baseline or local pixel eligibility is insufficient.":good.length?"Exploratory only. Spatial association is not causation; same quarter does not mean same sampling day.":"No eligible satellite-field pairs for this selection.";
  plot(rows,key,o.unit,report.stations);
- const table=$("v-table");table.replaceChildren();
- for(const r of rows){const tr=make("tr");for(const v of [r.station,fmt(r.value)+" "+o.unit,r.field_days,fmt(r.ndvi),fmt(r.nbr),fmt(r.cdr),r.land_n+"/"+r.zone_n,finite(r.observed_fraction)?fmt(100*r.observed_fraction,1)+"%":"—"])tr.append(make("td",v));table.append(tr);}
+ const table=$("v-table");table.replaceChildren();const cdrKey=key.startsWith("cdr")?key:"cdr";$("v-cdr-heading").textContent="CDR · "+(cdrKey==="cdr"?"1990–2013":cdrKey.replace("cdr_ref_","").replace("_","–"));
+ for(const r of rows){const tr=make("tr");for(const v of [r.station,fmt(r.value)+" "+o.unit,r.field_days,fmt(r.ndvi),fmt(r.nbr),fmt(r[cdrKey]),r.land_n+"/"+r.zone_n,finite(r.observed_fraction)?fmt(100*r.observed_fraction,1)+"%":"—"])tr.append(make("td",v));table.append(tr);}
  if(map&&layers){layers.clearLayers();const bounds=[];for(const r of rows){const s=report.stations[r.station],ll=[s.lat,s.lon];bounds.push(ll);
   const color=finite(r[key])?"#267065":"#9aa5a0";
   L.circle(ll,{radius,color,fillOpacity:.12,weight:1}).addTo(layers);
@@ -52,7 +52,7 @@ function render(){
  }if(bounds.length)map.fitBounds(bounds,{padding:[30,30],maxZoom:13});}
  const models=report.models.filter(x=>x.outcome===o.id&&x.media===m&&x.radius_m===radius);
  const results=[];
- for(const v of models){const split=v.split==="time"?"Newest year":"Spatial blocks",label=v.comparison==="cdr_increment"?"CDR increment":"Spectral";
+ for(const v of models){const split=v.split==="time"?"Newest year":"Spatial blocks",label=v.comparison==="cdr_increment"?"CDR "+(v.reference==="baseline"?"1990–2013":v.reference?.replace("ref_","").replace("_","–")||"reference"):"Spectral";
   if(v.status==="held_out_evaluation"){for(const [name,e] of Object.entries(v.models))results.push([split,label,name,v.train_rows,v.test_rows,fmt(e.mae),fmt(e.rmse),"Evaluated"]);}
   else results.push([split,label,"—",v.train_rows??0,v.test_rows??0,"—","—",v.status.replaceAll("_"," ")]);
  }

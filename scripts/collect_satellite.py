@@ -14,8 +14,7 @@ import rasterio
 import fsspec
 from rasterio.features import rasterize
 from rasterio.transform import from_origin
-from rasterio.vrt import WarpedVRT
-from rasterio.enums import Resampling
+from rasterio.windows import Window
 from shapely.geometry import shape, mapping, box
 from shapely.ops import transform, unary_union
 from pyproj import Transformer
@@ -95,6 +94,22 @@ def indices(red,nir,swir,qa,sat):
     water=np.where(((qa & 63)==0)&(sat==0)&(red>0),(qa&128)!=0,np.nan).astype("float32")
     return ndvi,nbr,water
 
+def sample_native(src,cfg,a,mask):
+    """Select the native pixel containing each target grid center, without overviews."""
+    row,col=np.nonzero(mask)
+    x,y=a*(col+0.5,row+0.5)
+    tx,ty=Transformer.from_crs(cfg["epsg"],src.crs,always_xy=True).transform(x,y)
+    c,r=(~src.transform)*(np.asarray(tx),np.asarray(ty))
+    c,r=np.floor(c).astype(int),np.floor(r).astype(int)
+    inside=(r>=0)&(r<src.height)&(c>=0)&(c<src.width)
+    result=np.zeros(mask.shape,dtype=src.dtypes[0])
+    if not inside.any(): return result
+    r,c=r[inside],c[inside]
+    r0,c0=int(r.min()),int(c.min())
+    data=src.read(1,window=Window(c0,r0,int(c.max())-c0+1,int(r.max())-r0+1),masked=False)
+    result[row[inside],col[inside]]=data[r-r0,c-c0]
+    return result
+
 def read_scene(item,cfg,a,mask):
     tokens={}
     out=[]
@@ -112,8 +127,7 @@ def read_scene(item,cfg,a,mask):
             if os.environ.get("SSL_CERT_FILE"): env["GDAL_HTTP_CAINFO"]=os.environ["SSL_CERT_FILE"]
             with rasterio.Env(**env):
                 with rasterio.open(href+"?"+tokens[token_key],opener=fs.open) as src:
-                    with WarpedVRT(src,crs=f"EPSG:{cfg['epsg']}",transform=a,width=mask.shape[1],height=mask.shape[0],resampling=Resampling.nearest,nodata=0) as vrt:
-                        out.append(vrt.read(1))
+                    out.append(sample_native(src,cfg,a,mask))
         except Exception:
             raise RuntimeError(f"Unable to read {key} for {item['id']} (signed URL withheld)") from None
     values=indices(*out)
@@ -204,7 +218,7 @@ def main():
             buf=io.BytesIO(); np.savez_compressed(buf,ndvi=ndvi,nbr=nbr,water=water,valid_count=count,water_count=n,**zones)
             with tempfile.NamedTemporaryFile(dir=root,delete=False) as f: f.write(buf.getvalue()); tmp=f.name
             os.replace(tmp,archive)
-            entry.update({"status":"sampled","archive":archive.name,"sha256":digest(archive),"summary":{z:{k:avg(v,m) for k,v in {"ndvi":ndvi,"nbr":nbr,"water":water}.items()} for z,m in zones.items()}})
+            entry.update({"status":"sampled" if np.isfinite(ndvi).any() else "no_valid_samples","archive":archive.name,"sha256":digest(archive),"summary":{z:{k:avg(v,m) for k,v in {"ndvi":ndvi,"nbr":nbr,"water":water}.items()} for z,m in zones.items()}})
         else: entry["status"]="no_eligible_scenes"
         manifest["periods"][period]=entry
         json_write(mf,manifest)

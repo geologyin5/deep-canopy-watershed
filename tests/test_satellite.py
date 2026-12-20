@@ -1,7 +1,9 @@
 import unittest
 import numpy as np
 from shapely.geometry import box
-from scripts.collect_satellite import indices,resistance,grid,period_bounds,choose
+from scripts.collect_satellite import indices,resistance,grid,period_bounds,choose,sample_native
+from rasterio.io import MemoryFile
+from rasterio.transform import from_origin
 
 class SatelliteTests(unittest.TestCase):
     def test_qa(self):
@@ -20,6 +22,14 @@ class SatelliteTests(unittest.TestCase):
     def test_grid(self):
         _,_,_,a,m=grid({"epsg":32615,"spacing_m":120},box(-95.3,29.5,-95.28,29.52))
         self.assertEqual(a.a,120);self.assertGreater(m.sum(),0)
+    def test_native_qa_zero_preserved(self):
+        a=from_origin(100,200,30,30)
+        v=np.array([[0,1],[64,0]],dtype="uint16")
+        with MemoryFile() as mem:
+            with mem.open(driver="GTiff",height=2,width=2,count=1,dtype="uint16",crs="EPSG:32615",transform=a) as ds:
+                ds.write(v,1)
+                actual=sample_native(ds,{"epsg":32615},a,np.ones((2,2),dtype=bool))
+        np.testing.assert_array_equal(actual,v)
     def test_period(self):
         self.assertEqual(period_bounds(2024,1)[1],"2024-03-31T23:59:59Z")
     def test_select(self):

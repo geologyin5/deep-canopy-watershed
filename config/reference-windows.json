@@ -1,0 +1,14 @@
+{
+  "watershed": "clear-creek",
+  "source": "https://github.com/geologyin5/deep-canopy-observatory/blob/cd0cc2cab8812849f2f7c97c1579287fbe096bc9/data/cdr/region/reference-study.json",
+  "source_method_id": "e9446b9f4f95b0ba",
+  "source_version": "90f894c8b4c32938",
+  "evaluation_first_year": 2014,
+  "primary": "baseline",
+  "windows": [
+    {"id":"ref_1990_1994","start":1990,"end":1994,"min_obs":4},
+    {"id":"ref_1990_1999","start":1990,"end":1999,"min_obs":6},
+    {"id":"ref_1990_2004","start":1990,"end":2004,"min_obs":10},
+    {"id":"baseline","start":1990,"end":2013,"min_obs":15}
+  ]
+}

@@ -9,7 +9,7 @@ from collections import defaultdict, Counter
 from pathlib import Path
 import numpy as np
 from pyproj import Transformer
-from scripts.collect_satellite import resistance
+from scripts.reference_study import reference_config, season_references, target_resistance
 
 ROOT = Path(__file__).resolve().parents[1]
 def sha(path):
@@ -179,28 +179,35 @@ def build(root, cfg):
         fields.extend(rows); audit.update(counts); source[year]=e["sha256"]
     c=sm["config"]; grid=sm["grid"]; a,b,x0,d,e,y0=grid["transform"]
     jj,ii=np.indices(grid["shape"]); x=a*(ii+.5)+b*(jj+.5)+x0; y=d*(ii+.5)+e*(jj+.5)+y0
-    rows=[]; local={}; satellite_sources={}
+    rows=[]; local={}; satellite_sources={}; ref_cfg=reference_config(root); reference_cache={}
     for p in sorted({r["quarter"] for r in fields}):
         entry=entries[p]
         with np.load(verified(s,entry["archive"],entry["sha256"]),allow_pickle=False) as data:
             arrays={k:data[k] for k in ["ndvi","nbr","water","all",f"within_{cfg['riparian_distance_m']}m"]}
         if any(v.shape!=tuple(grid["shape"]) for v in arrays.values()):raise ValueError("Satellite grid size mismatch")
         satellite_sources[p]=entry["sha256"]
-        # CDR only post-baseline; reference cannot incorporate test-year targets.
-        if int(p[:4])>c["baseline_end"]:
-            refs=[(q,ent) for q,ent in sorted(entries.items()) if q[-1]==p[-1] and c["baseline_start"]<=int(q[:4])<=c["baseline_end"]]
-            if len(refs)>=c["minimum_baseline_years"]:
-                bn,bs=[],[]
-                for q,ent in refs:
-                    with np.load(verified(s,ent["archive"],ent["sha256"]),allow_pickle=False) as z:
-                        bn.append(z["ndvi"]); bs.append(z["nbr"])
-                    satellite_sources[q]=ent["sha256"]
-                arrays["cdr"]=resistance(arrays["ndvi"],arrays["nbr"],np.array(bn),np.array(bs),c["weights"],c["minimum_baseline_years"],c["baseline_ndvi_min"])
+        # All four Amazon-date windows use identical common target support.
+        common={}
+        if int(p[:4])>=ref_cfg["evaluation_first_year"]:
+            season=int(p[-1])
+            if season not in reference_cache:
+                reference_cache[season]=season_references(s,sm,ref_cfg,season)
+            refs,readiness,hashes=reference_cache[season]
+            satellite_sources.update(hashes)
+            _,common=target_resistance(arrays,refs,ref_cfg,c["weights"])
+            if ref_cfg["primary"] in common:arrays["cdr"]=common[ref_cfg["primary"]]
         for sid in sorted({r["station"] for r in fields if r["quarter"]==p}):
             st=stations[sid]; distance=(x-st["x"])**2+(y-st["y"])**2
             for radius in cfg["radii_m"]:
                 zone=arrays["all"] & arrays[f"within_{cfg['riparian_distance_m']}m"] & (distance<=radius**2)
-                local[sid,p,radius]=local_stats(arrays,zone,cfg["min_land_samples"],cfg["min_observed_fraction"],cfg["min_cdr_land_fraction"])
+                stats=local_stats(arrays,zone,cfg["min_land_samples"],cfg["min_observed_fraction"],cfg["min_cdr_land_fraction"])
+                for win in ref_cfg["windows"]:
+                    if win["id"]==ref_cfg["primary"]:continue
+                    key="cdr_"+win["id"];stats[key]=None
+                    if stats["cdr"] is not None:
+                        alt=local_stats({**arrays,"cdr":common[win["id"]]},zone,cfg["min_land_samples"],cfg["min_observed_fraction"],cfg["min_cdr_land_fraction"])
+                        stats[key]=alt["cdr"]
+                local[sid,p,radius]=stats
     for f in fields:
         if f["field_days"]<cfg["min_field_dates"]:continue
         for radius in cfg["radii_m"]:
@@ -209,14 +216,18 @@ def build(root, cfg):
     for r in rows: grouped[r["outcome"],r["media"],r["radius_m"]].append(r)
     models=[]
     for (o,m,radius),rr in sorted(grouped.items()):
-        for use_cdr in [False,True]:
-            for split in ["time","space"]:
-                models.append({"outcome":o,"media":m,"radius_m":radius,"comparison":"cdr_increment" if use_cdr else "spectral",**holdout(rr,cfg,use_cdr,stations,split)})
+        for split in ["time","space"]:
+            models.append({"outcome":o,"media":m,"radius_m":radius,"comparison":"spectral",**holdout(rr,cfg,False,stations,split)})
+            keys=["cdr" if w["id"]==ref_cfg["primary"] else "cdr_"+w["id"] for w in ref_cfg["windows"]]
+            complete=[r for r in rr if all(r[k] is not None for k in keys)]
+            for win,key in zip(ref_cfg["windows"],keys):
+                alt=[{**r,"cdr":r[key]} for r in complete]
+                models.append({"outcome":o,"media":m,"radius_m":radius,"comparison":"cdr_increment","reference":win["id"],**holdout(alt,cfg,True,stations,split)})
     return {"status":"ready" if rows else "waiting_for_overlap","config":cfg,"outcomes":cfg["outcomes"],
             "stations":stations,"rows":rows,"models":models,"screening":dict(audit),
             "sources":{"field_year_sha256":source,"satellite_period_sha256":satellite_sources,
                        "station_sha256":sha(w/"stations.geojson"),"boundary_sha256":sha(w/"boundary.geojson")},
-            "baseline":{"start":c["baseline_start"],"end":c["baseline_end"],"minimum_years":c["minimum_baseline_years"],"weights":c["weights"]}}
+            "reference_study":ref_cfg,"baseline":{"start":1990,"end":2013,"minimum_years":15,"weights":c["weights"],"support":"common_four_windows"}}
 
 def main():
     p=argparse.ArgumentParser();p.add_argument("--output",type=Path,required=True);p.add_argument("--config",type=Path,default=ROOT/"config/validation.json")

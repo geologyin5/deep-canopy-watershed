@@ -39,6 +39,7 @@ jobs:
           python -m scripts.reference_study --output _site/data/reference/clear-creek
           python -m scripts.cdr_maps --output _site/data/cdr-map/clear-creek
           python -m scripts.landscape_research --output _site/data/landscape/clear-creek
+          python -m scripts.disturbance_research --output _site/data/experiments/clear-creek
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

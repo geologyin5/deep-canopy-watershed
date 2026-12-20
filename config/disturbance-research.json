@@ -1,0 +1,18 @@
+{
+  "watershed":"clear-creek",
+  "landscape_config":"config/landscape-research.json",
+  "reference":"baseline",
+  "evaluation_first_year":2014,
+  "decline_threshold":0.10,
+  "rebound_tolerance":0.03,
+  "history_years":4,
+  "holdout_first_year":2022,
+  "spatial_block_samples":20,
+  "holdout_column_stride":5,
+  "minimum_train_years":3,
+  "minimum_test_years":2,
+  "minimum_blocks":5,
+  "minimum_rows":500,
+  "ridge_penalty":1.0,
+  "display_block_samples":5
+}

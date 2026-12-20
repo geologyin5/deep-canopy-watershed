@@ -1,0 +1,13 @@
+{
+  "id": "clear-creek",
+  "name": "Clear Creek–Frontal Galveston Bay",
+  "huc10": "1204020401",
+  "boundary_url": "https://hydro-wfs.nationalmap.gov/arcgis/rest/services/wbd/MapServer/5",
+  "boundary_scope": "USGS WBD HUC10 regional hydrologic unit; not identical to the H-GAC Clear Creek Watershed Protection Plan boundary",
+  "plan_url": "https://www.h-gac.com/watershed-based-plans/clear-creek",
+  "station_reference_url": "https://www.h-gac.com/getmedia/01fd87da-ac5d-41fc-b12d-9f0c0b5b67bc/Clear-Creek-Modeling-QAPP",
+  "wqp_base": "https://waterqualitydata.epa.gov/data",
+  "provider": "STORET",
+  "start_year": 2000,
+  "priority_station_ids": ["TCEQMAIN-11446","TCEQMAIN-16573","TCEQMAIN-16576","TCEQMAIN-16611","TCEQMAIN-16493","TCEQMAIN-16475","TCEQMAIN-18591","TCEQMAIN-11450","TCEQMAIN-11452","TCEQMAIN-20010","TCEQMAIN-16677","TCEQMAIN-16473","TCEQMAIN-17914","TCEQMAIN-17068","TCEQMAIN-21925"]
+}

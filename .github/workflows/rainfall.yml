@@ -11,7 +11,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: watershed-rainfall
+  group: watershed-archive-writes
   cancel-in-progress: false
 jobs:
   archive:

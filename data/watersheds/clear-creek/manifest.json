@@ -1,0 +1,1547 @@
+{
+  "years": {
+    "2023": {
+      "file": "results/2023.csv",
+      "records": 1001,
+      "sha256": "34f3cfbda8fc07534512cd22e348587b01fd27f8fd5beb6835a54d0974127c2b",
+      "request": "https://waterqualitydata.epa.gov/data/Result/search?mimeType=csv&providers=STORET&siteid=TCEQMAIN-11446%3BTCEQMAIN-11450%3BTCEQMAIN-11452%3BTCEQMAIN-16473%3BTCEQMAIN-16475%3BTCEQMAIN-16493%3BTCEQMAIN-16573%3BTCEQMAIN-16576%3BTCEQMAIN-16611%3BTCEQMAIN-16677%3BTCEQMAIN-17068%3BTCEQMAIN-17914%3BTCEQMAIN-18591%3BTCEQMAIN-20010%3BTCEQMAIN-21925&startDateLo=01-01-2023&startDateHi=12-31-2023",
+      "retrieved_utc": "2026-12-20T02:40:28.566527+00:00",
+      "groups": [
+        {
+          "station": "TCEQMAIN-11450",
+          "characteristic": "Alkalinity, total",
+          "fraction": "",
+          "unit": "mg/L",
+          "records": 3
+        },
+        {
+          "station": "TCEQMAIN-11450",
+          "characteristic": "Ammonia-nitrogen",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 3
+        },
+        {
+          "station": "TCEQMAIN-11450",
+          "characteristic": "Chloride",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 3
+        },
+        {
+          "station": "TCEQMAIN-11450",
+          "characteristic": "Chlorophyll a",
+          "fraction": "",
+          "unit": "ug/L",
+          "records": 3
+        },
+        {
+          "station": "TCEQMAIN-11450",
+          "characteristic": "Depth",
+          "fraction": "",
+          "unit": "m",
+          "records": 3
+        },
+        {
+          "station": "TCEQMAIN-11450",
+          "characteristic": "Depth, Secchi disk depth",
+          "fraction": "",
+          "unit": "m",
+          "records": 3
+        },
+        {
+          "station": "TCEQMAIN-11450",
+          "characteristic": "Escherichia coli",
+          "fraction": "",
+          "unit": "None",
+          "records": 3
+        },
+        {
+          "station": "TCEQMAIN-11450",
+          "characteristic": "Escherichia coli",
+          "fraction": "",
+          "unit": "hours",
+          "records": 3
+        },
+        {
+          "station": "TCEQMAIN-11450",
+          "characteristic": "Fluoride",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 3
+        },
+        {
+          "station": "TCEQMAIN-11450",
+          "characteristic": "Nitrate + Nitrite",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 3
+        },
+        {
+          "station": "TCEQMAIN-11450",
+          "characteristic": "Nitrogen",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 3
+        },
+        {
+          "station": "TCEQMAIN-11450",
+          "characteristic": "Organic carbon",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 3
+        },
+        {
+          "station": "TCEQMAIN-11450",
+          "characteristic": "Oxygen",
+          "fraction": "Dissolved",
+          "unit": "mg/L",
+          "records": 7
+        },
+        {
+          "station": "TCEQMAIN-11450",
+          "characteristic": "Phosphorus",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 3
+        },
+        {
+          "station": "TCEQMAIN-11450",
+          "characteristic": "Precipitation",
+          "fraction": "",
+          "unit": "days",
+          "records": 2
+        },
+        {
+          "station": "TCEQMAIN-11450",
+          "characteristic": "Salinity",
+          "fraction": "",
+          "unit": "ppt",
+          "records": 2
+        },
+        {
+          "station": "TCEQMAIN-11450",
+          "characteristic": "Specific conductance",
+          "fraction": "",
+          "unit": "uS/cm",
+          "records": 7
+        },
+        {
+          "station": "TCEQMAIN-11450",
+          "characteristic": "Sulfate",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 3
+        },
+        {
+          "station": "TCEQMAIN-11450",
+          "characteristic": "Temperature, sample",
+          "fraction": "",
+          "unit": "deg C",
+          "records": 7
+        },
+        {
+          "station": "TCEQMAIN-11450",
+          "characteristic": "Total suspended solids",
+          "fraction": "",
+          "unit": "mg/L",
+          "records": 3
+        },
+        {
+          "station": "TCEQMAIN-11450",
+          "characteristic": "Total volatile solids",
+          "fraction": "",
+          "unit": "mg/L",
+          "records": 2
+        },
+        {
+          "station": "TCEQMAIN-11450",
+          "characteristic": "pH",
+          "fraction": "",
+          "unit": "None",
+          "records": 7
+        },
+        {
+          "station": "TCEQMAIN-16473",
+          "characteristic": "Ammonia-nitrogen",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 3
+        },
+        {
+          "station": "TCEQMAIN-16473",
+          "characteristic": "Chloride",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16473",
+          "characteristic": "Depth",
+          "fraction": "",
+          "unit": "m",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16473",
+          "characteristic": "Depth, Secchi disk depth",
+          "fraction": "",
+          "unit": "m",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16473",
+          "characteristic": "Escherichia coli",
+          "fraction": "",
+          "unit": "None",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16473",
+          "characteristic": "Flow",
+          "fraction": "",
+          "unit": "cfs",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16473",
+          "characteristic": "Flow",
+          "fraction": "",
+          "unit": "nu",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16473",
+          "characteristic": "Nitrate",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16473",
+          "characteristic": "Nitrite",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16473",
+          "characteristic": "Nitrogen",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16473",
+          "characteristic": "Oxygen",
+          "fraction": "Dissolved",
+          "unit": "mg/L",
+          "records": 6
+        },
+        {
+          "station": "TCEQMAIN-16473",
+          "characteristic": "Phosphorus",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16473",
+          "characteristic": "Precipitation",
+          "fraction": "",
+          "unit": "days",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16473",
+          "characteristic": "Specific conductance",
+          "fraction": "",
+          "unit": "uS/cm",
+          "records": 6
+        },
+        {
+          "station": "TCEQMAIN-16473",
+          "characteristic": "Sulfate",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16473",
+          "characteristic": "Temperature, sample",
+          "fraction": "",
+          "unit": "deg C",
+          "records": 6
+        },
+        {
+          "station": "TCEQMAIN-16473",
+          "characteristic": "Total suspended solids",
+          "fraction": "",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16473",
+          "characteristic": "True color",
+          "fraction": "Total",
+          "unit": "None",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16473",
+          "characteristic": "pH",
+          "fraction": "",
+          "unit": "None",
+          "records": 6
+        },
+        {
+          "station": "TCEQMAIN-16475",
+          "characteristic": "Ammonia-nitrogen",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 2
+        },
+        {
+          "station": "TCEQMAIN-16475",
+          "characteristic": "Depth",
+          "fraction": "",
+          "unit": "m",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16475",
+          "characteristic": "Depth, Secchi disk depth",
+          "fraction": "",
+          "unit": "m",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16475",
+          "characteristic": "Enterococcus",
+          "fraction": "",
+          "unit": "None",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16475",
+          "characteristic": "Nitrate + Nitrite",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16475",
+          "characteristic": "Oxygen",
+          "fraction": "Dissolved",
+          "unit": "mg/L",
+          "records": 18
+        },
+        {
+          "station": "TCEQMAIN-16475",
+          "characteristic": "Oxygen",
+          "fraction": "Dissolved",
+          "unit": "nu",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16475",
+          "characteristic": "Phosphorus",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16475",
+          "characteristic": "Precipitation",
+          "fraction": "",
+          "unit": "days",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16475",
+          "characteristic": "Salinity",
+          "fraction": "",
+          "unit": "nu",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16475",
+          "characteristic": "Salinity",
+          "fraction": "",
+          "unit": "ppt",
+          "records": 16
+        },
+        {
+          "station": "TCEQMAIN-16475",
+          "characteristic": "Specific conductance",
+          "fraction": "",
+          "unit": "nu",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16475",
+          "characteristic": "Specific conductance",
+          "fraction": "",
+          "unit": "uS/cm",
+          "records": 18
+        },
+        {
+          "station": "TCEQMAIN-16475",
+          "characteristic": "Temperature, sample",
+          "fraction": "",
+          "unit": "deg C",
+          "records": 18
+        },
+        {
+          "station": "TCEQMAIN-16475",
+          "characteristic": "Temperature, sample",
+          "fraction": "",
+          "unit": "nu",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16475",
+          "characteristic": "Tide stage (text)",
+          "fraction": "",
+          "unit": "None",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16475",
+          "characteristic": "Total suspended solids",
+          "fraction": "",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16475",
+          "characteristic": "True color",
+          "fraction": "Total",
+          "unit": "None",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16475",
+          "characteristic": "pH",
+          "fraction": "",
+          "unit": "None",
+          "records": 14
+        },
+        {
+          "station": "TCEQMAIN-16475",
+          "characteristic": "pH",
+          "fraction": "",
+          "unit": "nu",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16493",
+          "characteristic": "Chloride",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16493",
+          "characteristic": "Depth",
+          "fraction": "",
+          "unit": "m",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16493",
+          "characteristic": "Depth, Secchi disk depth",
+          "fraction": "",
+          "unit": "m",
+          "records": 3
+        },
+        {
+          "station": "TCEQMAIN-16493",
+          "characteristic": "Escherichia coli",
+          "fraction": "",
+          "unit": "None",
+          "records": 3
+        },
+        {
+          "station": "TCEQMAIN-16493",
+          "characteristic": "Flow",
+          "fraction": "",
+          "unit": "cfs",
+          "records": 3
+        },
+        {
+          "station": "TCEQMAIN-16493",
+          "characteristic": "Flow",
+          "fraction": "",
+          "unit": "nu",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16493",
+          "characteristic": "Nitrate",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 1
+        },
+        {
+          "station": "TCEQMAIN-16493",
+          "characteristic": "Oxygen",
+          "fraction": "Dissolved",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16493",
+          "characteristic": "Phosphorus",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 2
+        },
+        {
+          "station": "TCEQMAIN-16493",
+          "characteristic": "Precipitation",
+          "fraction": "",
+          "unit": "days",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16493",
+          "characteristic": "Specific conductance",
+          "fraction": "",
+          "unit": "uS/cm",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16493",
+          "characteristic": "Sulfate",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16493",
+          "characteristic": "Temperature, sample",
+          "fraction": "",
+          "unit": "deg C",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16493",
+          "characteristic": "Total suspended solids",
+          "fraction": "",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16493",
+          "characteristic": "True color",
+          "fraction": "Total",
+          "unit": "None",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16493",
+          "characteristic": "pH",
+          "fraction": "",
+          "unit": "None",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16573",
+          "characteristic": "Ammonia-nitrogen",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 3
+        },
+        {
+          "station": "TCEQMAIN-16573",
+          "characteristic": "Chlorophyll a",
+          "fraction": "",
+          "unit": "ug/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16573",
+          "characteristic": "Depth",
+          "fraction": "",
+          "unit": "m",
+          "records": 6
+        },
+        {
+          "station": "TCEQMAIN-16573",
+          "characteristic": "Depth, Secchi disk depth",
+          "fraction": "",
+          "unit": "m",
+          "records": 6
+        },
+        {
+          "station": "TCEQMAIN-16573",
+          "characteristic": "Enterococcus",
+          "fraction": "",
+          "unit": "None",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16573",
+          "characteristic": "Nitrate + Nitrite",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 3
+        },
+        {
+          "station": "TCEQMAIN-16573",
+          "characteristic": "Nitrogen",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16573",
+          "characteristic": "Oxygen",
+          "fraction": "Dissolved",
+          "unit": "mg/L",
+          "records": 9
+        },
+        {
+          "station": "TCEQMAIN-16573",
+          "characteristic": "Phosphorus",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 6
+        },
+        {
+          "station": "TCEQMAIN-16573",
+          "characteristic": "Precipitation",
+          "fraction": "",
+          "unit": "days",
+          "records": 6
+        },
+        {
+          "station": "TCEQMAIN-16573",
+          "characteristic": "Salinity",
+          "fraction": "",
+          "unit": "ppt",
+          "records": 8
+        },
+        {
+          "station": "TCEQMAIN-16573",
+          "characteristic": "Specific conductance",
+          "fraction": "",
+          "unit": "uS/cm",
+          "records": 9
+        },
+        {
+          "station": "TCEQMAIN-16573",
+          "characteristic": "Temperature, sample",
+          "fraction": "",
+          "unit": "deg C",
+          "records": 9
+        },
+        {
+          "station": "TCEQMAIN-16573",
+          "characteristic": "Tide stage (text)",
+          "fraction": "",
+          "unit": "None",
+          "records": 6
+        },
+        {
+          "station": "TCEQMAIN-16573",
+          "characteristic": "Total suspended solids",
+          "fraction": "",
+          "unit": "mg/L",
+          "records": 6
+        },
+        {
+          "station": "TCEQMAIN-16573",
+          "characteristic": "True color",
+          "fraction": "Total",
+          "unit": "None",
+          "records": 6
+        },
+        {
+          "station": "TCEQMAIN-16573",
+          "characteristic": "Turbidity",
+          "fraction": "",
+          "unit": "None",
+          "records": 6
+        },
+        {
+          "station": "TCEQMAIN-16573",
+          "characteristic": "pH",
+          "fraction": "",
+          "unit": "None",
+          "records": 9
+        },
+        {
+          "station": "TCEQMAIN-16576",
+          "characteristic": "Ammonia-nitrogen",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 3
+        },
+        {
+          "station": "TCEQMAIN-16576",
+          "characteristic": "Depth",
+          "fraction": "",
+          "unit": "m",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16576",
+          "characteristic": "Depth, Secchi disk depth",
+          "fraction": "",
+          "unit": "m",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16576",
+          "characteristic": "Enterococcus",
+          "fraction": "",
+          "unit": "None",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16576",
+          "characteristic": "Nitrate + Nitrite",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16576",
+          "characteristic": "Nitrogen",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 3
+        },
+        {
+          "station": "TCEQMAIN-16576",
+          "characteristic": "Oxygen",
+          "fraction": "Dissolved",
+          "unit": "mg/L",
+          "records": 25
+        },
+        {
+          "station": "TCEQMAIN-16576",
+          "characteristic": "Phosphorus",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16576",
+          "characteristic": "Precipitation",
+          "fraction": "",
+          "unit": "days",
+          "records": 3
+        },
+        {
+          "station": "TCEQMAIN-16576",
+          "characteristic": "Salinity",
+          "fraction": "",
+          "unit": "ppt",
+          "records": 8
+        },
+        {
+          "station": "TCEQMAIN-16576",
+          "characteristic": "Specific conductance",
+          "fraction": "",
+          "unit": "uS/cm",
+          "records": 25
+        },
+        {
+          "station": "TCEQMAIN-16576",
+          "characteristic": "Temperature, sample",
+          "fraction": "",
+          "unit": "deg C",
+          "records": 25
+        },
+        {
+          "station": "TCEQMAIN-16576",
+          "characteristic": "Tide stage (text)",
+          "fraction": "",
+          "unit": "None",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16576",
+          "characteristic": "Total suspended solids",
+          "fraction": "",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16576",
+          "characteristic": "True color",
+          "fraction": "Total",
+          "unit": "None",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16576",
+          "characteristic": "pH",
+          "fraction": "",
+          "unit": "None",
+          "records": 25
+        },
+        {
+          "station": "TCEQMAIN-16611",
+          "characteristic": "Ammonia-nitrogen",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 2
+        },
+        {
+          "station": "TCEQMAIN-16611",
+          "characteristic": "Chloride",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16611",
+          "characteristic": "Depth",
+          "fraction": "",
+          "unit": "m",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16611",
+          "characteristic": "Depth, Secchi disk depth",
+          "fraction": "",
+          "unit": "m",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16611",
+          "characteristic": "Escherichia coli",
+          "fraction": "",
+          "unit": "None",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16611",
+          "characteristic": "Flow",
+          "fraction": "",
+          "unit": "cfs",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16611",
+          "characteristic": "Flow",
+          "fraction": "",
+          "unit": "nu",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16611",
+          "characteristic": "Nitrate",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16611",
+          "characteristic": "Nitrite",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 1
+        },
+        {
+          "station": "TCEQMAIN-16611",
+          "characteristic": "Oxygen",
+          "fraction": "Dissolved",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16611",
+          "characteristic": "Phosphorus",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16611",
+          "characteristic": "Precipitation",
+          "fraction": "",
+          "unit": "days",
+          "records": 3
+        },
+        {
+          "station": "TCEQMAIN-16611",
+          "characteristic": "Specific conductance",
+          "fraction": "",
+          "unit": "uS/cm",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16611",
+          "characteristic": "Sulfate",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16611",
+          "characteristic": "Temperature, sample",
+          "fraction": "",
+          "unit": "deg C",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16611",
+          "characteristic": "Total suspended solids",
+          "fraction": "",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16611",
+          "characteristic": "True color",
+          "fraction": "Total",
+          "unit": "None",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16611",
+          "characteristic": "pH",
+          "fraction": "",
+          "unit": "None",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16677",
+          "characteristic": "Ammonia-nitrogen",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 1
+        },
+        {
+          "station": "TCEQMAIN-16677",
+          "characteristic": "Chloride",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16677",
+          "characteristic": "Depth",
+          "fraction": "",
+          "unit": "m",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16677",
+          "characteristic": "Depth, Secchi disk depth",
+          "fraction": "",
+          "unit": "m",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16677",
+          "characteristic": "Escherichia coli",
+          "fraction": "",
+          "unit": "None",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16677",
+          "characteristic": "Flow",
+          "fraction": "",
+          "unit": "cfs",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16677",
+          "characteristic": "Flow",
+          "fraction": "",
+          "unit": "nu",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16677",
+          "characteristic": "Nitrate",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 3
+        },
+        {
+          "station": "TCEQMAIN-16677",
+          "characteristic": "Nitrite",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 1
+        },
+        {
+          "station": "TCEQMAIN-16677",
+          "characteristic": "Oxygen",
+          "fraction": "Dissolved",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16677",
+          "characteristic": "Phosphorus",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 2
+        },
+        {
+          "station": "TCEQMAIN-16677",
+          "characteristic": "Precipitation",
+          "fraction": "",
+          "unit": "days",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16677",
+          "characteristic": "Specific conductance",
+          "fraction": "",
+          "unit": "uS/cm",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16677",
+          "characteristic": "Sulfate",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16677",
+          "characteristic": "Temperature, sample",
+          "fraction": "",
+          "unit": "deg C",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16677",
+          "characteristic": "Total suspended solids",
+          "fraction": "",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16677",
+          "characteristic": "True color",
+          "fraction": "Total",
+          "unit": "None",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-16677",
+          "characteristic": "pH",
+          "fraction": "",
+          "unit": "None",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-17068",
+          "characteristic": "Chloride",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-17068",
+          "characteristic": "Depth",
+          "fraction": "",
+          "unit": "m",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-17068",
+          "characteristic": "Depth, Secchi disk depth",
+          "fraction": "",
+          "unit": "m",
+          "records": 3
+        },
+        {
+          "station": "TCEQMAIN-17068",
+          "characteristic": "Escherichia coli",
+          "fraction": "",
+          "unit": "None",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-17068",
+          "characteristic": "Flow",
+          "fraction": "",
+          "unit": "cfs",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-17068",
+          "characteristic": "Flow",
+          "fraction": "",
+          "unit": "nu",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-17068",
+          "characteristic": "Nitrate",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 2
+        },
+        {
+          "station": "TCEQMAIN-17068",
+          "characteristic": "Oxygen",
+          "fraction": "Dissolved",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-17068",
+          "characteristic": "Phosphorus",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-17068",
+          "characteristic": "Precipitation",
+          "fraction": "",
+          "unit": "days",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-17068",
+          "characteristic": "Specific conductance",
+          "fraction": "",
+          "unit": "uS/cm",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-17068",
+          "characteristic": "Sulfate",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-17068",
+          "characteristic": "Temperature, sample",
+          "fraction": "",
+          "unit": "deg C",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-17068",
+          "characteristic": "Total suspended solids",
+          "fraction": "",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-17068",
+          "characteristic": "True color",
+          "fraction": "Total",
+          "unit": "None",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-17068",
+          "characteristic": "pH",
+          "fraction": "",
+          "unit": "None",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-18591",
+          "characteristic": "Ammonia-nitrogen",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 2
+        },
+        {
+          "station": "TCEQMAIN-18591",
+          "characteristic": "Chloride",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-18591",
+          "characteristic": "Depth",
+          "fraction": "",
+          "unit": "m",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-18591",
+          "characteristic": "Depth, Secchi disk depth",
+          "fraction": "",
+          "unit": "m",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-18591",
+          "characteristic": "Escherichia coli",
+          "fraction": "",
+          "unit": "None",
+          "records": 3
+        },
+        {
+          "station": "TCEQMAIN-18591",
+          "characteristic": "Flow",
+          "fraction": "",
+          "unit": "cfs",
+          "records": 2
+        },
+        {
+          "station": "TCEQMAIN-18591",
+          "characteristic": "Flow",
+          "fraction": "",
+          "unit": "nu",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-18591",
+          "characteristic": "Nitrate",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 2
+        },
+        {
+          "station": "TCEQMAIN-18591",
+          "characteristic": "Oxygen",
+          "fraction": "Dissolved",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-18591",
+          "characteristic": "Phosphorus",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 2
+        },
+        {
+          "station": "TCEQMAIN-18591",
+          "characteristic": "Precipitation",
+          "fraction": "",
+          "unit": "days",
+          "records": 3
+        },
+        {
+          "station": "TCEQMAIN-18591",
+          "characteristic": "Specific conductance",
+          "fraction": "",
+          "unit": "uS/cm",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-18591",
+          "characteristic": "Sulfate",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-18591",
+          "characteristic": "Temperature, sample",
+          "fraction": "",
+          "unit": "deg C",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-18591",
+          "characteristic": "Total suspended solids",
+          "fraction": "",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-18591",
+          "characteristic": "True color",
+          "fraction": "Total",
+          "unit": "None",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-18591",
+          "characteristic": "pH",
+          "fraction": "",
+          "unit": "None",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-20010",
+          "characteristic": "Ammonia-nitrogen",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 1
+        },
+        {
+          "station": "TCEQMAIN-20010",
+          "characteristic": "Chloride",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-20010",
+          "characteristic": "Depth",
+          "fraction": "",
+          "unit": "m",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-20010",
+          "characteristic": "Depth, Secchi disk depth",
+          "fraction": "",
+          "unit": "m",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-20010",
+          "characteristic": "Escherichia coli",
+          "fraction": "",
+          "unit": "None",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-20010",
+          "characteristic": "Flow",
+          "fraction": "",
+          "unit": "cfs",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-20010",
+          "characteristic": "Flow",
+          "fraction": "",
+          "unit": "nu",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-20010",
+          "characteristic": "Nitrate",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-20010",
+          "characteristic": "Oxygen",
+          "fraction": "Dissolved",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-20010",
+          "characteristic": "Phosphorus",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-20010",
+          "characteristic": "Precipitation",
+          "fraction": "",
+          "unit": "days",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-20010",
+          "characteristic": "Specific conductance",
+          "fraction": "",
+          "unit": "uS/cm",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-20010",
+          "characteristic": "Sulfate",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-20010",
+          "characteristic": "Temperature, sample",
+          "fraction": "",
+          "unit": "deg C",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-20010",
+          "characteristic": "Total suspended solids",
+          "fraction": "",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-20010",
+          "characteristic": "True color",
+          "fraction": "Total",
+          "unit": "None",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-20010",
+          "characteristic": "pH",
+          "fraction": "",
+          "unit": "None",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-21925",
+          "characteristic": "Ammonia-nitrogen",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 3
+        },
+        {
+          "station": "TCEQMAIN-21925",
+          "characteristic": "Chloride",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-21925",
+          "characteristic": "Depth",
+          "fraction": "",
+          "unit": "m",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-21925",
+          "characteristic": "Depth, Secchi disk depth",
+          "fraction": "",
+          "unit": "m",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-21925",
+          "characteristic": "Escherichia coli",
+          "fraction": "",
+          "unit": "None",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-21925",
+          "characteristic": "Flow",
+          "fraction": "",
+          "unit": "cfs",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-21925",
+          "characteristic": "Flow",
+          "fraction": "",
+          "unit": "nu",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-21925",
+          "characteristic": "Nitrate",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-21925",
+          "characteristic": "Nitrite",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 2
+        },
+        {
+          "station": "TCEQMAIN-21925",
+          "characteristic": "Oxygen",
+          "fraction": "Dissolved",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-21925",
+          "characteristic": "Phosphorus",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-21925",
+          "characteristic": "Precipitation",
+          "fraction": "",
+          "unit": "days",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-21925",
+          "characteristic": "Specific conductance",
+          "fraction": "",
+          "unit": "uS/cm",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-21925",
+          "characteristic": "Sulfate",
+          "fraction": "Total",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-21925",
+          "characteristic": "Temperature, sample",
+          "fraction": "",
+          "unit": "deg C",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-21925",
+          "characteristic": "Total suspended solids",
+          "fraction": "",
+          "unit": "mg/L",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-21925",
+          "characteristic": "True color",
+          "fraction": "Total",
+          "unit": "None",
+          "records": 4
+        },
+        {
+          "station": "TCEQMAIN-21925",
+          "characteristic": "pH",
+          "fraction": "",
+          "unit": "None",
+          "records": 4
+        }
+      ]
+    }
+  },
+  "id": "clear-creek",
+  "name": "Clear Creek–Frontal Galveston Bay",
+  "huc10": "1204020401",
+  "boundary_scope": "USGS WBD HUC10 regional hydrologic unit; not identical to the H-GAC Clear Creek Watershed Protection Plan boundary",
+  "boundary_request": "https://hydro-wfs.nationalmap.gov/arcgis/rest/services/wbd/MapServer/5/query?where=huc10%3D%271204020401%27&outFields=huc10%2Cname%2Careasqkm&returnGeometry=true&outSR=4326&f=geojson",
+  "station_request": "https://waterqualitydata.epa.gov/data/Station/search?mimeType=csv&providers=STORET&bBox=-95.50286560141097%2C29.464696263856013%2C-94.91949615085258%2C29.705425842997727",
+  "station_count": 263,
+  "priority_station_ids": [
+    "TCEQMAIN-11446",
+    "TCEQMAIN-11450",
+    "TCEQMAIN-11452",
+    "TCEQMAIN-16473",
+    "TCEQMAIN-16475",
+    "TCEQMAIN-16493",
+    "TCEQMAIN-16573",
+    "TCEQMAIN-16576",
+    "TCEQMAIN-16611",
+    "TCEQMAIN-16677",
+    "TCEQMAIN-17068",
+    "TCEQMAIN-17914",
+    "TCEQMAIN-18591",
+    "TCEQMAIN-20010",
+    "TCEQMAIN-21925"
+  ],
+  "unmatched_priority_ids": [],
+  "start_year": 2000,
+  "provider": "STORET",
+  "updated_utc": "2026-12-20T02:40:28.568153+00:00",
+  "status": "Source records; not independently quality-assured or assessed for compliance"
+}

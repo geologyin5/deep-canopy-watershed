@@ -1,0 +1,23 @@
+{
+  "watershed": "clear-creek",
+  "satellite_config": "config/satellite.json",
+  "reference_config": "config/reference-windows.json",
+  "land_cover": {
+    "product": "USGS Annual NLCD CU Collection 1.0",
+    "citation": "https://doi.org/10.5066/P94UXNTS",
+    "source": "https://www.usgs.gov/centers/eros/science/annual-nlcd-data-access",
+    "url_template": "https://s3-us-west-2.amazonaws.com/mrlc/Annual_NLCD_LndCov_{year}_CU_C1V0.tif",
+    "first_year": 1985, "last_year": 2023, "desired_last_year": 2025,
+    "priority_years": [2023,1990,2013,2016,2017,2018,2020,2021,2022,1985],
+    "classes": {"11":"Open water","12":"Ice/snow","21":"Developed open space","22":"Developed low intensity","23":"Developed medium intensity","24":"Developed high intensity","31":"Barren","41":"Deciduous forest","42":"Evergreen forest","43":"Mixed forest","52":"Shrub/scrub","71":"Grassland/herbaceous","81":"Pasture/hay","82":"Cultivated crops","90":"Woody wetlands","95":"Emergent herbaceous wetlands"},
+    "groups": {"forest":[41,42,43],"woody_wetland":[90],"herbaceous_wetland":[95],"grassland":[71],"shrub":[52],"agriculture":[81,82],"developed":[21,22,23,24],"other":[11,12,31]},
+    "vegetation_groups": ["forest","woody_wetland","herbaceous_wetland","grassland","shrub","agriculture"]
+  },
+  "events": [
+    {"id":"ike-2008","title":"Hurricane Ike","quarter":"2008-Q3","type":"cyclone","scope":"Regional documented event; watershed-specific damage not assumed","source":"https://www.weather.gov/hgx/hurricanes_climatology"},
+    {"id":"drought-2011","title":"2011 dry year (summer comparison)","quarter":"2011-Q3","type":"drought","scope":"Regional annual drought context; Q3 is an analysis window, not an onset date","source":"https://www.weather.gov/hgx/climate_iah_top10_annual"},
+    {"id":"harvey-2017","title":"Hurricane Harvey","quarter":"2017-Q3","type":"cyclone","scope":"Regional documented event; watershed-specific damage not assumed","source":"https://www.weather.gov/hgx/hurricanes_climatology_2010s"},
+    {"id":"freeze-2021","title":"February 2021 freeze","quarter":"2021-Q1","type":"freeze","scope":"Regional documented event; watershed-specific damage not assumed","source":"https://www.weather.gov/media/hgx/stormdata/feb21hgx.pdf"},
+    {"id":"beryl-2024","title":"Hurricane Beryl","quarter":"2024-Q3","type":"cyclone","scope":"Regional documented event; watershed-specific damage not assumed","source":"https://www.weather.gov/hgx/beryl2024"}
+  ]
+}

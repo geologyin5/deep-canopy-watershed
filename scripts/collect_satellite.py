@@ -169,7 +169,7 @@ def render_grid(path,values,a,reverse,mask):
             features.append({"type":"Feature","geometry":{"type":"Point","coordinates":reverse(xx,yy)},"properties":props})
     json_write(path,{"type":"FeatureCollection","features":features})
 
-def plan_periods(cfg,today,existing,backfill,explicit=None,field_years=()):
+def plan_periods(cfg,today,existing,backfill,explicit=None,field_years=(),event_periods=()):
     """Bounded scheduling only; no change to sample or reference methodology."""
     if not 0<=backfill<=4: raise ValueError("backfill must be 0–4")
     current=(today.year,(today.month-1)//3+1)
@@ -187,8 +187,9 @@ def plan_periods(cfg,today,existing,backfill,explicit=None,field_years=()):
         y=int(p[:4])
         if cfg["baseline_start"]<=y<=cfg["baseline_end"]: return (0,p)
         # After the reference, prefer years with existing independent field archives.
-        if y>cfg["baseline_end"] and y in years: return (1,p)
-        return (2,p)
+        if p in event_periods: return (1,p)
+        if y>cfg["baseline_end"] and y in years: return (2,p)
+        return (3,p)
     historical=sorted((p for p in supported if p not in existing and p!=latest_period),key=priority)
     return ([latest_period] if latest_period not in existing else [])+historical[:backfill]
 
@@ -219,7 +220,15 @@ def main():
     parse=lambda s:(int(s[:4]),int(s[-1]))
     wm_path=boundary.parent/"manifest.json"
     field_years=json.loads(wm_path.read_text()).get("years",{}).keys() if wm_path.exists() else ()
-    todo=plan_periods(cfg,today,manifest["periods"],args.backfill,args.period,field_years)
+    research=ROOT/"config/landscape-research.json"
+    event_periods=set()
+    if research.exists():
+        study=json.loads(research.read_text())
+        if study["watershed"]==cfg["watershed"]:
+            for event in study["events"]:
+                y,q=event["quarter"].split("-")
+                event_periods.update(f"{int(y)+offset}-{q}" for offset in (-1,0,1))
+    todo=plan_periods(cfg,today,manifest["periods"],args.backfill,args.period,field_years,event_periods)
     # Do not rebuild the entire archive every six hours when nothing is missing.
     maps_complete=all(e.get("status")!="sampled" or
                       (e.get("cdr") is not None and e.get("map") and (root/e["map"]).is_file())

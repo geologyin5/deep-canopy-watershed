@@ -1,0 +1,53 @@
+name: Watershed land-cover archive
+on:
+  workflow_dispatch:
+    inputs:
+      year:
+        description: "Optional year in pinned USGS release (1985–2023)"
+        required: false
+  schedule:
+    - cron: "43 3,15 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: watershed-archive-writes
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-satellite.txt
+      - name: Collect source-derived categorical samples
+        id: collect
+        continue-on-error: true
+        env:
+          YEAR: ${{ inputs.year }}
+        run: |
+          args=(--collect --backfill 4)
+          if [ -n "$YEAR" ]; then args+=(--year "$YEAR"); fi
+          python -m scripts.landscape_research "${args[@]}"
+      - run: python -m unittest discover -s tests -v
+      - name: Commit validated archive years
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if [ ! -d data/land-cover ]; then exit 0; fi
+          git add data/land-cover/
+          git diff --cached --quiet && exit 0
+          git commit -m 'Refresh pinned annual USGS land-cover samples'
+          for attempt in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1
+      - name: Report source failures explicitly
+        if: steps.collect.outcome == 'failure'
+        run: exit 1

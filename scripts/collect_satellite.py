@@ -169,6 +169,29 @@ def render_grid(path,values,a,reverse,mask):
             features.append({"type":"Feature","geometry":{"type":"Point","coordinates":reverse(xx,yy)},"properties":props})
     json_write(path,{"type":"FeatureCollection","features":features})
 
+def plan_periods(cfg,today,existing,backfill,explicit=None,field_years=()):
+    """Bounded scheduling only; no change to sample or reference methodology."""
+    if not 0<=backfill<=4: raise ValueError("backfill must be 0–4")
+    current=(today.year,(today.month-1)//3+1)
+    latest=(current[0]-1,4) if current[1]==1 else (current[0],current[1]-1)
+    supported=[f"{y}-Q{q}" for y in range(cfg["first_year"],latest[0]+1)
+               for q in range(1,5) if (y,q)<=latest]
+    if explicit:
+        if any(p not in supported for p in explicit):
+            raise ValueError("Not a completed supported quarter")
+        return list(dict.fromkeys(p for p in explicit if p not in existing))
+    if not supported:return []
+    latest_period=supported[-1]
+    years={int(y) for y in field_years}
+    def priority(p):
+        y=int(p[:4])
+        if cfg["baseline_start"]<=y<=cfg["baseline_end"]: return (0,p)
+        # After the reference, prefer years with existing independent field archives.
+        if y>cfg["baseline_end"] and y in years: return (1,p)
+        return (2,p)
+    historical=sorted((p for p in supported if p not in existing and p!=latest_period),key=priority)
+    return ([latest_period] if latest_period not in existing else [])+historical[:backfill]
+
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--period",action="append",help="YYYY-QN")
@@ -192,17 +215,20 @@ def main():
     manifest=json.loads(mf.read_text()) if mf.exists() else {"signature":signature,"periods":{}}
     if manifest["signature"]!=signature: raise ValueError("Archive configuration changed; use a new archive namespace")
     manifest.update({"config":cfg,"boundary_sha256":digest(boundary),"flowlines_sha256":digest(flow),"grid":{"transform":list(a)[:6],"shape":list(mask.shape),"n":int(mask.sum()),"epsg":cfg["epsg"]}})
-    today=dt.date.today(); latest=(today.year,(today.month-1)//3+1)
-    if latest[1]==1: latest=(latest[0]-1,4)
-    else: latest=(latest[0],latest[1]-1)
+    today=dt.date.today()
     parse=lambda s:(int(s[:4]),int(s[-1]))
-    periods=[f"{y}-Q{q}" for y in range(cfg["first_year"],latest[0]+1) for q in range(1,5) if (y,q)<=latest]
-    # Baseline first, then other historical periods. Old periods never silently refreshed.
-    pending=sorted((p for p in periods if p not in manifest["periods"]),key=lambda p:(not cfg["baseline_start"]<=parse(p)[0]<=cfg["baseline_end"],p))
-    todo=args.period if args.period else list(dict.fromkeys([f"{latest[0]}-Q{latest[1]}"]+pending[:args.backfill]))
+    wm_path=boundary.parent/"manifest.json"
+    field_years=json.loads(wm_path.read_text()).get("years",{}).keys() if wm_path.exists() else ()
+    todo=plan_periods(cfg,today,manifest["periods"],args.backfill,args.period,field_years)
+    # Do not rebuild the entire archive every six hours when nothing is missing.
+    maps_complete=all(e.get("status")!="sampled" or
+                      (e.get("cdr") is not None and e.get("map") and (root/e["map"]).is_file())
+                      for e in manifest["periods"].values())
+    if not todo and mf.exists() and maps_complete:
+        print("Archive up to date: no missing scheduled quarters",flush=True)
+        return
+    print("Collection plan:",", ".join(todo) or "repair derived maps",flush=True)
     for period in todo:
-        if period not in periods: raise ValueError("Not a completed supported quarter: "+period)
-        if period in manifest["periods"]: continue
         y,q=parse(period)
         items,query=catalog(cfg,geom.bounds,y,q)
         selected=choose(items,geom,cfg["max_scenes"])

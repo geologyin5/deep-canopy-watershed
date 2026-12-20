@@ -10,7 +10,7 @@
   "units": "mm/day",
   "date_min": "2025-01-01",
   "date_max": "2026-12-13",
-  "observation_count": 480,
+  "observation_count": 600,
   "collection_cutoff_date": "2026-12-13",
   "missing_values": "omitted, never imputed as zero"
 }

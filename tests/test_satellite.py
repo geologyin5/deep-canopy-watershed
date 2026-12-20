@@ -1,7 +1,8 @@
 import unittest
+from datetime import date
 import numpy as np
 from shapely.geometry import box
-from scripts.collect_satellite import indices,resistance,grid,period_bounds,choose,sample_native
+from scripts.collect_satellite import indices,resistance,grid,period_bounds,choose,sample_native,plan_periods
 from rasterio.io import MemoryFile
 from rasterio.transform import from_origin
 
@@ -32,6 +33,22 @@ class SatelliteTests(unittest.TestCase):
         np.testing.assert_array_equal(actual,v)
     def test_period(self):
         self.assertEqual(period_bounds(2024,1)[1],"2024-03-31T23:59:59Z")
+    def test_accelerated_backfill_priority_and_cap(self):
+        cfg={"first_year":1984,"baseline_start":1990,"baseline_end":2013}
+        today=date(2026,12,19)
+        self.assertEqual(plan_periods(cfg,today,{},4),["2026-Q3","1990-Q1","1990-Q2","1990-Q3","1990-Q4"])
+        existing={"2026-Q3":{},"1990-Q1":{}}
+        self.assertEqual(plan_periods(cfg,today,existing,4),["1990-Q2","1990-Q3","1990-Q4","1991-Q1"])
+        for y in range(1990,2014):
+            for q in range(1,5):existing[f"{y}-Q{q}"]={}
+        self.assertEqual(plan_periods(cfg,today,existing,4,field_years=["2023"]),["2023-Q1","2023-Q2","2023-Q3","2023-Q4"])
+        with self.assertRaises(ValueError):plan_periods(cfg,today,existing,5)
+    def test_current_quarter_excluded_and_explicit(self):
+        cfg={"first_year":2026,"baseline_start":1990,"baseline_end":2013}
+        self.assertEqual(plan_periods(cfg,date(2027,1,1),{"2026-Q4":{}},4),["2026-Q1","2026-Q2","2026-Q3"])
+        self.assertEqual(plan_periods(cfg,date(2027,1,1),{f"2026-Q{q}":{} for q in range(1,5)},4),[])
+        with self.assertRaises(ValueError):plan_periods(cfg,date(2027,1,1),{},4,["2027-Q1"])
+        self.assertEqual(plan_periods(cfg,date(2027,1,1),{},4,["2026-Q2"]),["2026-Q2"])
     def test_select(self):
         g=box(0,0,1,1)
         i=lambda name,c:{"id":name,"geometry":g.__geo_interface__,"properties":{"eo:cloud_cover":c}}

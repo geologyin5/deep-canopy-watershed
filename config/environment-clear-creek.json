@@ -1,0 +1,10 @@
+{
+ "id":"clear-creek",
+ "start_year":2000,
+ "usgs_gauges":["USGS-08076990","USGS-08076997","USGS-08077110"],
+ "parameters":{"00060":"Daily mean discharge","00065":"Daily mean gage height"},
+ "statistic_id":"00003",
+ "rain_model":"era5",
+ "rain_timezone":"America/Chicago",
+ "rain_sample_spacing_degrees":0.1
+}

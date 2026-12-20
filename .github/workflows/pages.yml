@@ -37,6 +37,7 @@ jobs:
           cp -r assets data _site/
           python -m scripts.build_validation --output _site/data/validation/clear-creek
           python -m scripts.reference_study --output _site/data/reference/clear-creek
+          python -m scripts.cdr_maps --output _site/data/cdr-map/clear-creek
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

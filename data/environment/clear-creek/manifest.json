@@ -1,0 +1,114 @@
+{
+  "years": {
+    "2023": {
+      "hydrology": {
+        "file": "hydrology/2023.csv",
+        "records": 1198,
+        "sha256": "16831a11518cf1e80b7db44bcfd370d3255d34f96ee974e1e40b842145bad447",
+        "requests": [
+          "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-08076990&parameter_code=00060&statistic_id=00003&datetime=2023-01-01%2F2023-12-31&limit=1000",
+          "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-08076990&parameter_code=00065&statistic_id=00003&datetime=2023-01-01%2F2023-12-31&limit=1000",
+          "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-08076997&parameter_code=00060&statistic_id=00003&datetime=2023-01-01%2F2023-12-31&limit=1000",
+          "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-08076997&parameter_code=00065&statistic_id=00003&datetime=2023-01-01%2F2023-12-31&limit=1000",
+          "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-08077110&parameter_code=00060&statistic_id=00003&datetime=2023-01-01%2F2023-12-31&limit=1000",
+          "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-08077110&parameter_code=00065&statistic_id=00003&datetime=2023-01-01%2F2023-12-31&limit=1000"
+        ]
+      },
+      "rainfall": {
+        "file": "rainfall/2023.csv",
+        "records": 1460,
+        "sha256": "564799c791a5b5348c8c0f8a204b248f2ea2beeed384101ac4153f4001995822",
+        "requests": [
+          "https://archive-api.open-meteo.com/v1/archive?latitude=29.5%2C29.5%2C29.5%2C29.6%2C29.6%2C29.6%2C29.6%2C29.6%2C29.7&longitude=-95.3%2C-95.2%2C-95.1%2C-95.4%2C-95.3%2C-95.2%2C-95.1%2C-95.0%2C-95.1&start_date=2023-01-01&end_date=2023-12-31&daily=precipitation_sum&timezone=America%2FChicago&models=era5&cell_selection=nearest"
+        ]
+      },
+      "through": "2023-12-31",
+      "retrieved_utc": "2026-12-20T02:51:25.831412+00:00"
+    }
+  },
+  "configuration": {
+    "id": "clear-creek",
+    "start_year": 2000,
+    "usgs_gauges": [
+      "USGS-08076990",
+      "USGS-08076997",
+      "USGS-08077110"
+    ],
+    "parameters": {
+      "00060": "Daily mean discharge",
+      "00065": "Daily mean gage height"
+    },
+    "statistic_id": "00003",
+    "rain_model": "era5",
+    "rain_timezone": "America/Chicago",
+    "rain_sample_spacing_degrees": 0.1
+  },
+  "rain_cells": [
+    {
+      "id": "29.5000,-95.2500",
+      "latitude": 29.5,
+      "longitude": -95.25,
+      "requested_points": [
+        [
+          -95.3,
+          29.5
+        ],
+        [
+          -95.2,
+          29.5
+        ],
+        [
+          -95.3,
+          29.6
+        ],
+        [
+          -95.2,
+          29.6
+        ]
+      ]
+    },
+    {
+      "id": "29.5000,-95.0000",
+      "latitude": 29.5,
+      "longitude": -95.0,
+      "requested_points": [
+        [
+          -95.1,
+          29.5
+        ],
+        [
+          -95.1,
+          29.6
+        ],
+        [
+          -95.0,
+          29.6
+        ]
+      ]
+    },
+    {
+      "id": "29.5000,-95.5000",
+      "latitude": 29.5,
+      "longitude": -95.5,
+      "requested_points": [
+        [
+          -95.4,
+          29.6
+        ]
+      ]
+    },
+    {
+      "id": "29.7500,-95.0000",
+      "latitude": 29.75,
+      "longitude": -95.0,
+      "requested_points": [
+        [
+          -95.1,
+          29.7
+        ]
+      ]
+    }
+  ],
+  "scope": "Distinct returned ERA5 grid samples; not watershed-area weighted or gauges. USGS daily mean observations retain provider series, units, approval and qualifier.",
+  "updated_utc": "2026-12-20T02:51:25.831438+00:00"
+}

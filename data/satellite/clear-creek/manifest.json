@@ -103,7 +103,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 3,
+        "baseline_quarters": 4,
         "status": "insufficient_baseline"
       },
       "map": "2023-Q3.geojson"
@@ -210,7 +210,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 3,
+        "baseline_quarters": 4,
         "status": "insufficient_baseline"
       },
       "map": "2026-Q3.geojson"
@@ -317,7 +317,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 2,
+        "baseline_quarters": 3,
         "status": "insufficient_baseline"
       },
       "map": "1990-Q1.geojson"
@@ -424,7 +424,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 2,
+        "baseline_quarters": 3,
         "status": "insufficient_baseline"
       },
       "map": "1990-Q2.geojson"
@@ -531,7 +531,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 2,
+        "baseline_quarters": 3,
         "status": "insufficient_baseline"
       },
       "map": "1990-Q3.geojson"
@@ -638,7 +638,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 2,
+        "baseline_quarters": 3,
         "status": "insufficient_baseline"
       },
       "map": "1990-Q4.geojson"
@@ -745,7 +745,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 2,
+        "baseline_quarters": 3,
         "status": "insufficient_baseline"
       },
       "map": "1991-Q1.geojson"
@@ -852,7 +852,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 2,
+        "baseline_quarters": 3,
         "status": "insufficient_baseline"
       },
       "map": "1991-Q2.geojson"
@@ -959,7 +959,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 2,
+        "baseline_quarters": 3,
         "status": "insufficient_baseline"
       },
       "map": "1991-Q3.geojson"
@@ -1066,7 +1066,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 2,
+        "baseline_quarters": 3,
         "status": "insufficient_baseline"
       },
       "map": "1991-Q4.geojson"
@@ -1161,7 +1161,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 2,
+        "baseline_quarters": 3,
         "status": "insufficient_baseline"
       },
       "map": "1992-Q1.geojson"
@@ -1268,7 +1268,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 2,
+        "baseline_quarters": 3,
         "status": "insufficient_baseline"
       },
       "map": "1992-Q2.geojson"
@@ -1375,7 +1375,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 2,
+        "baseline_quarters": 3,
         "status": "insufficient_baseline"
       },
       "map": "1992-Q3.geojson"
@@ -1482,10 +1482,438 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 2,
+        "baseline_quarters": 3,
         "status": "insufficient_baseline"
       },
       "map": "1992-Q4.geojson"
+    },
+    "1993-Q1": {
+      "catalog_url": "https://planetarycomputer.microsoft.com/api/stac/v1/search?collections=landsat-c2-l2&bbox=-95.50286560141097%2C29.464696263856013%2C-94.91949615085258%2C29.705425842997727&datetime=1993-01-01T00%3A00%3A00Z%2F1993-03-31T23%3A59%3A59Z&limit=100",
+      "eligible_scenes": 9,
+      "scenes": [
+        {
+          "id": "LT05_L2SP_025040_19930303_02_T1",
+          "datetime": "1993-03-03T16:13:07.405075Z",
+          "cloud_cover": 6.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19930303_20200914_02_T1/LT05_L2SP_025040_19930303_20200914_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19930303_20200914_02_T1/LT05_L2SP_025040_19930303_20200914_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19930303_20200914_02_T1/LT05_L2SP_025040_19930303_20200914_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19930303_20200914_02_T1/LT05_L2SP_025040_19930303_20200914_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19930303_20200914_02_T1/LT05_L2SP_025040_19930303_20200914_02_T1_QA_RADSAT.TIF"
+          }
+        },
+        {
+          "id": "LT05_L2SP_025040_19930319_02_T1",
+          "datetime": "1993-03-19T16:13:12.947000Z",
+          "cloud_cover": 14.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19930319_20200914_02_T1/LT05_L2SP_025040_19930319_20200914_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19930319_20200914_02_T1/LT05_L2SP_025040_19930319_20200914_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19930319_20200914_02_T1/LT05_L2SP_025040_19930319_20200914_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19930319_20200914_02_T1/LT05_L2SP_025040_19930319_20200914_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19930319_20200914_02_T1/LT05_L2SP_025040_19930319_20200914_02_T1_QA_RADSAT.TIF"
+          }
+        },
+        {
+          "id": "LT05_L2SP_025039_19930130_02_T1",
+          "datetime": "1993-01-30T16:12:26.776081Z",
+          "cloud_cover": 0.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19930130_20200914_02_T1/LT05_L2SP_025039_19930130_20200914_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19930130_20200914_02_T1/LT05_L2SP_025039_19930130_20200914_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19930130_20200914_02_T1/LT05_L2SP_025039_19930130_20200914_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19930130_20200914_02_T1/LT05_L2SP_025039_19930130_20200914_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19930130_20200914_02_T1/LT05_L2SP_025039_19930130_20200914_02_T1_QA_RADSAT.TIF"
+          }
+        },
+        {
+          "id": "LT05_L2SP_025039_19930319_02_T1",
+          "datetime": "1993-03-19T16:12:49.152013Z",
+          "cloud_cover": 8.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19930319_20200914_02_T1/LT05_L2SP_025039_19930319_20200914_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19930319_20200914_02_T1/LT05_L2SP_025039_19930319_20200914_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19930319_20200914_02_T1/LT05_L2SP_025039_19930319_20200914_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19930319_20200914_02_T1/LT05_L2SP_025039_19930319_20200914_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19930319_20200914_02_T1/LT05_L2SP_025039_19930319_20200914_02_T1_QA_RADSAT.TIF"
+          }
+        }
+      ],
+      "collected": "2026-12-20",
+      "status": "sampled",
+      "archive": "1993-Q1.npz",
+      "sha256": "ff7e0f6bf1411f64f62443b92936d8c74790f513c70f2edab734eb0beca0730a",
+      "summary": {
+        "all": {
+          "ndvi": {
+            "n": 53451,
+            "mean": 0.24974
+          },
+          "nbr": {
+            "n": 53451,
+            "mean": 0.34169
+          },
+          "water": {
+            "n": 53573,
+            "mean": 0.10586
+          }
+        },
+        "within_100m": {
+          "ndvi": {
+            "n": 2801,
+            "mean": 0.36435
+          },
+          "nbr": {
+            "n": 2801,
+            "mean": 0.32938
+          },
+          "water": {
+            "n": 2801,
+            "mean": 0.00467
+          }
+        },
+        "within_300m": {
+          "ndvi": {
+            "n": 8723,
+            "mean": 0.34191
+          },
+          "nbr": {
+            "n": 8723,
+            "mean": 0.31921
+          },
+          "water": {
+            "n": 8724,
+            "mean": 0.01111
+          }
+        }
+      },
+      "cdr": {
+        "baseline_quarters": 3,
+        "status": "insufficient_baseline"
+      },
+      "map": "1993-Q1.geojson"
+    },
+    "1993-Q2": {
+      "catalog_url": "https://planetarycomputer.microsoft.com/api/stac/v1/search?collections=landsat-c2-l2&bbox=-95.50286560141097%2C29.464696263856013%2C-94.91949615085258%2C29.705425842997727&datetime=1993-04-01T00%3A00%3A00Z%2F1993-06-30T23%3A59%3A59Z&limit=100",
+      "eligible_scenes": 10,
+      "scenes": [
+        {
+          "id": "LT05_L2SP_025040_19930623_02_T1",
+          "datetime": "1993-06-23T16:13:30.693038Z",
+          "cloud_cover": 16.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19930623_20200914_02_T1/LT05_L2SP_025040_19930623_20200914_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19930623_20200914_02_T1/LT05_L2SP_025040_19930623_20200914_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19930623_20200914_02_T1/LT05_L2SP_025040_19930623_20200914_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19930623_20200914_02_T1/LT05_L2SP_025040_19930623_20200914_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19930623_20200914_02_T1/LT05_L2SP_025040_19930623_20200914_02_T1_QA_RADSAT.TIF"
+          }
+        },
+        {
+          "id": "LT05_L2SP_025040_19930522_02_T1",
+          "datetime": "1993-05-22T16:13:32.571069Z",
+          "cloud_cover": 20.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19930522_20200914_02_T1/LT05_L2SP_025040_19930522_20200914_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19930522_20200914_02_T1/LT05_L2SP_025040_19930522_20200914_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19930522_20200914_02_T1/LT05_L2SP_025040_19930522_20200914_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19930522_20200914_02_T1/LT05_L2SP_025040_19930522_20200914_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19930522_20200914_02_T1/LT05_L2SP_025040_19930522_20200914_02_T1_QA_RADSAT.TIF"
+          }
+        },
+        {
+          "id": "LT05_L2SP_025039_19930522_02_T1",
+          "datetime": "1993-05-22T16:13:08.627013Z",
+          "cloud_cover": 46.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19930522_20200914_02_T1/LT05_L2SP_025039_19930522_20200914_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19930522_20200914_02_T1/LT05_L2SP_025039_19930522_20200914_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19930522_20200914_02_T1/LT05_L2SP_025039_19930522_20200914_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19930522_20200914_02_T1/LT05_L2SP_025039_19930522_20200914_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19930522_20200914_02_T1/LT05_L2SP_025039_19930522_20200914_02_T1_QA_RADSAT.TIF"
+          }
+        },
+        {
+          "id": "LT05_L2SP_025040_19930506_02_T1",
+          "datetime": "1993-05-06T16:13:29.494013Z",
+          "cloud_cover": 74.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19930506_20200914_02_T1/LT05_L2SP_025040_19930506_20200914_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19930506_20200914_02_T1/LT05_L2SP_025040_19930506_20200914_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19930506_20200914_02_T1/LT05_L2SP_025040_19930506_20200914_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19930506_20200914_02_T1/LT05_L2SP_025040_19930506_20200914_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19930506_20200914_02_T1/LT05_L2SP_025040_19930506_20200914_02_T1_QA_RADSAT.TIF"
+          }
+        }
+      ],
+      "collected": "2026-12-20",
+      "status": "sampled",
+      "archive": "1993-Q2.npz",
+      "sha256": "00ccece692c7414272fc5a0dc2d8610a8e67040cf1a4fa9ddaa973872662fe63",
+      "summary": {
+        "all": {
+          "ndvi": {
+            "n": 44986,
+            "mean": 0.46564
+          },
+          "nbr": {
+            "n": 44986,
+            "mean": 0.46862
+          },
+          "water": {
+            "n": 44997,
+            "mean": 0.11763
+          }
+        },
+        "within_100m": {
+          "ndvi": {
+            "n": 2275,
+            "mean": 0.61413
+          },
+          "nbr": {
+            "n": 2275,
+            "mean": 0.5333
+          },
+          "water": {
+            "n": 2275,
+            "mean": 0.00234
+          }
+        },
+        "within_300m": {
+          "ndvi": {
+            "n": 7177,
+            "mean": 0.58024
+          },
+          "nbr": {
+            "n": 7177,
+            "mean": 0.50247
+          },
+          "water": {
+            "n": 7177,
+            "mean": 0.00719
+          }
+        }
+      },
+      "cdr": {
+        "baseline_quarters": 3,
+        "status": "insufficient_baseline"
+      },
+      "map": "1993-Q2.geojson"
+    },
+    "1993-Q3": {
+      "catalog_url": "https://planetarycomputer.microsoft.com/api/stac/v1/search?collections=landsat-c2-l2&bbox=-95.50286560141097%2C29.464696263856013%2C-94.91949615085258%2C29.705425842997727&datetime=1993-07-01T00%3A00%3A00Z%2F1993-09-30T23%3A59%3A59Z&limit=100",
+      "eligible_scenes": 13,
+      "scenes": [
+        {
+          "id": "LT05_L2SP_025040_19930810_02_T1",
+          "datetime": "1993-08-10T16:13:26.601063Z",
+          "cloud_cover": 10.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19930810_20200913_02_T1/LT05_L2SP_025040_19930810_20200913_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19930810_20200913_02_T1/LT05_L2SP_025040_19930810_20200913_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19930810_20200913_02_T1/LT05_L2SP_025040_19930810_20200913_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19930810_20200913_02_T1/LT05_L2SP_025040_19930810_20200913_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19930810_20200913_02_T1/LT05_L2SP_025040_19930810_20200913_02_T1_QA_RADSAT.TIF"
+          }
+        },
+        {
+          "id": "LT05_L2SP_025039_19930927_02_T1",
+          "datetime": "1993-09-27T16:12:55.775025Z",
+          "cloud_cover": 0.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19930927_20200913_02_T1/LT05_L2SP_025039_19930927_20200913_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19930927_20200913_02_T1/LT05_L2SP_025039_19930927_20200913_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19930927_20200913_02_T1/LT05_L2SP_025039_19930927_20200913_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19930927_20200913_02_T1/LT05_L2SP_025039_19930927_20200913_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19930927_20200913_02_T1/LT05_L2SP_025039_19930927_20200913_02_T1_QA_RADSAT.TIF"
+          }
+        },
+        {
+          "id": "LT05_L2SP_025039_19930810_02_T1",
+          "datetime": "1993-08-10T16:13:02.793063Z",
+          "cloud_cover": 11.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19930810_20200913_02_T1/LT05_L2SP_025039_19930810_20200913_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19930810_20200913_02_T1/LT05_L2SP_025039_19930810_20200913_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19930810_20200913_02_T1/LT05_L2SP_025039_19930810_20200913_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19930810_20200913_02_T1/LT05_L2SP_025039_19930810_20200913_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19930810_20200913_02_T1/LT05_L2SP_025039_19930810_20200913_02_T1_QA_RADSAT.TIF"
+          }
+        },
+        {
+          "id": "LT05_L2SP_025039_19930725_02_T1",
+          "datetime": "1993-07-25T16:13:02.307038Z",
+          "cloud_cover": 10.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19930725_20200913_02_T1/LT05_L2SP_025039_19930725_20200913_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19930725_20200913_02_T1/LT05_L2SP_025039_19930725_20200913_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19930725_20200913_02_T1/LT05_L2SP_025039_19930725_20200913_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19930725_20200913_02_T1/LT05_L2SP_025039_19930725_20200913_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19930725_20200913_02_T1/LT05_L2SP_025039_19930725_20200913_02_T1_QA_RADSAT.TIF"
+          }
+        }
+      ],
+      "collected": "2026-12-20",
+      "status": "sampled",
+      "archive": "1993-Q3.npz",
+      "sha256": "64c0cdca60762c40949c263d24f7441914ad97ff5e687d1d12cd1ca6e67ae489",
+      "summary": {
+        "all": {
+          "ndvi": {
+            "n": 48324,
+            "mean": 0.45056
+          },
+          "nbr": {
+            "n": 48324,
+            "mean": 0.44388
+          },
+          "water": {
+            "n": 48334,
+            "mean": 0.13019
+          }
+        },
+        "within_100m": {
+          "ndvi": {
+            "n": 2411,
+            "mean": 0.60641
+          },
+          "nbr": {
+            "n": 2411,
+            "mean": 0.4937
+          },
+          "water": {
+            "n": 2411,
+            "mean": 0.0027
+          }
+        },
+        "within_300m": {
+          "ndvi": {
+            "n": 7520,
+            "mean": 0.57036
+          },
+          "nbr": {
+            "n": 7520,
+            "mean": 0.46182
+          },
+          "water": {
+            "n": 7521,
+            "mean": 0.01034
+          }
+        }
+      },
+      "cdr": {
+        "baseline_quarters": 3,
+        "status": "insufficient_baseline"
+      },
+      "map": "1993-Q3.geojson"
+    },
+    "1993-Q4": {
+      "catalog_url": "https://planetarycomputer.microsoft.com/api/stac/v1/search?collections=landsat-c2-l2&bbox=-95.50286560141097%2C29.464696263856013%2C-94.91949615085258%2C29.705425842997727&datetime=1993-10-01T00%3A00%3A00Z%2F1993-12-31T23%3A59%3A59Z&limit=100",
+      "eligible_scenes": 7,
+      "scenes": [
+        {
+          "id": "LT05_L2SP_025039_19931130_02_T1",
+          "datetime": "1993-11-30T16:12:32.763013Z",
+          "cloud_cover": 30.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19931130_20200913_02_T1/LT05_L2SP_025039_19931130_20200913_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19931130_20200913_02_T1/LT05_L2SP_025039_19931130_20200913_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19931130_20200913_02_T1/LT05_L2SP_025039_19931130_20200913_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19931130_20200913_02_T1/LT05_L2SP_025039_19931130_20200913_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19931130_20200913_02_T1/LT05_L2SP_025039_19931130_20200913_02_T1_QA_RADSAT.TIF"
+          }
+        },
+        {
+          "id": "LT05_L2SP_025039_19931216_02_T1",
+          "datetime": "1993-12-16T16:12:25.993038Z",
+          "cloud_cover": 35.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19931216_20200913_02_T1/LT05_L2SP_025039_19931216_20200913_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19931216_20200913_02_T1/LT05_L2SP_025039_19931216_20200913_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19931216_20200913_02_T1/LT05_L2SP_025039_19931216_20200913_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19931216_20200913_02_T1/LT05_L2SP_025039_19931216_20200913_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/039/LT05_L2SP_025039_19931216_20200913_02_T1/LT05_L2SP_025039_19931216_20200913_02_T1_QA_RADSAT.TIF"
+          }
+        },
+        {
+          "id": "LT05_L2SP_025040_19931130_02_T1",
+          "datetime": "1993-11-30T16:12:56.580063Z",
+          "cloud_cover": 54.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19931130_20200913_02_T1/LT05_L2SP_025040_19931130_20200913_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19931130_20200913_02_T1/LT05_L2SP_025040_19931130_20200913_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19931130_20200913_02_T1/LT05_L2SP_025040_19931130_20200913_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19931130_20200913_02_T1/LT05_L2SP_025040_19931130_20200913_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19931130_20200913_02_T1/LT05_L2SP_025040_19931130_20200913_02_T1_QA_RADSAT.TIF"
+          }
+        },
+        {
+          "id": "LT05_L2SP_025040_19931216_02_T1",
+          "datetime": "1993-12-16T16:12:49.812006Z",
+          "cloud_cover": 69.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19931216_20200913_02_T1/LT05_L2SP_025040_19931216_20200913_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19931216_20200913_02_T1/LT05_L2SP_025040_19931216_20200913_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19931216_20200913_02_T1/LT05_L2SP_025040_19931216_20200913_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19931216_20200913_02_T1/LT05_L2SP_025040_19931216_20200913_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/1993/025/040/LT05_L2SP_025040_19931216_20200913_02_T1/LT05_L2SP_025040_19931216_20200913_02_T1_QA_RADSAT.TIF"
+          }
+        }
+      ],
+      "collected": "2026-12-20",
+      "status": "sampled",
+      "archive": "1993-Q4.npz",
+      "sha256": "27eb1f789f5323099571b25549314f59be68ac4487069c4b8c124f3165e4da42",
+      "summary": {
+        "all": {
+          "ndvi": {
+            "n": 23924,
+            "mean": 0.31952
+          },
+          "nbr": {
+            "n": 23924,
+            "mean": 0.279
+          },
+          "water": {
+            "n": 24110,
+            "mean": 0.08765
+          }
+        },
+        "within_100m": {
+          "ndvi": {
+            "n": 1104,
+            "mean": 0.42142
+          },
+          "nbr": {
+            "n": 1104,
+            "mean": 0.33755
+          },
+          "water": {
+            "n": 1104,
+            "mean": 0.00543
+          }
+        },
+        "within_300m": {
+          "ndvi": {
+            "n": 3507,
+            "mean": 0.39157
+          },
+          "nbr": {
+            "n": 3507,
+            "mean": 0.31001
+          },
+          "water": {
+            "n": 3507,
+            "mean": 0.01269
+          }
+        }
+      },
+      "cdr": {
+        "baseline_quarters": 3,
+        "status": "insufficient_baseline"
+      },
+      "map": "1993-Q4.geojson"
     }
   },
   "config": {

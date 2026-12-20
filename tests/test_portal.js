@@ -1,0 +1,8 @@
+"use strict";
+const test=require("node:test"),assert=require("node:assert/strict");
+const {stats,paths,layerPeriods,specs}=require("../assets/portal.js");
+test("missing archives do not become zero observations",()=>{assert.equal(stats("rain",null)[0],"Not available");assert.equal(stats("rain",{})[0],"Unknown coverage");assert.equal(stats("rain",{observation_count:0})[0],"0 days");});
+test("counts distinguish sampled quarters and resolved entries",()=>{assert.equal(stats("sat",{periods:{a:{status:"sampled"},b:{status:"no_valid_samples"}}})[0],"1 sampled quarters");assert.equal(stats("water",{years:{2022:{records:3},2023:{records:4}}})[0],"7 source records");});
+test("only declared map files appear and invalid paths are excluded",()=>{const d={periods:{"2023-Q2":{map:"q2.geojson"},"2023-Q3":{status:"waiting"},"2023-Q4":{map:"../unsafe"},"2024-Q1":{map:"q1.geojson"}}};assert.deepEqual(layerPeriods("cdr",d).map(r=>r[0]),["2024-Q1","2023-Q2"]);assert.equal(layerPeriods("land",null).length,0);});
+test("zero is a real value only with positive observation support",()=>{assert.equal(specs.cdr.metric({individual_baseline_r:0,individual_baseline_n:2}),0);assert.equal(specs.cdr.metric({individual_baseline_r:0,individual_baseline_n:0}),null);assert.equal(specs.ndvi.metric({ndvi:{mean:0,n:1}}),0);assert.equal(specs.event.metric({score:{event_minus_pre:0,n:0}}),null);});
+test("catalogue exposes yearly paths and archive checksums, not invented files",()=>{const p=paths("water",{years:{2023:{file:"results/2023.csv",sha256:"abc"},2024:{records:0}}});assert.deepEqual(p.at(-1),{label:"2023 water-quality CSV",file:"results/2023.csv",sha:"abc"});assert.equal(paths("rain",{observation_count:0}).length,0);assert.equal(paths("sat",null).length,0);});

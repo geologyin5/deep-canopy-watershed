@@ -1,0 +1,77 @@
+name: Harvey evidence archive
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/harvey-evidence.yml']
+permissions:
+  contents: write
+concurrency:
+  group: watershed-archive-writes
+  cancel-in-progress: false
+jobs:
+  evidence:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements-satellite.txt
+      - name: Scientific regression tests
+        run: python -m unittest discover -s tests -v
+      - name: Collect bounded historical evidence
+        timeout-minutes: 48
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          echo "## Harvey evidence: per-source collection status" >> "$GITHUB_STEP_SUMMARY"
+          checkpoint () {
+            git add -- "$@"
+            if git diff --cached --quiet; then return 0; fi
+            git commit -m "Checkpoint Harvey independent evidence"
+            for attempt in 1 2 3; do
+              if git pull --rebase origin main && git push origin HEAD:main; then return 0; fi
+              sleep 10
+            done
+            return 1
+          }
+          for year in 2016 2017 2018; do
+            if timeout --kill-after=15s 4m python -m scripts.collect_environment --year "$year"; then
+              checkpoint data/environment/
+              echo "- $year rainfall and hydrology: archive updated; inspect record counts." >> "$GITHUB_STEP_SUMMARY"
+            else
+              echo "::warning::$year archive collection failed or timed out"
+              echo "- $year: unavailable or incomplete; no placeholder values." >> "$GITHUB_STEP_SUMMARY"
+              git restore --worktree data/environment/
+              git clean -f -- data/environment/
+            fi
+          done
+          mkdir -p data/harvey/clear-creek
+          if timeout --kill-after=15s 12m python -m scripts.harvey_evidence land; then
+            checkpoint data/harvey/clear-creek/land2016.npz data/harvey/clear-creek/land2016.json
+            echo "- Pre-event land cover: source-derived sample checkpoint." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "::warning::2016 land cover unavailable; no categorical values synthesized"
+            echo "- Land cover: unavailable or incomplete." >> "$GITHUB_STEP_SUMMARY"
+          fi
+          if timeout --kill-after=15s 14m python -m scripts.harvey_evidence flood; then
+            checkpoint data/harvey/clear-creek/flood2017.npz data/harvey/clear-creek/flood2017.json data/harvey/clear-creek/flood2017.geojson
+            echo "- Independently produced modeled flood extent: checkpointed; outside polygons remains unknown." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "::warning::No verified flood extent collected"
+            echo "- Flood extent: unavailable; no dry/flood classification fabricated." >> "$GITHUB_STEP_SUMMARY"
+          fi
+          # Generate the report from durable checkpoints only; discard incomplete worktree writes.
+          git restore --worktree data/environment/
+          git restore --worktree -- data/harvey/clear-creek/ 2>/dev/null || true
+          git clean -f -- data/harvey/clear-creek/
+          timeout --kill-after=15s 4m python -m scripts.harvey_evidence report
+          checkpoint data/harvey/clear-creek/report.json data/harvey/clear-creek/index.html
+          echo "Report generated from verified available data. A successful job does not imply every source was available." >> "$GITHUB_STEP_SUMMARY"

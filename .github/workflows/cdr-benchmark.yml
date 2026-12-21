@@ -1,0 +1,43 @@
+name: CDR benchmark
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/cdr-benchmark.yml', 'scripts/cdr_benchmark.py', 'tests/test_cdr_benchmark.py']
+permissions:
+  contents: write
+concurrency:
+  group: watershed-archive-writes
+  cancel-in-progress: false
+jobs:
+  benchmark:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-satellite.txt
+      - name: Validate methods and branding
+        run: python -m unittest discover -s tests -v
+      - name: Matched CDR versus raw index benchmark
+        timeout-minutes: 28
+        env:
+          OPENBLAS_NUM_THREADS: '2'
+          OMP_NUM_THREADS: '2'
+        run: |
+          set -euo pipefail
+          timeout --kill-after=15s 26m python -m scripts.cdr_benchmark
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/cdr-benchmark/clear-creek/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish CDR and conventional indices on matched holdouts'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+          echo 'No downloads; future spectral targets, not CDR labels; matched event and spatial holdouts.' >> "$GITHUB_STEP_SUMMARY"

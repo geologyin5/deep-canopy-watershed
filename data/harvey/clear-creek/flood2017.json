@@ -1,0 +1,41 @@
+{
+  "product": "FEMA Harvey riverine depth/flood polygon layer, ArcGIS archive",
+  "layer": "https://services.arcgis.com/VZFBz62gxB8VrbIS/ArcGIS/rest/services/HurricaneHarvey_Floodplain/FeatureServer/16",
+  "sources": [
+    {
+      "url": "https://services.arcgis.com/VZFBz62gxB8VrbIS/ArcGIS/rest/services/HurricaneHarvey_Floodplain/FeatureServer/16/query?where=1%3D1&geometry=-95.50286560141097%2C29.464696263856013%2C-94.91949615085258%2C29.705425842997727&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&returnIdsOnly=true&f=json",
+      "sha256": "d295cfa9740b79e97da629da94e8c2a4b1faa82f7511a045156e50ce8f9b0603"
+    },
+    {
+      "url": "https://services.arcgis.com/VZFBz62gxB8VrbIS/ArcGIS/rest/services/HurricaneHarvey_Floodplain/FeatureServer/16/query?objectIds=253%2C254%2C255%2C256%2C257%2C258%2C259%2C260%2C261%2C262%2C263%2C264%2C265%2C266%2C267%2C268%2C269%2C270&outFields=%2A&returnGeometry=true&outSR=4326&geometryPrecision=6&f=geojson",
+      "sha256": "479c98f4621198f0792aa442feaa4dec5348fef1311a45587702ab5a3723cf8e"
+    }
+  ],
+  "grid": {
+    "transform": [
+      120.0,
+      0.0,
+      257520.0,
+      0.0,
+      -120.0,
+      3288000.0
+    ],
+    "shape": [
+      222,
+      472
+    ],
+    "epsg": 32615,
+    "n": 53607
+  },
+  "mapped_centers": 5773,
+  "outside_or_unknown_centers": 47834,
+  "outside_semantics": "outside mapped polygon; not verified non-inundated, no modeled coverage mask",
+  "archive_sha256": "01f4feedd5441de296d73fda9b9989d532a32b01670c3e8c417ee8561f697661",
+  "map_sha256": "181d6d1b2f667d037176c238178d7e193e2c16a99eac87a62eb337cfc5014fa3",
+  "prior_attempts": [
+    {
+      "layer": "https://arcgis.cuahsi.org/arcgis/rest/services/MaximumFloodExtents_Harvey2017/MapServer/0",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+    }
+  ]
+}

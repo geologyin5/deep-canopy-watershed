@@ -4,7 +4,7 @@ on:
     branches: [main]
   workflow_dispatch:
   workflow_run:
-    workflows: ["Watershed rainfall archive", "Watershed station and water-quality archive", "Watershed hydrology and regional rainfall", "Watershed satellite archive", "Watershed land-cover archive", "Harvey evidence archive", "Harvey terrain and recovery", "Multi-disturbance research", "Event transfer and placebo validation"]
+    workflows: ["Watershed rainfall archive", "Watershed station and water-quality archive", "Watershed hydrology and regional rainfall", "Watershed satellite archive", "Watershed land-cover archive", "Harvey evidence archive", "Harvey terrain and recovery", "Multi-disturbance research", "Event transfer and placebo validation", "CDR benchmark"]
     types: [completed]
     branches: [main]
 permissions:
@@ -35,6 +35,7 @@ jobs:
           mkdir -p _site
           cp *.html _site/
           cp -r assets data _site/
+          python -m scripts.brand_site --site _site
           python -m scripts.build_validation --output _site/data/validation/clear-creek
           python -m scripts.reference_study --output _site/data/reference/clear-creek
           python -m scripts.cdr_maps --output _site/data/cdr-map/clear-creek

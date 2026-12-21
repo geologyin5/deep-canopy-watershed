@@ -1,0 +1,95 @@
+name: Disturbance severity research
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/event-severity.yml', 'scripts/event_severity.py', 'tests/test_event_severity.py']
+permissions:
+  contents: write
+concurrency:
+  group: watershed-archive-writes
+  cancel-in-progress: false
+jobs:
+  severity:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 59
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-satellite.txt
+      - name: Validate methods
+        run: python -m unittest discover -s tests -v
+      - name: Collect 1991–2020 seasonal weather reference
+        timeout-minutes: 8
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if timeout --kill-after=15s 7m python -m scripts.event_severity --baseline; then
+            git add data/event-severity/clear-creek/baseline.json
+            if ! git diff --cached --quiet; then
+              git commit -m 'Archive ERA5 seasonal weather reference summaries'
+              git pull --rebase origin main
+              git push origin HEAD:main
+            fi
+          else
+            echo "::warning::Reference unavailable; seasonal anomalies remain missing."
+          fi
+      - name: Collect six hourly event quarters as daily summaries
+        timeout-minutes: 20
+        shell: bash
+        run: |
+          set -euo pipefail
+          for event in ike-2008 drought-2011 harvey-2017 freeze-2021 drought-2023 beryl-2024; do
+            if timeout --kill-after=15s 165s python -m scripts.event_severity --event "$event"; then
+              git add "data/event-severity/clear-creek/$event.json"
+              if ! git diff --cached --quiet; then
+                git commit -m "Archive event weather severity $event"
+                git pull --rebase origin main
+                git push origin HEAD:main
+              fi
+            else
+              echo "::warning::Weather for $event unavailable, no substitute values."
+            fi
+          done
+      - name: Fill three missing event gauge archive years
+        timeout-minutes: 14
+        shell: bash
+        run: |
+          set -euo pipefail
+          path=data/environment/clear-creek
+          years=$(python -c 'import json; y=json.load(open("data/environment/clear-creek/manifest.json"))["years"]; print(*[i for i in (2011,2021,2024) if str(i) not in y])')
+          for year in $years; do
+            if timeout --kill-after=15s 4m python -m scripts.collect_environment --year "$year"; then
+              git add -- "$path"
+              if ! git diff --cached --quiet; then
+                git commit -m "Checkpoint event hydrology and daily rainfall $year"
+                git pull --rebase origin main
+                git push origin HEAD:main
+              fi
+            else
+              git restore --worktree -- "$path"
+              git clean -f -- "$path/"
+              echo "::warning::Gauge/rainfall archive $year not completed."
+            fi
+          done
+      - name: Severity analysis and weather-assisted event transfer
+        timeout-minutes: 10
+        env:
+          OPENBLAS_NUM_THREADS: '2'
+          OMP_NUM_THREADS: '2'
+        run: |
+          set -euo pipefail
+          timeout --kill-after=15s 9m python -m scripts.event_severity --report
+          git add data/event-severity/clear-creek/report.json data/event-severity/clear-creek/summary.json data/event-severity/clear-creek/models.csv data/event-severity/clear-creek/severity.csv data/event-severity/clear-creek/index.html
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish six-event severity and weather-assisted spatial holdout comparisons'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+          echo 'Regional modeled exposure; no causal local flood or disturbance inference.' >> "$GITHUB_STEP_SUMMARY"

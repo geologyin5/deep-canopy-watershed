@@ -1,0 +1,1383 @@
+{
+  "scope": "ERA5 via Open-Meteo, 0.25-degree regional grid, four archived grid centers; hourly 2 m temperature, precipitation, 10 m wind and gust estimates. UTC analysis windows, not local civil dates; precipitation includes modeled solid precipitation water equivalent. Short storm/freeze windows are preselected around independently documented regional events, not local landfall or exposure boundaries. Drought windows are full Q3. ERA5 may smooth wind extremes, coastal flooding and precipitation; no direct storm-surge or flood-depth estimate. Hours at or below 0°C and at or above 35°C count hourly values, not continuous freezing duration or actual tissue temperature. 1991–2020 seasonal comparisons use complete same-grid seasonal daily estimates; full reference is a 30-year sample, not station climate normals. Only Harvey has independent mapped inundation in this archive; other events' flooding is unknown.",
+  "model_scope": "Exploratory Q3 leave-event-group-out and buffered spatial holdout only, with the 2023–2024 overlap held together. Same paired dry Landsat pre/event outcomes, historical features censored for held event triplets, fixed ridge penalty and training-only scaling. Nearest of four ERA5 regional grid centers assigned to each sample; identical complete-case observations across models. Climate predictors are seasonal precipitation anomaly, maximum daily precipitation, mean daily maximum temperature anomaly, and maximum hourly wind; 1991–2020 climate comparator excludes all named event triplet years. Not independent at the sample-center level: four grid cells and few event groups. Only score differences, not ecological recovery or causal attribution. Freeze is excluded from pooled transfer because no other Q1 event exists. No claim that wind, temperature or rain predictors measure local physical disturbance; no landfall, flood flag or gauge reading transferred to unrelated centers.",
+  "events": [
+    {
+      "id": "ike-2008",
+      "title": "Hurricane Ike",
+      "window": [
+        "2008-09-12",
+        "2008-09-14"
+      ],
+      "status": "weather pending",
+      "gauge": {
+        "status": "verified archive",
+        "sha256": "d0e742068f8cfdc298172a5f6c332c07d2f8844cd5ce3a9d0f3854fd3d430a84",
+        "rows": [
+          {
+            "station": "USGS-08076997",
+            "parameter": "00060",
+            "series": "e86094d15d014ca2a2e35ba09aa7b542",
+            "unit": "ft^3/s",
+            "days": 3,
+            "expected": 3,
+            "max_daily_mean": 1180.0,
+            "median_daily_mean": 977.0
+          },
+          {
+            "station": "USGS-08076997",
+            "parameter": "00065",
+            "series": "559a72e8735f44a2a43d94d172c8ed0d",
+            "unit": "ft",
+            "days": 3,
+            "expected": 3,
+            "max_daily_mean": 39.91,
+            "median_daily_mean": 39.71
+          }
+        ],
+        "rule": "Approved unqualified daily means, same station/series/unit; full window required; not instantaneous peak or flood depth."
+      },
+      "inundation": "Unknown; no verified event map"
+    },
+    {
+      "id": "drought-2011",
+      "title": "2011 dry year (summer comparison)",
+      "window": [
+        "2011-07-01",
+        "2011-09-30"
+      ],
+      "status": "weather archived",
+      "gauge": {
+        "status": "verified archive",
+        "sha256": "57d03eb694334dbc7d7ed9662421317266332da5c1d55e7b01dfadc283dfbaf4",
+        "rows": [
+          {
+            "station": "USGS-08076997",
+            "parameter": "00060",
+            "series": "e86094d15d014ca2a2e35ba09aa7b542",
+            "unit": "ft^3/s",
+            "days": 92,
+            "expected": 92,
+            "max_daily_mean": 49.0,
+            "median_daily_mean": 6.13
+          },
+          {
+            "station": "USGS-08076997",
+            "parameter": "00065",
+            "series": "559a72e8735f44a2a43d94d172c8ed0d",
+            "unit": "ft",
+            "days": 92,
+            "expected": 92,
+            "max_daily_mean": 30.87,
+            "median_daily_mean": 30.15
+          }
+        ],
+        "rule": "Approved unqualified daily means, same station/series/unit; full window required; not instantaneous peak or flood depth."
+      },
+      "inundation": "Unknown; no verified event map",
+      "cells": [
+        {
+          "cell": "29.5000,-95.2500",
+          "quarter": {
+            "hours": 2208,
+            "rain_mm": 109.9,
+            "minimum_c": 16.2,
+            "maximum_c": 39.5,
+            "mean_daily_max_c": 34.75326086956522,
+            "hours_at_or_below_0c": 0,
+            "hours_at_or_above_35c": 190,
+            "max_daily_rain_mm": 18.6,
+            "max_hourly_wind_ms": 9.9,
+            "max_hourly_gust_ms": 18.5
+          },
+          "event_window": {
+            "hours": 2208,
+            "rain_mm": 109.9,
+            "minimum_c": 16.2,
+            "maximum_c": 39.5,
+            "mean_daily_max_c": 34.75326086956522,
+            "hours_at_or_below_0c": 0,
+            "hours_at_or_above_35c": 190,
+            "max_daily_rain_mm": 18.6,
+            "max_hourly_wind_ms": 9.9,
+            "max_hourly_gust_ms": 18.5
+          },
+          "seasonal_reference": {
+            "years": [
+              1991,
+              1992,
+              1993,
+              1994,
+              1995,
+              1996,
+              1997,
+              1998,
+              1999,
+              2000,
+              2001,
+              2002,
+              2003,
+              2004,
+              2005,
+              2006,
+              2007,
+              2008,
+              2009,
+              2010,
+              2011,
+              2012,
+              2013,
+              2014,
+              2015,
+              2016,
+              2017,
+              2018,
+              2019,
+              2020
+            ],
+            "rain_mm": 317.9266666666667,
+            "mean_daily_max_c": 32.04228260869566
+          },
+          "rain_anomaly_mm": -208.02666666666667,
+          "temperature_anomaly_c": 2.7109782608695596
+        },
+        {
+          "cell": "29.5000,-95.0000",
+          "quarter": {
+            "hours": 2208,
+            "rain_mm": 139.7,
+            "minimum_c": 16.5,
+            "maximum_c": 39.4,
+            "mean_daily_max_c": 33.491304347826095,
+            "hours_at_or_below_0c": 0,
+            "hours_at_or_above_35c": 70,
+            "max_daily_rain_mm": 32.599999999999994,
+            "max_hourly_wind_ms": 10.53,
+            "max_hourly_gust_ms": 19.9
+          },
+          "event_window": {
+            "hours": 2208,
+            "rain_mm": 139.7,
+            "minimum_c": 16.5,
+            "maximum_c": 39.4,
+            "mean_daily_max_c": 33.491304347826095,
+            "hours_at_or_below_0c": 0,
+            "hours_at_or_above_35c": 70,
+            "max_daily_rain_mm": 32.599999999999994,
+            "max_hourly_wind_ms": 10.53,
+            "max_hourly_gust_ms": 19.9
+          },
+          "seasonal_reference": {
+            "years": [
+              1991,
+              1992,
+              1993,
+              1994,
+              1995,
+              1996,
+              1997,
+              1998,
+              1999,
+              2000,
+              2001,
+              2002,
+              2003,
+              2004,
+              2005,
+              2006,
+              2007,
+              2008,
+              2009,
+              2010,
+              2011,
+              2012,
+              2013,
+              2014,
+              2015,
+              2016,
+              2017,
+              2018,
+              2019,
+              2020
+            ],
+            "rain_mm": 332.5433333333333,
+            "mean_daily_max_c": 31.52105072463768
+          },
+          "rain_anomaly_mm": -192.8433333333333,
+          "temperature_anomaly_c": 1.970253623188416
+        },
+        {
+          "cell": "29.5000,-95.5000",
+          "quarter": {
+            "hours": 2208,
+            "rain_mm": 98.9,
+            "minimum_c": 16.0,
+            "maximum_c": 40.2,
+            "mean_daily_max_c": 35.9608695652174,
+            "hours_at_or_below_0c": 0,
+            "hours_at_or_above_35c": 308,
+            "max_daily_rain_mm": 12.9,
+            "max_hourly_wind_ms": 9.06,
+            "max_hourly_gust_ms": 17.3
+          },
+          "event_window": {
+            "hours": 2208,
+            "rain_mm": 98.9,
+            "minimum_c": 16.0,
+            "maximum_c": 40.2,
+            "mean_daily_max_c": 35.9608695652174,
+            "hours_at_or_below_0c": 0,
+            "hours_at_or_above_35c": 308,
+            "max_daily_rain_mm": 12.9,
+            "max_hourly_wind_ms": 9.06,
+            "max_hourly_gust_ms": 17.3
+          },
+          "seasonal_reference": {
+            "years": [
+              1991,
+              1992,
+              1993,
+              1994,
+              1995,
+              1996,
+              1997,
+              1998,
+              1999,
+              2000,
+              2001,
+              2002,
+              2003,
+              2004,
+              2005,
+              2006,
+              2007,
+              2008,
+              2009,
+              2010,
+              2011,
+              2012,
+              2013,
+              2014,
+              2015,
+              2016,
+              2017,
+              2018,
+              2019,
+              2020
+            ],
+            "rain_mm": 300.0,
+            "mean_daily_max_c": 32.737463768115944
+          },
+          "rain_anomaly_mm": -201.1,
+          "temperature_anomaly_c": 3.2234057971014565
+        },
+        {
+          "cell": "29.7500,-95.0000",
+          "quarter": {
+            "hours": 2208,
+            "rain_mm": 153.8,
+            "minimum_c": 15.0,
+            "maximum_c": 40.8,
+            "mean_daily_max_c": 35.14565217391304,
+            "hours_at_or_below_0c": 0,
+            "hours_at_or_above_35c": 239,
+            "max_daily_rain_mm": 31.1,
+            "max_hourly_wind_ms": 9.81,
+            "max_hourly_gust_ms": 20.2
+          },
+          "event_window": {
+            "hours": 2208,
+            "rain_mm": 153.8,
+            "minimum_c": 15.0,
+            "maximum_c": 40.8,
+            "mean_daily_max_c": 35.14565217391304,
+            "hours_at_or_below_0c": 0,
+            "hours_at_or_above_35c": 239,
+            "max_daily_rain_mm": 31.1,
+            "max_hourly_wind_ms": 9.81,
+            "max_hourly_gust_ms": 20.2
+          },
+          "seasonal_reference": {
+            "years": [
+              1991,
+              1992,
+              1993,
+              1994,
+              1995,
+              1996,
+              1997,
+              1998,
+              1999,
+              2000,
+              2001,
+              2002,
+              2003,
+              2004,
+              2005,
+              2006,
+              2007,
+              2008,
+              2009,
+              2010,
+              2011,
+              2012,
+              2013,
+              2014,
+              2015,
+              2016,
+              2017,
+              2018,
+              2019,
+              2020
+            ],
+            "rain_mm": 341.60999999999996,
+            "mean_daily_max_c": 32.434565217391295
+          },
+          "rain_anomaly_mm": -187.80999999999995,
+          "temperature_anomaly_c": 2.711086956521747
+        }
+      ]
+    },
+    {
+      "id": "harvey-2017",
+      "title": "Hurricane Harvey",
+      "window": [
+        "2017-08-25",
+        "2017-08-31"
+      ],
+      "status": "weather archived",
+      "gauge": {
+        "status": "verified archive",
+        "sha256": "bf0ae61111153cd085da87e2d4127acd11c9933ee63c9a83fb2880249c7fb432",
+        "rows": [
+          {
+            "station": "USGS-08076997",
+            "parameter": "00060",
+            "series": "e86094d15d014ca2a2e35ba09aa7b542",
+            "unit": "ft^3/s",
+            "days": 7,
+            "expected": 7,
+            "max_daily_mean": 4270.0,
+            "median_daily_mean": 2820.0
+          },
+          {
+            "station": "USGS-08076997",
+            "parameter": "00065",
+            "series": "559a72e8735f44a2a43d94d172c8ed0d",
+            "unit": "ft",
+            "days": 7,
+            "expected": 7,
+            "max_daily_mean": 47.09,
+            "median_daily_mean": 44.83
+          }
+        ],
+        "rule": "Approved unqualified daily means, same station/series/unit; full window required; not instantaneous peak or flood depth."
+      },
+      "inundation": {
+        "mapped_centers": 5773,
+        "outside_or_unknown_centers": 47834,
+        "scope": "outside mapped polygon; not verified non-inundated, no modeled coverage mask",
+        "sha256": "01f4feedd5441de296d73fda9b9989d532a32b01670c3e8c417ee8561f697661"
+      },
+      "cells": [
+        {
+          "cell": "29.5000,-95.2500",
+          "quarter": {
+            "hours": 2208,
+            "rain_mm": 724.2,
+            "minimum_c": 15.3,
+            "maximum_c": 34.9,
+            "mean_daily_max_c": 31.40434782608696,
+            "hours_at_or_below_0c": 0,
+            "hours_at_or_above_35c": 0,
+            "max_daily_rain_mm": 111.6,
+            "max_hourly_wind_ms": 10.97,
+            "max_hourly_gust_ms": 19.5
+          },
+          "event_window": {
+            "hours": 168,
+            "rain_mm": 418.1,
+            "minimum_c": 22.2,
+            "maximum_c": 32.6,
+            "mean_daily_max_c": 28.057142857142853,
+            "hours_at_or_below_0c": 0,
+            "hours_at_or_above_35c": 0,
+            "max_daily_rain_mm": 111.6,
+            "max_hourly_wind_ms": 10.97,
+            "max_hourly_gust_ms": 19.5
+          },
+          "seasonal_reference": {
+            "years": [
+              1991,
+              1992,
+              1993,
+              1994,
+              1995,
+              1996,
+              1997,
+              1998,
+              1999,
+              2000,
+              2001,
+              2002,
+              2003,
+              2004,
+              2005,
+              2006,
+              2007,
+              2008,
+              2009,
+              2010,
+              2011,
+              2012,
+              2013,
+              2014,
+              2015,
+              2016,
+              2017,
+              2018,
+              2019,
+              2020
+            ],
+            "rain_mm": 317.9266666666667,
+            "mean_daily_max_c": 32.04228260869566
+          },
+          "rain_anomaly_mm": 406.27333333333337,
+          "temperature_anomaly_c": -0.6379347826086992
+        },
+        {
+          "cell": "29.5000,-95.0000",
+          "quarter": {
+            "hours": 2208,
+            "rain_mm": 788.5000000000002,
+            "minimum_c": 16.0,
+            "maximum_c": 33.5,
+            "mean_daily_max_c": 30.980434782608693,
+            "hours_at_or_below_0c": 0,
+            "hours_at_or_above_35c": 0,
+            "max_daily_rain_mm": 132.8,
+            "max_hourly_wind_ms": 12.27,
+            "max_hourly_gust_ms": 21.1
+          },
+          "event_window": {
+            "hours": 168,
+            "rain_mm": 450.20000000000005,
+            "minimum_c": 22.1,
+            "maximum_c": 32.3,
+            "mean_daily_max_c": 27.82857142857143,
+            "hours_at_or_below_0c": 0,
+            "hours_at_or_above_35c": 0,
+            "max_daily_rain_mm": 132.8,
+            "max_hourly_wind_ms": 12.27,
+            "max_hourly_gust_ms": 21.1
+          },
+          "seasonal_reference": {
+            "years": [
+              1991,
+              1992,
+              1993,
+              1994,
+              1995,
+              1996,
+              1997,
+              1998,
+              1999,
+              2000,
+              2001,
+              2002,
+              2003,
+              2004,
+              2005,
+              2006,
+              2007,
+              2008,
+              2009,
+              2010,
+              2011,
+              2012,
+              2013,
+              2014,
+              2015,
+              2016,
+              2017,
+              2018,
+              2019,
+              2020
+            ],
+            "rain_mm": 332.5433333333333,
+            "mean_daily_max_c": 31.52105072463768
+          },
+          "rain_anomaly_mm": 455.95666666666693,
+          "temperature_anomaly_c": -0.5406159420289853
+        },
+        {
+          "cell": "29.5000,-95.5000",
+          "quarter": {
+            "hours": 2208,
+            "rain_mm": 654.5,
+            "minimum_c": 14.9,
+            "maximum_c": 37.9,
+            "mean_daily_max_c": 32.09347826086956,
+            "hours_at_or_below_0c": 0,
+            "hours_at_or_above_35c": 10,
+            "max_daily_rain_mm": 111.3,
+            "max_hourly_wind_ms": 10.65,
+            "max_hourly_gust_ms": 20.3
+          },
+          "event_window": {
+            "hours": 168,
+            "rain_mm": 405.8,
+            "minimum_c": 21.6,
+            "maximum_c": 32.6,
+            "mean_daily_max_c": 28.142857142857142,
+            "hours_at_or_below_0c": 0,
+            "hours_at_or_above_35c": 0,
+            "max_daily_rain_mm": 111.3,
+            "max_hourly_wind_ms": 10.65,
+            "max_hourly_gust_ms": 20.3
+          },
+          "seasonal_reference": {
+            "years": [
+              1991,
+              1992,
+              1993,
+              1994,
+              1995,
+              1996,
+              1997,
+              1998,
+              1999,
+              2000,
+              2001,
+              2002,
+              2003,
+              2004,
+              2005,
+              2006,
+              2007,
+              2008,
+              2009,
+              2010,
+              2011,
+              2012,
+              2013,
+              2014,
+              2015,
+              2016,
+              2017,
+              2018,
+              2019,
+              2020
+            ],
+            "rain_mm": 300.0,
+            "mean_daily_max_c": 32.737463768115944
+          },
+          "rain_anomaly_mm": 354.5,
+          "temperature_anomaly_c": -0.6439855072463843
+        },
+        {
+          "cell": "29.7500,-95.0000",
+          "quarter": {
+            "hours": 2208,
+            "rain_mm": 844.8000000000001,
+            "minimum_c": 15.0,
+            "maximum_c": 34.5,
+            "mean_daily_max_c": 31.390217391304354,
+            "hours_at_or_below_0c": 0,
+            "hours_at_or_above_35c": 0,
+            "max_daily_rain_mm": 151.9,
+            "max_hourly_wind_ms": 10.9,
+            "max_hourly_gust_ms": 20.5
+          },
+          "event_window": {
+            "hours": 168,
+            "rain_mm": 499.5,
+            "minimum_c": 21.5,
+            "maximum_c": 32.5,
+            "mean_daily_max_c": 27.271428571428572,
+            "hours_at_or_below_0c": 0,
+            "hours_at_or_above_35c": 0,
+            "max_daily_rain_mm": 151.9,
+            "max_hourly_wind_ms": 10.9,
+            "max_hourly_gust_ms": 20.5
+          },
+          "seasonal_reference": {
+            "years": [
+              1991,
+              1992,
+              1993,
+              1994,
+              1995,
+              1996,
+              1997,
+              1998,
+              1999,
+              2000,
+              2001,
+              2002,
+              2003,
+              2004,
+              2005,
+              2006,
+              2007,
+              2008,
+              2009,
+              2010,
+              2011,
+              2012,
+              2013,
+              2014,
+              2015,
+              2016,
+              2017,
+              2018,
+              2019,
+              2020
+            ],
+            "rain_mm": 341.60999999999996,
+            "mean_daily_max_c": 32.434565217391295
+          },
+          "rain_anomaly_mm": 503.1900000000001,
+          "temperature_anomaly_c": -1.0443478260869412
+        }
+      ]
+    },
+    {
+      "id": "freeze-2021",
+      "title": "February 2021 freeze",
+      "window": [
+        "2021-02-13",
+        "2021-02-20"
+      ],
+      "status": "weather archived",
+      "gauge": {
+        "status": "verified archive",
+        "sha256": "d906a8a5483c37e4a89311e3296b61abe59a87c1742e6cd61864490f0032062a",
+        "rows": [
+          {
+            "station": "USGS-08076997",
+            "parameter": "00060",
+            "series": "e86094d15d014ca2a2e35ba09aa7b542",
+            "unit": "ft^3/s",
+            "days": 8,
+            "expected": 8,
+            "max_daily_mean": 97.6,
+            "median_daily_mean": 36.2
+          },
+          {
+            "station": "USGS-08076997",
+            "parameter": "00065",
+            "series": "559a72e8735f44a2a43d94d172c8ed0d",
+            "unit": "ft",
+            "days": 8,
+            "expected": 8,
+            "max_daily_mean": 32.24,
+            "median_daily_mean": 31.64
+          }
+        ],
+        "rule": "Approved unqualified daily means, same station/series/unit; full window required; not instantaneous peak or flood depth."
+      },
+      "inundation": "Unknown; no verified event map",
+      "cells": [
+        {
+          "cell": "29.5000,-95.2500",
+          "quarter": {
+            "hours": 2160,
+            "rain_mm": 156.5,
+            "minimum_c": -10.9,
+            "maximum_c": 27.1,
+            "mean_daily_max_c": 19.53111111111111,
+            "hours_at_or_below_0c": 64,
+            "hours_at_or_above_35c": 0,
+            "max_daily_rain_mm": 21.799999999999997,
+            "max_hourly_wind_ms": 9.35,
+            "max_hourly_gust_ms": 16.2
+          },
+          "event_window": {
+            "hours": 192,
+            "rain_mm": 28.300000000000004,
+            "minimum_c": -10.9,
+            "maximum_c": 15.0,
+            "mean_daily_max_c": 5.6875,
+            "hours_at_or_below_0c": 60,
+            "hours_at_or_above_35c": 0,
+            "max_daily_rain_mm": 21.6,
+            "max_hourly_wind_ms": 8.88,
+            "max_hourly_gust_ms": 15.2
+          },
+          "seasonal_reference": {
+            "years": [
+              1991,
+              1992,
+              1993,
+              1994,
+              1995,
+              1996,
+              1997,
+              1998,
+              1999,
+              2000,
+              2001,
+              2002,
+              2003,
+              2004,
+              2005,
+              2006,
+              2007,
+              2008,
+              2009,
+              2010,
+              2011,
+              2012,
+              2013,
+              2014,
+              2015,
+              2016,
+              2017,
+              2018,
+              2019,
+              2020
+            ],
+            "rain_mm": 271.4433333333334,
+            "mean_daily_max_c": 19.98335734635735
+          },
+          "rain_anomaly_mm": -114.94333333333338,
+          "temperature_anomaly_c": -0.45224623524624263
+        },
+        {
+          "cell": "29.5000,-95.0000",
+          "quarter": {
+            "hours": 2160,
+            "rain_mm": 157.6,
+            "minimum_c": -10.3,
+            "maximum_c": 27.6,
+            "mean_daily_max_c": 18.88,
+            "hours_at_or_below_0c": 55,
+            "hours_at_or_above_35c": 0,
+            "max_daily_rain_mm": 25.700000000000003,
+            "max_hourly_wind_ms": 9.42,
+            "max_hourly_gust_ms": 15.7
+          },
+          "event_window": {
+            "hours": 192,
+            "rain_mm": 26.9,
+            "minimum_c": -10.3,
+            "maximum_c": 14.0,
+            "mean_daily_max_c": 6.0125,
+            "hours_at_or_below_0c": 55,
+            "hours_at_or_above_35c": 0,
+            "max_daily_rain_mm": 18.8,
+            "max_hourly_wind_ms": 9.42,
+            "max_hourly_gust_ms": 15.7
+          },
+          "seasonal_reference": {
+            "years": [
+              1991,
+              1992,
+              1993,
+              1994,
+              1995,
+              1996,
+              1997,
+              1998,
+              1999,
+              2000,
+              2001,
+              2002,
+              2003,
+              2004,
+              2005,
+              2006,
+              2007,
+              2008,
+              2009,
+              2010,
+              2011,
+              2012,
+              2013,
+              2014,
+              2015,
+              2016,
+              2017,
+              2018,
+              2019,
+              2020
+            ],
+            "rain_mm": 275.73666666666674,
+            "mean_daily_max_c": 19.39630647130647
+          },
+          "rain_anomaly_mm": -118.13666666666674,
+          "temperature_anomaly_c": -0.5163064713064713
+        },
+        {
+          "cell": "29.5000,-95.5000",
+          "quarter": {
+            "hours": 2160,
+            "rain_mm": 159.6,
+            "minimum_c": -11.2,
+            "maximum_c": 28.8,
+            "mean_daily_max_c": 20.098888888888894,
+            "hours_at_or_below_0c": 73,
+            "hours_at_or_above_35c": 0,
+            "max_daily_rain_mm": 21.200000000000003,
+            "max_hourly_wind_ms": 9.59,
+            "max_hourly_gust_ms": 17.4
+          },
+          "event_window": {
+            "hours": 192,
+            "rain_mm": 25.6,
+            "minimum_c": -11.2,
+            "maximum_c": 16.0,
+            "mean_daily_max_c": 5.475,
+            "hours_at_or_below_0c": 68,
+            "hours_at_or_above_35c": 0,
+            "max_daily_rain_mm": 20.9,
+            "max_hourly_wind_ms": 8.43,
+            "max_hourly_gust_ms": 14.8
+          },
+          "seasonal_reference": {
+            "years": [
+              1991,
+              1992,
+              1993,
+              1994,
+              1995,
+              1996,
+              1997,
+              1998,
+              1999,
+              2000,
+              2001,
+              2002,
+              2003,
+              2004,
+              2005,
+              2006,
+              2007,
+              2008,
+              2009,
+              2010,
+              2011,
+              2012,
+              2013,
+              2014,
+              2015,
+              2016,
+              2017,
+              2018,
+              2019,
+              2020
+            ],
+            "rain_mm": 264.46,
+            "mean_daily_max_c": 20.3843549043549
+          },
+          "rain_anomaly_mm": -104.85999999999999,
+          "temperature_anomaly_c": -0.2854660154660067
+        },
+        {
+          "cell": "29.7500,-95.0000",
+          "quarter": {
+            "hours": 2160,
+            "rain_mm": 199.20000000000002,
+            "minimum_c": -11.6,
+            "maximum_c": 27.3,
+            "mean_daily_max_c": 19.39888888888889,
+            "hours_at_or_below_0c": 65,
+            "hours_at_or_above_35c": 0,
+            "max_daily_rain_mm": 34.3,
+            "max_hourly_wind_ms": 8.91,
+            "max_hourly_gust_ms": 16.4
+          },
+          "event_window": {
+            "hours": 192,
+            "rain_mm": 26.900000000000006,
+            "minimum_c": -11.6,
+            "maximum_c": 14.8,
+            "mean_daily_max_c": 5.5375,
+            "hours_at_or_below_0c": 61,
+            "hours_at_or_above_35c": 0,
+            "max_daily_rain_mm": 22.400000000000002,
+            "max_hourly_wind_ms": 7.99,
+            "max_hourly_gust_ms": 15.4
+          },
+          "seasonal_reference": {
+            "years": [
+              1991,
+              1992,
+              1993,
+              1994,
+              1995,
+              1996,
+              1997,
+              1998,
+              1999,
+              2000,
+              2001,
+              2002,
+              2003,
+              2004,
+              2005,
+              2006,
+              2007,
+              2008,
+              2009,
+              2010,
+              2011,
+              2012,
+              2013,
+              2014,
+              2015,
+              2016,
+              2017,
+              2018,
+              2019,
+              2020
+            ],
+            "rain_mm": 295.41,
+            "mean_daily_max_c": 19.799747659747663
+          },
+          "rain_anomaly_mm": -96.21000000000001,
+          "temperature_anomaly_c": -0.40085877085877186
+        }
+      ]
+    },
+    {
+      "id": "drought-2023",
+      "title": "2023 summer drought and heat",
+      "window": [
+        "2023-07-01",
+        "2023-09-30"
+      ],
+      "status": "weather pending",
+      "gauge": {
+        "status": "verified archive",
+        "sha256": "16831a11518cf1e80b7db44bcfd370d3255d34f96ee974e1e40b842145bad447",
+        "rows": [
+          {
+            "station": "USGS-08076997",
+            "parameter": "00060",
+            "series": "e86094d15d014ca2a2e35ba09aa7b542",
+            "unit": "ft^3/s",
+            "days": 92,
+            "expected": 92,
+            "max_daily_mean": 242.0,
+            "median_daily_mean": 8.71
+          },
+          {
+            "station": "USGS-08076997",
+            "parameter": "00065",
+            "series": "559a72e8735f44a2a43d94d172c8ed0d",
+            "unit": "ft",
+            "days": 92,
+            "expected": 92,
+            "max_daily_mean": 33.91,
+            "median_daily_mean": 31.27
+          },
+          {
+            "station": "USGS-08077110",
+            "parameter": "00065",
+            "series": "3dc0bc008942432a971b98a42b49057a",
+            "unit": "ft",
+            "days": 56,
+            "expected": 92,
+            "max_daily_mean": null,
+            "median_daily_mean": null
+          }
+        ],
+        "rule": "Approved unqualified daily means, same station/series/unit; full window required; not instantaneous peak or flood depth."
+      },
+      "inundation": "Unknown; no verified event map"
+    },
+    {
+      "id": "beryl-2024",
+      "title": "Hurricane Beryl",
+      "window": [
+        "2024-07-07",
+        "2024-07-09"
+      ],
+      "status": "weather archived",
+      "gauge": {
+        "status": "verified archive",
+        "sha256": "a55c84770835cc769d2d5fc9878d88f33e3fabd38b584ef87c58bf76949ee476",
+        "rows": [
+          {
+            "station": "USGS-08076997",
+            "parameter": "00060",
+            "series": "e86094d15d014ca2a2e35ba09aa7b542",
+            "unit": "ft^3/s",
+            "days": 3,
+            "expected": 3,
+            "max_daily_mean": 1430.0,
+            "median_daily_mean": 1390.0
+          },
+          {
+            "station": "USGS-08076997",
+            "parameter": "00065",
+            "series": "559a72e8735f44a2a43d94d172c8ed0d",
+            "unit": "ft",
+            "days": 3,
+            "expected": 3,
+            "max_daily_mean": 41.92,
+            "median_daily_mean": 41.3
+          },
+          {
+            "station": "USGS-08077110",
+            "parameter": "00065",
+            "series": "3dc0bc008942432a971b98a42b49057a",
+            "unit": "ft",
+            "days": 3,
+            "expected": 3,
+            "max_daily_mean": 50.56,
+            "median_daily_mean": 48.22
+          }
+        ],
+        "rule": "Approved unqualified daily means, same station/series/unit; full window required; not instantaneous peak or flood depth."
+      },
+      "inundation": "Unknown; no verified event map",
+      "cells": [
+        {
+          "cell": "29.5000,-95.2500",
+          "quarter": {
+            "hours": 2208,
+            "rain_mm": 619.1,
+            "minimum_c": 16.1,
+            "maximum_c": 35.8,
+            "mean_daily_max_c": 32.029347826086955,
+            "hours_at_or_below_0c": 0,
+            "hours_at_or_above_35c": 8,
+            "max_daily_rain_mm": 182.7,
+            "max_hourly_wind_ms": 18.7,
+            "max_hourly_gust_ms": 36.2
+          },
+          "event_window": {
+            "hours": 72,
+            "rain_mm": 191.20000000000002,
+            "minimum_c": 24.7,
+            "maximum_c": 33.7,
+            "mean_daily_max_c": 31.066666666666666,
+            "hours_at_or_below_0c": 0,
+            "hours_at_or_above_35c": 0,
+            "max_daily_rain_mm": 182.7,
+            "max_hourly_wind_ms": 18.7,
+            "max_hourly_gust_ms": 36.2
+          },
+          "seasonal_reference": {
+            "years": [
+              1991,
+              1992,
+              1993,
+              1994,
+              1995,
+              1996,
+              1997,
+              1998,
+              1999,
+              2000,
+              2001,
+              2002,
+              2003,
+              2004,
+              2005,
+              2006,
+              2007,
+              2008,
+              2009,
+              2010,
+              2011,
+              2012,
+              2013,
+              2014,
+              2015,
+              2016,
+              2017,
+              2018,
+              2019,
+              2020
+            ],
+            "rain_mm": 317.9266666666667,
+            "mean_daily_max_c": 32.04228260869566
+          },
+          "rain_anomaly_mm": 301.17333333333335,
+          "temperature_anomaly_c": -0.012934782608702733
+        },
+        {
+          "cell": "29.5000,-95.0000",
+          "quarter": {
+            "hours": 2208,
+            "rain_mm": 592.9000000000001,
+            "minimum_c": 16.8,
+            "maximum_c": 35.4,
+            "mean_daily_max_c": 31.715217391304353,
+            "hours_at_or_below_0c": 0,
+            "hours_at_or_above_35c": 3,
+            "max_daily_rain_mm": 161.8,
+            "max_hourly_wind_ms": 20.77,
+            "max_hourly_gust_ms": 38.2
+          },
+          "event_window": {
+            "hours": 72,
+            "rain_mm": 169.30000000000004,
+            "minimum_c": 25.2,
+            "maximum_c": 33.5,
+            "mean_daily_max_c": 30.96666666666667,
+            "hours_at_or_below_0c": 0,
+            "hours_at_or_above_35c": 0,
+            "max_daily_rain_mm": 161.8,
+            "max_hourly_wind_ms": 20.77,
+            "max_hourly_gust_ms": 38.2
+          },
+          "seasonal_reference": {
+            "years": [
+              1991,
+              1992,
+              1993,
+              1994,
+              1995,
+              1996,
+              1997,
+              1998,
+              1999,
+              2000,
+              2001,
+              2002,
+              2003,
+              2004,
+              2005,
+              2006,
+              2007,
+              2008,
+              2009,
+              2010,
+              2011,
+              2012,
+              2013,
+              2014,
+              2015,
+              2016,
+              2017,
+              2018,
+              2019,
+              2020
+            ],
+            "rain_mm": 332.5433333333333,
+            "mean_daily_max_c": 31.52105072463768
+          },
+          "rain_anomaly_mm": 260.3566666666668,
+          "temperature_anomaly_c": 0.19416666666667481
+        },
+        {
+          "cell": "29.5000,-95.5000",
+          "quarter": {
+            "hours": 2208,
+            "rain_mm": 564.8000000000001,
+            "minimum_c": 16.0,
+            "maximum_c": 36.4,
+            "mean_daily_max_c": 32.2804347826087,
+            "hours_at_or_below_0c": 0,
+            "hours_at_or_above_35c": 17,
+            "max_daily_rain_mm": 142.2,
+            "max_hourly_wind_ms": 17.1,
+            "max_hourly_gust_ms": 31.2
+          },
+          "event_window": {
+            "hours": 72,
+            "rain_mm": 149.5,
+            "minimum_c": 24.0,
+            "maximum_c": 33.8,
+            "mean_daily_max_c": 31.099999999999998,
+            "hours_at_or_below_0c": 0,
+            "hours_at_or_above_35c": 0,
+            "max_daily_rain_mm": 142.2,
+            "max_hourly_wind_ms": 17.1,
+            "max_hourly_gust_ms": 31.2
+          },
+          "seasonal_reference": {
+            "years": [
+              1991,
+              1992,
+              1993,
+              1994,
+              1995,
+              1996,
+              1997,
+              1998,
+              1999,
+              2000,
+              2001,
+              2002,
+              2003,
+              2004,
+              2005,
+              2006,
+              2007,
+              2008,
+              2009,
+              2010,
+              2011,
+              2012,
+              2013,
+              2014,
+              2015,
+              2016,
+              2017,
+              2018,
+              2019,
+              2020
+            ],
+            "rain_mm": 300.0,
+            "mean_daily_max_c": 32.737463768115944
+          },
+          "rain_anomaly_mm": 264.80000000000007,
+          "temperature_anomaly_c": -0.45702898550724314
+        },
+        {
+          "cell": "29.7500,-95.0000",
+          "quarter": {
+            "hours": 2208,
+            "rain_mm": 589.4000000000001,
+            "minimum_c": 16.0,
+            "maximum_c": 36.0,
+            "mean_daily_max_c": 32.25108695652174,
+            "hours_at_or_below_0c": 0,
+            "hours_at_or_above_35c": 22,
+            "max_daily_rain_mm": 142.3,
+            "max_hourly_wind_ms": 19.03,
+            "max_hourly_gust_ms": 34.5
+          },
+          "event_window": {
+            "hours": 72,
+            "rain_mm": 147.0,
+            "minimum_c": 24.1,
+            "maximum_c": 33.8,
+            "mean_daily_max_c": 31.266666666666666,
+            "hours_at_or_below_0c": 0,
+            "hours_at_or_above_35c": 0,
+            "max_daily_rain_mm": 142.3,
+            "max_hourly_wind_ms": 19.03,
+            "max_hourly_gust_ms": 34.5
+          },
+          "seasonal_reference": {
+            "years": [
+              1991,
+              1992,
+              1993,
+              1994,
+              1995,
+              1996,
+              1997,
+              1998,
+              1999,
+              2000,
+              2001,
+              2002,
+              2003,
+              2004,
+              2005,
+              2006,
+              2007,
+              2008,
+              2009,
+              2010,
+              2011,
+              2012,
+              2013,
+              2014,
+              2015,
+              2016,
+              2017,
+              2018,
+              2019,
+              2020
+            ],
+            "rain_mm": 341.60999999999996,
+            "mean_daily_max_c": 32.434565217391295
+          },
+          "rain_anomaly_mm": 247.79000000000013,
+          "temperature_anomaly_c": -0.1834782608695562
+        }
+      ]
+    }
+  ],
+  "model_plan": [
+    {
+      "held_group": "ike-2008",
+      "training": [
+        "drought-2011",
+        "harvey-2017",
+        "beryl-2024"
+      ],
+      "held": [],
+      "status": "insufficient_weather_or_support"
+    },
+    {
+      "held_group": "drought-2011",
+      "training": [
+        "harvey-2017",
+        "beryl-2024"
+      ],
+      "held": [
+        "drought-2011"
+      ],
+      "status": "insufficient_weather_or_support"
+    },
+    {
+      "held_group": "harvey-2017",
+      "training": [
+        "drought-2011",
+        "beryl-2024"
+      ],
+      "held": [
+        "harvey-2017"
+      ],
+      "status": "insufficient_weather_or_support"
+    },
+    {
+      "held_group": "beryl-2024+drought-2023",
+      "training": [
+        "drought-2011",
+        "harvey-2017"
+      ],
+      "held": [
+        "beryl-2024"
+      ],
+      "status": "insufficient_weather_or_support"
+    }
+  ],
+  "models": [],
+  "source_sha256": {
+    "weather": {
+      "drought-2011": "cb0124e8965afbd6e4de26b21e9b3fb8be2f90cbe607e1ae1c47f3b26a280112",
+      "harvey-2017": "23eed6c2c4c014724318b0950c3961a6bd62c05568a921b2ef323df6cc5ccbb4",
+      "freeze-2021": "2c323f2886e50fd5e1a35ae3592daeafbca55c6947830e37a63f559dfb5f02c7",
+      "beryl-2024": "682d8fa36f995b5b5a04302b4840270bd049f40353e4cb8a67e715d6a2a4ceab"
+    },
+    "landsat": {
+      "2010-Q3": "e8ae7e7798dbbdc2c440688648bda6717f79a61a0e94ed7ae8169eb61a8207a8",
+      "2011-Q3": "8c867529f507a32b5469fbfa14e305810542daadc3fa4cb9a52ebe3fbce19e72",
+      "1990-Q3": "6ff888d574bd991af6be2674f4915088c51372ab0ef4801587222d9da3cd1dd1",
+      "1991-Q3": "35e0711bb696d62c82cc8530e4744f741f367a6be3d607c02d43e95360e68c7b",
+      "1992-Q3": "856012b2be41836d3240c190171c36e163bf31bc0c44abfdb20136690997832e",
+      "1993-Q3": "64c0cdca60762c40949c263d24f7441914ad97ff5e687d1d12cd1ca6e67ae489",
+      "1994-Q3": "b40f9b8935555563b96b9840be9dc6937cf5037fe3cb26515b3981249e2d0169",
+      "1995-Q3": "aebee1e29eaff09f96d729e6dc0da6551288ebc155e742431ec6be6857eb1a8e",
+      "2016-Q3": "4915dd60f9072b9c87b430e859a8b71e672e5b11e56f15fd37d4b4c7d5072daa",
+      "2017-Q3": "ace14a345501783d4ffba1a62af7b34956728b708cf98ead919defc031e5a6a4",
+      "2012-Q3": "704b298107534a212c86308453e7e502b74fc3159fcb44e9f52cef273cdbd8c9",
+      "2013-Q3": "1e14ee06093acf440fd6ab434eaca46d88479c0a98aba90a201afb98da7f45af",
+      "2014-Q3": "3d81b25d13d23fd784711e49d5523bc999bcc1a516b09f3f1694319cf0495053",
+      "2015-Q3": "91557a9895bbd17044bf4f2625cb461bf46015a7b6e4fc58c7ed8a14a8c2e6a9",
+      "2023-Q3": "76fc9be777c1fee1ecf2288d377c7820373dcbea21e1be3944f8feb7c024c58c",
+      "2024-Q3": "3fd8c3498462a9842ce5af9cb975fe97bebeec1063cdf3748c0eda574e4de44d",
+      "2018-Q3": "eff51ff9e65ce1153ce33dc260e898e8ecdc7774b1a412586d79bd3826252b47",
+      "2019-Q3": "1e42a52d51b55074764fdf11c7d7ab1e5460dcbdcde598a16f3c1524b068397a",
+      "2020-Q3": "370427ae92e7db9096d76d8ce3bcec4324a52db50f92bdf6d4b2316f29a71b35",
+      "2021-Q3": "17b30139c5bc883aa1f4139023047af506305e8a11fb29b834c44d76e2ca2490",
+      "2022-Q3": "04204a15858bb74ce92ac28cd0b96f3e672a69b324e0dc8019108bff6257fb84",
+      "2007-Q3": "20be63825fd3dccdde9ea0a3690d8c636143006761c9bc2a2a964df6e19819c5",
+      "2008-Q3": "ccb3c80509147dc84167f7def08877d84be7684dff0764f8df272a21a82f4fe9",
+      "2009-Q3": "3a611a19ab2ebb021230d3f49308265669b3063bbd8d1ea0fff99aead16e0e07"
+    },
+    "baseline": "f9cbfae5ed82e77860867fed01258a41709b2c069e77d7d8ae53bf54368ed931",
+    "terrain": "d2bd85689ac36adae160b04902fe6cd3da98cc96aa5875312dc935d53a75a8f9"
+  }
+}

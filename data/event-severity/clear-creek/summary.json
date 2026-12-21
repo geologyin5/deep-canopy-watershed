@@ -1,0 +1,541 @@
+{
+  "events": [
+    {
+      "event": "ike-2008",
+      "status": "weather pending",
+      "gauge": {
+        "status": "verified archive",
+        "sha256": "d0e742068f8cfdc298172a5f6c332c07d2f8844cd5ce3a9d0f3854fd3d430a84",
+        "rows": [
+          {
+            "station": "USGS-08076997",
+            "parameter": "00060",
+            "series": "e86094d15d014ca2a2e35ba09aa7b542",
+            "unit": "ft^3/s",
+            "days": 3,
+            "expected": 3,
+            "max_daily_mean": 1180.0,
+            "median_daily_mean": 977.0
+          },
+          {
+            "station": "USGS-08076997",
+            "parameter": "00065",
+            "series": "559a72e8735f44a2a43d94d172c8ed0d",
+            "unit": "ft",
+            "days": 3,
+            "expected": 3,
+            "max_daily_mean": 39.91,
+            "median_daily_mean": 39.71
+          }
+        ],
+        "rule": "Approved unqualified daily means, same station/series/unit; full window required; not instantaneous peak or flood depth."
+      },
+      "inundation": "Unknown; no verified event map"
+    },
+    {
+      "event": "drought-2011",
+      "status": "weather archived",
+      "gauge": {
+        "status": "verified archive",
+        "sha256": "57d03eb694334dbc7d7ed9662421317266332da5c1d55e7b01dfadc283dfbaf4",
+        "rows": [
+          {
+            "station": "USGS-08076997",
+            "parameter": "00060",
+            "series": "e86094d15d014ca2a2e35ba09aa7b542",
+            "unit": "ft^3/s",
+            "days": 92,
+            "expected": 92,
+            "max_daily_mean": 49.0,
+            "median_daily_mean": 6.13
+          },
+          {
+            "station": "USGS-08076997",
+            "parameter": "00065",
+            "series": "559a72e8735f44a2a43d94d172c8ed0d",
+            "unit": "ft",
+            "days": 92,
+            "expected": 92,
+            "max_daily_mean": 30.87,
+            "median_daily_mean": 30.15
+          }
+        ],
+        "rule": "Approved unqualified daily means, same station/series/unit; full window required; not instantaneous peak or flood depth."
+      },
+      "inundation": "Unknown; no verified event map"
+    },
+    {
+      "event": "harvey-2017",
+      "status": "weather archived",
+      "gauge": {
+        "status": "verified archive",
+        "sha256": "bf0ae61111153cd085da87e2d4127acd11c9933ee63c9a83fb2880249c7fb432",
+        "rows": [
+          {
+            "station": "USGS-08076997",
+            "parameter": "00060",
+            "series": "e86094d15d014ca2a2e35ba09aa7b542",
+            "unit": "ft^3/s",
+            "days": 7,
+            "expected": 7,
+            "max_daily_mean": 4270.0,
+            "median_daily_mean": 2820.0
+          },
+          {
+            "station": "USGS-08076997",
+            "parameter": "00065",
+            "series": "559a72e8735f44a2a43d94d172c8ed0d",
+            "unit": "ft",
+            "days": 7,
+            "expected": 7,
+            "max_daily_mean": 47.09,
+            "median_daily_mean": 44.83
+          }
+        ],
+        "rule": "Approved unqualified daily means, same station/series/unit; full window required; not instantaneous peak or flood depth."
+      },
+      "inundation": {
+        "mapped_centers": 5773,
+        "outside_or_unknown_centers": 47834,
+        "scope": "outside mapped polygon; not verified non-inundated, no modeled coverage mask",
+        "sha256": "01f4feedd5441de296d73fda9b9989d532a32b01670c3e8c417ee8561f697661"
+      }
+    },
+    {
+      "event": "freeze-2021",
+      "status": "weather archived",
+      "gauge": {
+        "status": "verified archive",
+        "sha256": "d906a8a5483c37e4a89311e3296b61abe59a87c1742e6cd61864490f0032062a",
+        "rows": [
+          {
+            "station": "USGS-08076997",
+            "parameter": "00060",
+            "series": "e86094d15d014ca2a2e35ba09aa7b542",
+            "unit": "ft^3/s",
+            "days": 8,
+            "expected": 8,
+            "max_daily_mean": 97.6,
+            "median_daily_mean": 36.2
+          },
+          {
+            "station": "USGS-08076997",
+            "parameter": "00065",
+            "series": "559a72e8735f44a2a43d94d172c8ed0d",
+            "unit": "ft",
+            "days": 8,
+            "expected": 8,
+            "max_daily_mean": 32.24,
+            "median_daily_mean": 31.64
+          }
+        ],
+        "rule": "Approved unqualified daily means, same station/series/unit; full window required; not instantaneous peak or flood depth."
+      },
+      "inundation": "Unknown; no verified event map"
+    },
+    {
+      "event": "drought-2023",
+      "status": "weather pending",
+      "gauge": {
+        "status": "verified archive",
+        "sha256": "16831a11518cf1e80b7db44bcfd370d3255d34f96ee974e1e40b842145bad447",
+        "rows": [
+          {
+            "station": "USGS-08076997",
+            "parameter": "00060",
+            "series": "e86094d15d014ca2a2e35ba09aa7b542",
+            "unit": "ft^3/s",
+            "days": 92,
+            "expected": 92,
+            "max_daily_mean": 242.0,
+            "median_daily_mean": 8.71
+          },
+          {
+            "station": "USGS-08076997",
+            "parameter": "00065",
+            "series": "559a72e8735f44a2a43d94d172c8ed0d",
+            "unit": "ft",
+            "days": 92,
+            "expected": 92,
+            "max_daily_mean": 33.91,
+            "median_daily_mean": 31.27
+          },
+          {
+            "station": "USGS-08077110",
+            "parameter": "00065",
+            "series": "3dc0bc008942432a971b98a42b49057a",
+            "unit": "ft",
+            "days": 56,
+            "expected": 92,
+            "max_daily_mean": null,
+            "median_daily_mean": null
+          }
+        ],
+        "rule": "Approved unqualified daily means, same station/series/unit; full window required; not instantaneous peak or flood depth."
+      },
+      "inundation": "Unknown; no verified event map"
+    },
+    {
+      "event": "beryl-2024",
+      "status": "weather archived",
+      "gauge": {
+        "status": "verified archive",
+        "sha256": "a55c84770835cc769d2d5fc9878d88f33e3fabd38b584ef87c58bf76949ee476",
+        "rows": [
+          {
+            "station": "USGS-08076997",
+            "parameter": "00060",
+            "series": "e86094d15d014ca2a2e35ba09aa7b542",
+            "unit": "ft^3/s",
+            "days": 3,
+            "expected": 3,
+            "max_daily_mean": 1430.0,
+            "median_daily_mean": 1390.0
+          },
+          {
+            "station": "USGS-08076997",
+            "parameter": "00065",
+            "series": "559a72e8735f44a2a43d94d172c8ed0d",
+            "unit": "ft",
+            "days": 3,
+            "expected": 3,
+            "max_daily_mean": 41.92,
+            "median_daily_mean": 41.3
+          },
+          {
+            "station": "USGS-08077110",
+            "parameter": "00065",
+            "series": "3dc0bc008942432a971b98a42b49057a",
+            "unit": "ft",
+            "days": 3,
+            "expected": 3,
+            "max_daily_mean": 50.56,
+            "median_daily_mean": 48.22
+          }
+        ],
+        "rule": "Approved unqualified daily means, same station/series/unit; full window required; not instantaneous peak or flood depth."
+      },
+      "inundation": "Unknown; no verified event map"
+    }
+  ],
+  "severity": [
+    {
+      "event": "drought-2011",
+      "cell": "29.5000,-95.2500",
+      "hours": 2208,
+      "rain_mm": 109.9,
+      "minimum_c": 16.2,
+      "maximum_c": 39.5,
+      "mean_daily_max_c": 34.75326086956522,
+      "hours_at_or_below_0c": 0,
+      "hours_at_or_above_35c": 190,
+      "max_daily_rain_mm": 18.6,
+      "max_hourly_wind_ms": 9.9,
+      "max_hourly_gust_ms": 18.5,
+      "quarter_rain_mm": 109.9,
+      "rain_anomaly_mm": -208.02666666666667,
+      "temperature_anomaly_c": 2.7109782608695596
+    },
+    {
+      "event": "drought-2011",
+      "cell": "29.5000,-95.0000",
+      "hours": 2208,
+      "rain_mm": 139.7,
+      "minimum_c": 16.5,
+      "maximum_c": 39.4,
+      "mean_daily_max_c": 33.491304347826095,
+      "hours_at_or_below_0c": 0,
+      "hours_at_or_above_35c": 70,
+      "max_daily_rain_mm": 32.599999999999994,
+      "max_hourly_wind_ms": 10.53,
+      "max_hourly_gust_ms": 19.9,
+      "quarter_rain_mm": 139.7,
+      "rain_anomaly_mm": -192.8433333333333,
+      "temperature_anomaly_c": 1.970253623188416
+    },
+    {
+      "event": "drought-2011",
+      "cell": "29.5000,-95.5000",
+      "hours": 2208,
+      "rain_mm": 98.9,
+      "minimum_c": 16.0,
+      "maximum_c": 40.2,
+      "mean_daily_max_c": 35.9608695652174,
+      "hours_at_or_below_0c": 0,
+      "hours_at_or_above_35c": 308,
+      "max_daily_rain_mm": 12.9,
+      "max_hourly_wind_ms": 9.06,
+      "max_hourly_gust_ms": 17.3,
+      "quarter_rain_mm": 98.9,
+      "rain_anomaly_mm": -201.1,
+      "temperature_anomaly_c": 3.2234057971014565
+    },
+    {
+      "event": "drought-2011",
+      "cell": "29.7500,-95.0000",
+      "hours": 2208,
+      "rain_mm": 153.8,
+      "minimum_c": 15.0,
+      "maximum_c": 40.8,
+      "mean_daily_max_c": 35.14565217391304,
+      "hours_at_or_below_0c": 0,
+      "hours_at_or_above_35c": 239,
+      "max_daily_rain_mm": 31.1,
+      "max_hourly_wind_ms": 9.81,
+      "max_hourly_gust_ms": 20.2,
+      "quarter_rain_mm": 153.8,
+      "rain_anomaly_mm": -187.80999999999995,
+      "temperature_anomaly_c": 2.711086956521747
+    },
+    {
+      "event": "harvey-2017",
+      "cell": "29.5000,-95.2500",
+      "hours": 168,
+      "rain_mm": 418.1,
+      "minimum_c": 22.2,
+      "maximum_c": 32.6,
+      "mean_daily_max_c": 28.057142857142853,
+      "hours_at_or_below_0c": 0,
+      "hours_at_or_above_35c": 0,
+      "max_daily_rain_mm": 111.6,
+      "max_hourly_wind_ms": 10.97,
+      "max_hourly_gust_ms": 19.5,
+      "quarter_rain_mm": 724.2,
+      "rain_anomaly_mm": 406.27333333333337,
+      "temperature_anomaly_c": -0.6379347826086992
+    },
+    {
+      "event": "harvey-2017",
+      "cell": "29.5000,-95.0000",
+      "hours": 168,
+      "rain_mm": 450.20000000000005,
+      "minimum_c": 22.1,
+      "maximum_c": 32.3,
+      "mean_daily_max_c": 27.82857142857143,
+      "hours_at_or_below_0c": 0,
+      "hours_at_or_above_35c": 0,
+      "max_daily_rain_mm": 132.8,
+      "max_hourly_wind_ms": 12.27,
+      "max_hourly_gust_ms": 21.1,
+      "quarter_rain_mm": 788.5000000000002,
+      "rain_anomaly_mm": 455.95666666666693,
+      "temperature_anomaly_c": -0.5406159420289853
+    },
+    {
+      "event": "harvey-2017",
+      "cell": "29.5000,-95.5000",
+      "hours": 168,
+      "rain_mm": 405.8,
+      "minimum_c": 21.6,
+      "maximum_c": 32.6,
+      "mean_daily_max_c": 28.142857142857142,
+      "hours_at_or_below_0c": 0,
+      "hours_at_or_above_35c": 0,
+      "max_daily_rain_mm": 111.3,
+      "max_hourly_wind_ms": 10.65,
+      "max_hourly_gust_ms": 20.3,
+      "quarter_rain_mm": 654.5,
+      "rain_anomaly_mm": 354.5,
+      "temperature_anomaly_c": -0.6439855072463843
+    },
+    {
+      "event": "harvey-2017",
+      "cell": "29.7500,-95.0000",
+      "hours": 168,
+      "rain_mm": 499.5,
+      "minimum_c": 21.5,
+      "maximum_c": 32.5,
+      "mean_daily_max_c": 27.271428571428572,
+      "hours_at_or_below_0c": 0,
+      "hours_at_or_above_35c": 0,
+      "max_daily_rain_mm": 151.9,
+      "max_hourly_wind_ms": 10.9,
+      "max_hourly_gust_ms": 20.5,
+      "quarter_rain_mm": 844.8000000000001,
+      "rain_anomaly_mm": 503.1900000000001,
+      "temperature_anomaly_c": -1.0443478260869412
+    },
+    {
+      "event": "freeze-2021",
+      "cell": "29.5000,-95.2500",
+      "hours": 192,
+      "rain_mm": 28.300000000000004,
+      "minimum_c": -10.9,
+      "maximum_c": 15.0,
+      "mean_daily_max_c": 5.6875,
+      "hours_at_or_below_0c": 60,
+      "hours_at_or_above_35c": 0,
+      "max_daily_rain_mm": 21.6,
+      "max_hourly_wind_ms": 8.88,
+      "max_hourly_gust_ms": 15.2,
+      "quarter_rain_mm": 156.5,
+      "rain_anomaly_mm": -114.94333333333338,
+      "temperature_anomaly_c": -0.45224623524624263
+    },
+    {
+      "event": "freeze-2021",
+      "cell": "29.5000,-95.0000",
+      "hours": 192,
+      "rain_mm": 26.9,
+      "minimum_c": -10.3,
+      "maximum_c": 14.0,
+      "mean_daily_max_c": 6.0125,
+      "hours_at_or_below_0c": 55,
+      "hours_at_or_above_35c": 0,
+      "max_daily_rain_mm": 18.8,
+      "max_hourly_wind_ms": 9.42,
+      "max_hourly_gust_ms": 15.7,
+      "quarter_rain_mm": 157.6,
+      "rain_anomaly_mm": -118.13666666666674,
+      "temperature_anomaly_c": -0.5163064713064713
+    },
+    {
+      "event": "freeze-2021",
+      "cell": "29.5000,-95.5000",
+      "hours": 192,
+      "rain_mm": 25.6,
+      "minimum_c": -11.2,
+      "maximum_c": 16.0,
+      "mean_daily_max_c": 5.475,
+      "hours_at_or_below_0c": 68,
+      "hours_at_or_above_35c": 0,
+      "max_daily_rain_mm": 20.9,
+      "max_hourly_wind_ms": 8.43,
+      "max_hourly_gust_ms": 14.8,
+      "quarter_rain_mm": 159.6,
+      "rain_anomaly_mm": -104.85999999999999,
+      "temperature_anomaly_c": -0.2854660154660067
+    },
+    {
+      "event": "freeze-2021",
+      "cell": "29.7500,-95.0000",
+      "hours": 192,
+      "rain_mm": 26.900000000000006,
+      "minimum_c": -11.6,
+      "maximum_c": 14.8,
+      "mean_daily_max_c": 5.5375,
+      "hours_at_or_below_0c": 61,
+      "hours_at_or_above_35c": 0,
+      "max_daily_rain_mm": 22.400000000000002,
+      "max_hourly_wind_ms": 7.99,
+      "max_hourly_gust_ms": 15.4,
+      "quarter_rain_mm": 199.20000000000002,
+      "rain_anomaly_mm": -96.21000000000001,
+      "temperature_anomaly_c": -0.40085877085877186
+    },
+    {
+      "event": "beryl-2024",
+      "cell": "29.5000,-95.2500",
+      "hours": 72,
+      "rain_mm": 191.20000000000002,
+      "minimum_c": 24.7,
+      "maximum_c": 33.7,
+      "mean_daily_max_c": 31.066666666666666,
+      "hours_at_or_below_0c": 0,
+      "hours_at_or_above_35c": 0,
+      "max_daily_rain_mm": 182.7,
+      "max_hourly_wind_ms": 18.7,
+      "max_hourly_gust_ms": 36.2,
+      "quarter_rain_mm": 619.1,
+      "rain_anomaly_mm": 301.17333333333335,
+      "temperature_anomaly_c": -0.012934782608702733
+    },
+    {
+      "event": "beryl-2024",
+      "cell": "29.5000,-95.0000",
+      "hours": 72,
+      "rain_mm": 169.30000000000004,
+      "minimum_c": 25.2,
+      "maximum_c": 33.5,
+      "mean_daily_max_c": 30.96666666666667,
+      "hours_at_or_below_0c": 0,
+      "hours_at_or_above_35c": 0,
+      "max_daily_rain_mm": 161.8,
+      "max_hourly_wind_ms": 20.77,
+      "max_hourly_gust_ms": 38.2,
+      "quarter_rain_mm": 592.9000000000001,
+      "rain_anomaly_mm": 260.3566666666668,
+      "temperature_anomaly_c": 0.19416666666667481
+    },
+    {
+      "event": "beryl-2024",
+      "cell": "29.5000,-95.5000",
+      "hours": 72,
+      "rain_mm": 149.5,
+      "minimum_c": 24.0,
+      "maximum_c": 33.8,
+      "mean_daily_max_c": 31.099999999999998,
+      "hours_at_or_below_0c": 0,
+      "hours_at_or_above_35c": 0,
+      "max_daily_rain_mm": 142.2,
+      "max_hourly_wind_ms": 17.1,
+      "max_hourly_gust_ms": 31.2,
+      "quarter_rain_mm": 564.8000000000001,
+      "rain_anomaly_mm": 264.80000000000007,
+      "temperature_anomaly_c": -0.45702898550724314
+    },
+    {
+      "event": "beryl-2024",
+      "cell": "29.7500,-95.0000",
+      "hours": 72,
+      "rain_mm": 147.0,
+      "minimum_c": 24.1,
+      "maximum_c": 33.8,
+      "mean_daily_max_c": 31.266666666666666,
+      "hours_at_or_below_0c": 0,
+      "hours_at_or_above_35c": 0,
+      "max_daily_rain_mm": 142.3,
+      "max_hourly_wind_ms": 19.03,
+      "max_hourly_gust_ms": 34.5,
+      "quarter_rain_mm": 589.4000000000001,
+      "rain_anomaly_mm": 247.79000000000013,
+      "temperature_anomaly_c": -0.1834782608695562
+    }
+  ],
+  "models": [],
+  "model_plan": [
+    {
+      "held_group": "ike-2008",
+      "training": [
+        "drought-2011",
+        "harvey-2017",
+        "beryl-2024"
+      ],
+      "held": [],
+      "status": "insufficient_weather_or_support"
+    },
+    {
+      "held_group": "drought-2011",
+      "training": [
+        "harvey-2017",
+        "beryl-2024"
+      ],
+      "held": [
+        "drought-2011"
+      ],
+      "status": "insufficient_weather_or_support"
+    },
+    {
+      "held_group": "harvey-2017",
+      "training": [
+        "drought-2011",
+        "beryl-2024"
+      ],
+      "held": [
+        "harvey-2017"
+      ],
+      "status": "insufficient_weather_or_support"
+    },
+    {
+      "held_group": "beryl-2024+drought-2023",
+      "training": [
+        "drought-2011",
+        "harvey-2017"
+      ],
+      "held": [
+        "beryl-2024"
+      ],
+      "status": "insufficient_weather_or_support"
+    }
+  ]
+}

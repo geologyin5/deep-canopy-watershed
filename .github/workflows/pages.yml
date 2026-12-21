@@ -4,7 +4,7 @@ on:
     branches: [main]
   workflow_dispatch:
   workflow_run:
-    workflows: ["Watershed rainfall archive", "Watershed station and water-quality archive", "Watershed hydrology and regional rainfall", "Watershed satellite archive", "Watershed land-cover archive", "Harvey evidence archive", "Harvey terrain and recovery", "Multi-disturbance research", "Event transfer and placebo validation", "CDR benchmark", "Disturbance severity research", "Cumulative disturbance research", "Memory transfer and recovery research"]
+    workflows: ["Watershed rainfall archive", "Watershed station and water-quality archive", "Watershed hydrology and regional rainfall", "Watershed satellite archive", "Watershed land-cover archive", "Harvey evidence archive", "Harvey terrain and recovery", "Multi-disturbance research", "Event transfer and placebo validation", "CDR benchmark", "Disturbance severity research", "Cumulative disturbance research", "Memory transfer and recovery research", "Comparative evidence extension"]
     types: [completed]
     branches: [main]
 permissions:

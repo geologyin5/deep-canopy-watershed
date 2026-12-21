@@ -103,8 +103,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 19711,
+            "mean": 0.78068
+          },
+          "within_100m": {
+            "n": 1154,
+            "mean": 0.81624
+          },
+          "within_300m": {
+            "n": 3669,
+            "mean": 0.8129
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 19711,
+            "mean": 0.77039
+          },
+          "within_100m": {
+            "n": 1154,
+            "mean": 0.80394
+          },
+          "within_300m": {
+            "n": 3669,
+            "mean": 0.8018
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 19711,
+            "mean": 0.79024
+          },
+          "within_100m": {
+            "n": 1154,
+            "mean": 0.82774
+          },
+          "within_300m": {
+            "n": 3669,
+            "mean": 0.82329
+          }
+        }
       },
       "map": "2023-Q3.geojson"
     },
@@ -210,8 +252,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 19724,
+            "mean": 0.86984
+          },
+          "within_100m": {
+            "n": 1145,
+            "mean": 0.91358
+          },
+          "within_300m": {
+            "n": 3649,
+            "mean": 0.90644
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 19724,
+            "mean": 0.86438
+          },
+          "within_100m": {
+            "n": 1145,
+            "mean": 0.90731
+          },
+          "within_300m": {
+            "n": 3649,
+            "mean": 0.90089
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 19724,
+            "mean": 0.87466
+          },
+          "within_100m": {
+            "n": 1145,
+            "mean": 0.91922
+          },
+          "within_300m": {
+            "n": 3649,
+            "mean": 0.91133
+          }
+        }
       },
       "map": "2026-Q3.geojson"
     },
@@ -531,7 +615,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 10,
+        "baseline_quarters": 11,
         "status": "insufficient_baseline"
       },
       "map": "1990-Q3.geojson"
@@ -959,7 +1043,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 10,
+        "baseline_quarters": 11,
         "status": "insufficient_baseline"
       },
       "map": "1991-Q3.geojson"
@@ -1375,7 +1459,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 10,
+        "baseline_quarters": 11,
         "status": "insufficient_baseline"
       },
       "map": "1992-Q3.geojson"
@@ -1803,7 +1887,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 10,
+        "baseline_quarters": 11,
         "status": "insufficient_baseline"
       },
       "map": "1993-Q3.geojson"
@@ -2231,7 +2315,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 10,
+        "baseline_quarters": 11,
         "status": "insufficient_baseline"
       },
       "map": "1994-Q3.geojson"
@@ -2659,7 +2743,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 10,
+        "baseline_quarters": 11,
         "status": "insufficient_baseline"
       },
       "map": "1995-Q3.geojson"
@@ -2873,8 +2957,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 19428,
+            "mean": 0.9071
+          },
+          "within_100m": {
+            "n": 1144,
+            "mean": 0.93965
+          },
+          "within_300m": {
+            "n": 3657,
+            "mean": 0.93469
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 19428,
+            "mean": 0.90373
+          },
+          "within_100m": {
+            "n": 1144,
+            "mean": 0.93604
+          },
+          "within_300m": {
+            "n": 3657,
+            "mean": 0.93157
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 19428,
+            "mean": 0.91007
+          },
+          "within_100m": {
+            "n": 1144,
+            "mean": 0.94288
+          },
+          "within_300m": {
+            "n": 3657,
+            "mean": 0.93741
+          }
+        }
       },
       "map": "2016-Q3.geojson"
     },
@@ -2980,8 +3106,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 19950,
+            "mean": 0.92134
+          },
+          "within_100m": {
+            "n": 1169,
+            "mean": 0.93888
+          },
+          "within_300m": {
+            "n": 3728,
+            "mean": 0.93531
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 19950,
+            "mean": 0.91901
+          },
+          "within_100m": {
+            "n": 1169,
+            "mean": 0.93601
+          },
+          "within_300m": {
+            "n": 3728,
+            "mean": 0.93297
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 19950,
+            "mean": 0.92334
+          },
+          "within_100m": {
+            "n": 1169,
+            "mean": 0.94135
+          },
+          "within_300m": {
+            "n": 3728,
+            "mean": 0.93731
+          }
+        }
       },
       "map": "2017-Q3.geojson"
     },
@@ -3087,8 +3255,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 17948,
+            "mean": 0.91443
+          },
+          "within_100m": {
+            "n": 1088,
+            "mean": 0.94895
+          },
+          "within_300m": {
+            "n": 3429,
+            "mean": 0.94022
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 17948,
+            "mean": 0.91319
+          },
+          "within_100m": {
+            "n": 1088,
+            "mean": 0.94809
+          },
+          "within_300m": {
+            "n": 3429,
+            "mean": 0.9396
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 17948,
+            "mean": 0.91539
+          },
+          "within_100m": {
+            "n": 1088,
+            "mean": 0.94968
+          },
+          "within_300m": {
+            "n": 3429,
+            "mean": 0.94058
+          }
+        }
       },
       "map": "2018-Q3.geojson"
     },
@@ -3194,7 +3404,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 10,
+        "baseline_quarters": 11,
         "status": "insufficient_baseline"
       },
       "map": "2013-Q3.geojson"
@@ -3301,8 +3511,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 19809,
+            "mean": 0.93565
+          },
+          "within_100m": {
+            "n": 1165,
+            "mean": 0.96256
+          },
+          "within_300m": {
+            "n": 3717,
+            "mean": 0.95969
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 19809,
+            "mean": 0.93277
+          },
+          "within_100m": {
+            "n": 1165,
+            "mean": 0.96017
+          },
+          "within_300m": {
+            "n": 3717,
+            "mean": 0.95754
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 19809,
+            "mean": 0.9382
+          },
+          "within_100m": {
+            "n": 1165,
+            "mean": 0.9644
+          },
+          "within_300m": {
+            "n": 3717,
+            "mean": 0.96147
+          }
+        }
       },
       "map": "2014-Q3.geojson"
     },
@@ -3408,8 +3660,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 17945,
+            "mean": 0.88804
+          },
+          "within_100m": {
+            "n": 1028,
+            "mean": 0.9139
+          },
+          "within_300m": {
+            "n": 3250,
+            "mean": 0.91647
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 17945,
+            "mean": 0.88194
+          },
+          "within_100m": {
+            "n": 1028,
+            "mean": 0.90828
+          },
+          "within_300m": {
+            "n": 3250,
+            "mean": 0.91133
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 17945,
+            "mean": 0.89357
+          },
+          "within_100m": {
+            "n": 1028,
+            "mean": 0.91915
+          },
+          "within_300m": {
+            "n": 3250,
+            "mean": 0.92116
+          }
+        }
       },
       "map": "2015-Q3.geojson"
     },
@@ -3515,8 +3809,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 19772,
+            "mean": 0.89731
+          },
+          "within_100m": {
+            "n": 1166,
+            "mean": 0.93886
+          },
+          "within_300m": {
+            "n": 3710,
+            "mean": 0.92829
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 19772,
+            "mean": 0.89328
+          },
+          "within_100m": {
+            "n": 1166,
+            "mean": 0.93507
+          },
+          "within_300m": {
+            "n": 3710,
+            "mean": 0.92501
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 19772,
+            "mean": 0.90088
+          },
+          "within_100m": {
+            "n": 1166,
+            "mean": 0.94215
+          },
+          "within_300m": {
+            "n": 3710,
+            "mean": 0.93115
+          }
+        }
       },
       "map": "2019-Q3.geojson"
     },
@@ -3622,8 +3958,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 19701,
+            "mean": 0.89182
+          },
+          "within_100m": {
+            "n": 1154,
+            "mean": 0.92799
+          },
+          "within_300m": {
+            "n": 3692,
+            "mean": 0.92078
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 19701,
+            "mean": 0.88703
+          },
+          "within_100m": {
+            "n": 1154,
+            "mean": 0.92349
+          },
+          "within_300m": {
+            "n": 3692,
+            "mean": 0.91669
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 19701,
+            "mean": 0.89609
+          },
+          "within_100m": {
+            "n": 1154,
+            "mean": 0.932
+          },
+          "within_300m": {
+            "n": 3692,
+            "mean": 0.92443
+          }
+        }
       },
       "map": "2020-Q3.geojson"
     },
@@ -3729,8 +4107,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 19870,
+            "mean": 0.89279
+          },
+          "within_100m": {
+            "n": 1159,
+            "mean": 0.93436
+          },
+          "within_300m": {
+            "n": 3699,
+            "mean": 0.92701
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 19870,
+            "mean": 0.88679
+          },
+          "within_100m": {
+            "n": 1159,
+            "mean": 0.92898
+          },
+          "within_300m": {
+            "n": 3699,
+            "mean": 0.92198
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 19870,
+            "mean": 0.89807
+          },
+          "within_100m": {
+            "n": 1159,
+            "mean": 0.93907
+          },
+          "within_300m": {
+            "n": 3699,
+            "mean": 0.9314
+          }
+        }
       },
       "map": "2021-Q3.geojson"
     },
@@ -3836,8 +4256,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 19973,
+            "mean": 0.8594
+          },
+          "within_100m": {
+            "n": 1170,
+            "mean": 0.90025
+          },
+          "within_300m": {
+            "n": 3735,
+            "mean": 0.89505
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 19973,
+            "mean": 0.85049
+          },
+          "within_100m": {
+            "n": 1170,
+            "mean": 0.89111
+          },
+          "within_300m": {
+            "n": 3735,
+            "mean": 0.88653
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 19973,
+            "mean": 0.86727
+          },
+          "within_100m": {
+            "n": 1170,
+            "mean": 0.90844
+          },
+          "within_300m": {
+            "n": 3735,
+            "mean": 0.90251
+          }
+        }
       },
       "map": "2022-Q3.geojson"
     },
@@ -3943,7 +4405,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 10,
+        "baseline_quarters": 11,
         "status": "insufficient_baseline"
       },
       "map": "2007-Q3.geojson"
@@ -4050,7 +4512,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 10,
+        "baseline_quarters": 11,
         "status": "insufficient_baseline"
       },
       "map": "2008-Q3.geojson"
@@ -4157,7 +4619,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 10,
+        "baseline_quarters": 11,
         "status": "insufficient_baseline"
       },
       "map": "2009-Q3.geojson"
@@ -4264,10 +4726,117 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 10,
+        "baseline_quarters": 11,
         "status": "insufficient_baseline"
       },
       "map": "2010-Q3.geojson"
+    },
+    "2011-Q3": {
+      "catalog_url": "https://planetarycomputer.microsoft.com/api/stac/v1/search?collections=landsat-c2-l2&bbox=-95.50286560141097%2C29.464696263856013%2C-94.91949615085258%2C29.705425842997727&datetime=2011-07-01T00%3A00%3A00Z%2F2011-09-30T23%3A59%3A59Z&limit=100",
+      "eligible_scenes": 37,
+      "scenes": [
+        {
+          "id": "LT05_L2SP_025040_20110828_02_T1",
+          "datetime": "2011-08-28T16:39:45.907056Z",
+          "cloud_cover": 0.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2011/025/040/LT05_L2SP_025040_20110828_20200820_02_T1/LT05_L2SP_025040_20110828_20200820_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2011/025/040/LT05_L2SP_025040_20110828_20200820_02_T1/LT05_L2SP_025040_20110828_20200820_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2011/025/040/LT05_L2SP_025040_20110828_20200820_02_T1/LT05_L2SP_025040_20110828_20200820_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2011/025/040/LT05_L2SP_025040_20110828_20200820_02_T1/LT05_L2SP_025040_20110828_20200820_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2011/025/040/LT05_L2SP_025040_20110828_20200820_02_T1/LT05_L2SP_025040_20110828_20200820_02_T1_QA_RADSAT.TIF"
+          }
+        },
+        {
+          "id": "LE07_L2SP_025040_20110905_02_T1",
+          "datetime": "2011-09-05T16:44:22.474902Z",
+          "cloud_cover": 3.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2011/025/040/LE07_L2SP_025040_20110905_20200909_02_T1/LE07_L2SP_025040_20110905_20200909_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2011/025/040/LE07_L2SP_025040_20110905_20200909_02_T1/LE07_L2SP_025040_20110905_20200909_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2011/025/040/LE07_L2SP_025040_20110905_20200909_02_T1/LE07_L2SP_025040_20110905_20200909_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2011/025/040/LE07_L2SP_025040_20110905_20200909_02_T1/LE07_L2SP_025040_20110905_20200909_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2011/025/040/LE07_L2SP_025040_20110905_20200909_02_T1/LE07_L2SP_025040_20110905_20200909_02_T1_QA_RADSAT.TIF"
+          }
+        },
+        {
+          "id": "LT05_L2SP_025040_20110913_02_T1",
+          "datetime": "2011-09-13T16:39:34.278069Z",
+          "cloud_cover": 4.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2011/025/040/LT05_L2SP_025040_20110913_20200820_02_T1/LT05_L2SP_025040_20110913_20200820_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2011/025/040/LT05_L2SP_025040_20110913_20200820_02_T1/LT05_L2SP_025040_20110913_20200820_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2011/025/040/LT05_L2SP_025040_20110913_20200820_02_T1/LT05_L2SP_025040_20110913_20200820_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2011/025/040/LT05_L2SP_025040_20110913_20200820_02_T1/LT05_L2SP_025040_20110913_20200820_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2011/025/040/LT05_L2SP_025040_20110913_20200820_02_T1/LT05_L2SP_025040_20110913_20200820_02_T1_QA_RADSAT.TIF"
+          }
+        },
+        {
+          "id": "LE07_L2SP_025040_20110703_02_T1",
+          "datetime": "2011-07-03T16:44:33.911716Z",
+          "cloud_cover": 10.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2011/025/040/LE07_L2SP_025040_20110703_20200909_02_T1/LE07_L2SP_025040_20110703_20200909_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2011/025/040/LE07_L2SP_025040_20110703_20200909_02_T1/LE07_L2SP_025040_20110703_20200909_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2011/025/040/LE07_L2SP_025040_20110703_20200909_02_T1/LE07_L2SP_025040_20110703_20200909_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2011/025/040/LE07_L2SP_025040_20110703_20200909_02_T1/LE07_L2SP_025040_20110703_20200909_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2011/025/040/LE07_L2SP_025040_20110703_20200909_02_T1/LE07_L2SP_025040_20110703_20200909_02_T1_QA_RADSAT.TIF"
+          }
+        }
+      ],
+      "collected": "2026-12-21",
+      "status": "sampled",
+      "archive": "2011-Q3.npz",
+      "sha256": "8c867529f507a32b5469fbfa14e305810542daadc3fa4cb9a52ebe3fbce19e72",
+      "summary": {
+        "all": {
+          "ndvi": {
+            "n": 53481,
+            "mean": 0.31997
+          },
+          "nbr": {
+            "n": 53481,
+            "mean": 0.25632
+          },
+          "water": {
+            "n": 53481,
+            "mean": 0.11978
+          }
+        },
+        "within_100m": {
+          "ndvi": {
+            "n": 2810,
+            "mean": 0.46858
+          },
+          "nbr": {
+            "n": 2810,
+            "mean": 0.29387
+          },
+          "water": {
+            "n": 2810,
+            "mean": 0.00409
+          }
+        },
+        "within_300m": {
+          "ndvi": {
+            "n": 8745,
+            "mean": 0.43904
+          },
+          "nbr": {
+            "n": 8745,
+            "mean": 0.27553
+          },
+          "water": {
+            "n": 8745,
+            "mean": 0.01091
+          }
+        }
+      },
+      "cdr": {
+        "baseline_quarters": 11,
+        "status": "insufficient_baseline"
+      },
+      "map": "2011-Q3.geojson"
     }
   },
   "config": {

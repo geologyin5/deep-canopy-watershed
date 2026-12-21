@@ -18,6 +18,7 @@
     {"id":"drought-2011","title":"2011 dry year (summer comparison)","quarter":"2011-Q3","type":"drought","scope":"Regional annual drought context; Q3 is an analysis window, not an onset date","source":"https://www.weather.gov/hgx/climate_iah_top10_annual"},
     {"id":"harvey-2017","title":"Hurricane Harvey","quarter":"2017-Q3","type":"cyclone","scope":"Regional documented event; watershed-specific damage not assumed","source":"https://www.weather.gov/hgx/hurricanes_climatology_2010s"},
     {"id":"freeze-2021","title":"February 2021 freeze","quarter":"2021-Q1","type":"freeze","scope":"Regional documented event; watershed-specific damage not assumed","source":"https://www.weather.gov/media/hgx/stormdata/feb21hgx.pdf"},
+    {"id":"drought-2023","title":"2023 summer drought and heat","quarter":"2023-Q3","type":"drought","scope":"Regional summer heat and drought; local spectral attribution not assumed; following-year quarter also overlaps Hurricane Beryl","source":"https://www.weather.gov/media/hgx/climate/summary/Aug_2023_Regional_Climate_Summary.pdf"},
     {"id":"beryl-2024","title":"Hurricane Beryl","quarter":"2024-Q3","type":"cyclone","scope":"Regional documented event; watershed-specific damage not assumed","source":"https://www.weather.gov/hgx/beryl2024"}
   ]
 }

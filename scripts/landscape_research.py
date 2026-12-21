@@ -192,9 +192,41 @@ def build(root,cfg,output):
                         ok=zone&np.isfinite(r)
                         vegetation.append({"quarter":p,"class_year":y-1,"group":name,"reference":k,"support":support,"n":int(ok.sum()),"mean":mean(r,ok),"cover_sha256":m["years"][str(y-1)]["sha256"],"target_sha256":e["sha256"]})
     events=[event_record(e,sp,sm,path,m,lc,refcfg,output,a,reverse) for e in cfg["events"]]
-    report={"grid":g,"land_cover":lc,"years":years,"transitions":transitions,"vegetation":vegetation,"events":events,"satellite_manifest_sha256":digest(sf) if sf.exists() else None}
+    # Separate service-derived snapshot: display transparently, never add it to
+    # the pinned-release archive or use it for cross-year transitions/CDR strata.
+    service_years=[]
+    harvey=root/"data/harvey"/cfg["watershed"]
+    lm=harvey/"land2016.json"; lp=harvey/"land2016.npz"
+    if lm.exists():
+        meta=json.loads(lm.read_text())
+        if meta["grid"]!=g or meta["year"]!=2016 or digest(lp)!=meta["archive_sha256"]:
+            raise ValueError("Harvey land-cover source/grid checksum mismatch")
+        with np.load(lp,allow_pickle=False) as data:
+            v=data["land_cover"]
+        if (v.dtype!=np.uint8 or list(v.shape)!=g["shape"] or np.any(v[~mask]!=0)
+            or np.any(~np.isin(v,[0]+list(map(int,lc["classes"]))))
+            or int((v>0).sum())!=meta["valid_centers"]):
+            raise ValueError("Invalid Harvey land-cover snapshot")
+        fn="service-2016.geojson"
+        json_write(output/fn,polygons(a,reverse,mask,v))
+        service_years.append({"year":2016,"counts":stats(v,lc),"valid":meta["valid_centers"],
+                              "map":fn,"product":meta["product"],"version":meta["version"],
+                              "archive_sha256":meta["archive_sha256"]})
+    flood=None
+    fm=harvey/"flood2017.json"; fp=harvey/"flood2017.geojson"
+    if fm.exists():
+        meta=json.loads(fm.read_text())
+        if meta["grid"]!=g or digest(fp)!=meta["map_sha256"]:
+            raise ValueError("Harvey flood source/grid checksum mismatch")
+        data=json.loads(fp.read_text())
+        if data.get("type")!="FeatureCollection" or not data.get("features"):
+            raise ValueError("Invalid flood extent")
+        json_write(output/"harvey-flood.geojson",data)
+        flood={"map":"harvey-flood.geojson","product":meta["product"],
+               "mapped_centers":meta["mapped_centers"],"outside_semantics":meta["outside_semantics"]}
+    report={"service_years":service_years,"harvey_flood":flood,"grid":g,"land_cover":lc,"years":years,"transitions":transitions,"vegetation":vegetation,"events":events,"satellite_manifest_sha256":digest(sf) if sf.exists() else None}
     json_write(output/"report.json",report)
-    print(len(years),"land cover years;",len(vegetation),"CDR strata;",sum(e["status"]=="ready" for e in events),"ready events")
+    print(len(service_years),"separate service snapshots;",len(years),"land cover years;",len(vegetation),"CDR strata;",sum(e["status"]=="ready" for e in events),"ready events")
     return report
 
 def main():

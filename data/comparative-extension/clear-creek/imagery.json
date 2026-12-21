@@ -1,0 +1,1556 @@
+{
+  "scope": "Fixed seeded pilot up to 48 centers, eight per pre-event vegetation group, at most one per 2.4 km block, dry matched 2016–18 Landsat eligibility, no spectral outcome values or CDR displayed. Not representative watershed-wide. NAIP metadata footprint and acquisition dates only; season match <=60 days, no cloud or visual verification. NOAA Harvey mosaic link is a source to inspect, not confirmed local coverage. No imagery redistributed or labels inferred. Review visible canopy loss/discoloration, land conversion and uncertainty independently; missing/unassessable is not no damage.",
+  "samples": [
+    {
+      "id": "H001",
+      "cover": "agriculture",
+      "row": 218,
+      "col": 242,
+      "latitude": 29.467331292280882,
+      "longitude": -95.20045206348719,
+      "footprint": [
+        [
+          -95.20108211780529,
+          29.467862181805224
+        ],
+        [
+          -95.19984538567321,
+          29.467882638659944
+        ],
+        [
+          -95.19982201572535,
+          29.46680039938972
+        ],
+        [
+          -95.2010587347449,
+          29.466779943432748
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.467331/-95.200452",
+      "before": {
+        "id": "tx_m_2909539_nw_15_1_20161022",
+        "date": "2016-10-22",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909539_nw_15_1_20161022"
+      },
+      "after": {
+        "id": "tx_m_2909539_nw_15_060_20181210_20190503",
+        "date": "2018-12-10",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909539_nw_15_060_20181210_20190503"
+      },
+      "season_offset_days": 48
+    },
+    {
+      "id": "H002",
+      "cover": "agriculture",
+      "row": 177,
+      "col": 281,
+      "latitude": 29.512493411905844,
+      "longitude": -95.1531573205164,
+      "footprint": [
+        [
+          -95.1537874385748,
+          29.513024520644812
+        ],
+        [
+          -95.15255011882755,
+          29.513044565805384
+        ],
+        [
+          -95.15252720903005,
+          29.511962299804047
+        ],
+        [
+          -95.1537645156332,
+          29.511942255522325
+        ]
+      ],
+      "status": "no season-matched full-footprint pair in returned catalogue",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.512493/-95.153157"
+    },
+    {
+      "id": "H003",
+      "cover": "agriculture",
+      "row": 89,
+      "col": 166,
+      "latitude": 29.605341657253746,
+      "longitude": -95.29759467360073,
+      "footprint": [
+        [
+          -95.29822611117464,
+          29.605872002774472
+        ],
+        [
+          -95.29698778127955,
+          29.605893452810566
+        ],
+        [
+          -95.29696324262713,
+          29.60481130832988
+        ],
+        [
+          -95.29820155932156,
+          29.604789859232287
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.605342/-95.297595",
+      "before": {
+        "id": "tx_m_2909530_ne_15_1_20161022",
+        "date": "2016-10-22",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909530_ne_15_1_20161022"
+      },
+      "after": {
+        "id": "tx_m_2909530_ne_15_060_20181126_20190428",
+        "date": "2018-11-26",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909530_ne_15_060_20181126_20190428"
+      },
+      "season_offset_days": 34
+    },
+    {
+      "id": "H004",
+      "cover": "agriculture",
+      "row": 189,
+      "col": 154,
+      "latitude": 29.496869184307783,
+      "longitude": -95.30999082408938,
+      "footprint": [
+        [
+          -95.31062160729824,
+          29.497399511877866
+        ],
+        [
+          -95.30938460997183,
+          29.497421006039833
+        ],
+        [
+          -95.30936004744457,
+          29.49633885334536
+        ],
+        [
+          -95.31059703164284,
+          29.496317360125982
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.496869/-95.309991",
+      "before": {
+        "id": "tx_m_2909530_se_15_1_20161022",
+        "date": "2016-10-22",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909530_se_15_1_20161022"
+      },
+      "after": {
+        "id": "tx_m_2909538_ne_15_060_20181210_20190503",
+        "date": "2018-12-10",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909538_ne_15_060_20181210_20190503"
+      },
+      "season_offset_days": 48
+    },
+    {
+      "id": "H005",
+      "cover": "agriculture",
+      "row": 208,
+      "col": 177,
+      "latitude": 29.476799163438248,
+      "longitude": -95.28107884674056,
+      "footprint": [
+        [
+          -95.28170935705191,
+          29.477329644609355
+        ],
+        [
+          -95.28047257837156,
+          29.477350856810617
+        ],
+        [
+          -95.28044834298713,
+          29.476268678883027
+        ],
+        [
+          -95.28168510855159,
+          29.476247467612406
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.476799/-95.281079",
+      "before": {
+        "id": "tx_m_2909538_ne_15_1_20161022",
+        "date": "2016-10-22",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909538_ne_15_1_20161022"
+      },
+      "after": {
+        "id": "tx_m_2909538_ne_15_060_20181210_20190503",
+        "date": "2018-12-10",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909538_ne_15_060_20181210_20190503"
+      },
+      "season_offset_days": 48
+    },
+    {
+      "id": "H006",
+      "cover": "agriculture",
+      "row": 108,
+      "col": 284,
+      "latitude": 29.587229541459457,
+      "longitude": -95.15102686300176,
+      "footprint": [
+        [
+          -95.15165746076127,
+          29.58776063182749
+        ],
+        [
+          -95.15041922857128,
+          29.5877807030646
+        ],
+        [
+          -95.15039627183916,
+          29.586698447719936
+        ],
+        [
+          -95.15163449083528,
+          29.586678377361437
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.587230/-95.151027",
+      "before": {
+        "id": "tx_m_2909531_ne_15_1_20160928",
+        "date": "2016-09-28",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_ne_15_1_20160928"
+      },
+      "after": {
+        "id": "tx_m_2909531_ne_15_060_20181126_20190428",
+        "date": "2018-11-26",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_ne_15_060_20181126_20190428"
+      },
+      "season_offset_days": 58
+    },
+    {
+      "id": "H007",
+      "cover": "agriculture",
+      "row": 193,
+      "col": 171,
+      "latitude": 29.492904242534266,
+      "longitude": -95.28886441473047,
+      "footprint": [
+        [
+          -95.28949506879007,
+          29.49343467800284
+        ],
+        [
+          -95.28825810125409,
+          29.49345597309757
+        ],
+        [
+          -95.28823376723399,
+          29.492373803678046
+        ],
+        [
+          -95.28947072164371,
+          29.492352509517275
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.492904/-95.288864",
+      "before": {
+        "id": "tx_m_2909538_ne_15_1_20161022",
+        "date": "2016-10-22",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909538_ne_15_1_20161022"
+      },
+      "after": {
+        "id": "tx_m_2909538_ne_15_060_20181210_20190503",
+        "date": "2018-12-10",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909538_ne_15_060_20181210_20190503"
+      },
+      "season_offset_days": 48
+    },
+    {
+      "id": "H008",
+      "cover": "agriculture",
+      "row": 205,
+      "col": 212,
+      "latitude": 29.480781170134303,
+      "longitude": -95.23786237039401,
+      "footprint": [
+        [
+          -95.23849269575776,
+          29.481311866711007
+        ],
+        [
+          -95.23725583178073,
+          29.481332679783915
+        ],
+        [
+          -95.2372320515903,
+          29.48025047018166
+        ],
+        [
+          -95.23846890244724,
+          29.48022965802184
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.480781/-95.237862",
+      "before": {
+        "id": "tx_m_2909539_nw_15_1_20161022",
+        "date": "2016-10-22",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909539_nw_15_1_20161022"
+      },
+      "after": {
+        "id": "tx_m_2909539_nw_15_060_20181210_20190503",
+        "date": "2018-12-10",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909539_nw_15_060_20181210_20190503"
+      },
+      "season_offset_days": 48
+    },
+    {
+      "id": "H009",
+      "cover": "forest",
+      "row": 112,
+      "col": 116,
+      "latitude": 29.57936648403948,
+      "longitude": -95.35892979230711,
+      "footprint": [
+        [
+          -95.35956135841067,
+          29.57989653063157
+        ],
+        [
+          -95.35832339978137,
+          29.579918535481717
+        ],
+        [
+          -95.35829823279408,
+          29.57883643403514
+        ],
+        [
+          -95.35953617824231,
+          29.578814430148263
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.579366/-95.358930",
+      "before": {
+        "id": "tx_m_2909530_nw_15_1_20161010",
+        "date": "2016-10-10",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909530_nw_15_1_20161010"
+      },
+      "after": {
+        "id": "tx_m_2909530_nw_15_060_20181204_20190428",
+        "date": "2018-12-04",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909530_nw_15_060_20181204_20190428"
+      },
+      "season_offset_days": 54
+    },
+    {
+      "id": "H010",
+      "cover": "forest",
+      "row": 140,
+      "col": 188,
+      "latitude": 29.550620110424912,
+      "longitude": -95.26911596289777,
+      "footprint": [
+        [
+          -95.26974689999065,
+          29.551150621761533
+        ],
+        [
+          -95.26850921317191,
+          29.55117177061999
+        ],
+        [
+          -95.26848503238756,
+          29.55008959569755
+        ],
+        [
+          -95.269722706041,
+          29.550068447765526
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.550620/-95.269116",
+      "before": {
+        "id": "tx_m_2909530_se_15_1_20161022",
+        "date": "2016-10-22",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909530_se_15_1_20161022"
+      },
+      "after": {
+        "id": "tx_m_2909530_se_15_060_20181210_20190428",
+        "date": "2018-12-10",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909530_se_15_060_20181210_20190428"
+      },
+      "season_offset_days": 48
+    },
+    {
+      "id": "H011",
+      "cover": "forest",
+      "row": 75,
+      "col": 345,
+      "latitude": 29.624148441021745,
+      "longitude": -95.07622468243814,
+      "footprint": [
+        [
+          -95.07685515324907,
+          29.62467989244999
+        ],
+        [
+          -95.07561640999033,
+          29.624699287889097
+        ],
+        [
+          -95.07559421823771,
+          29.623616986232573
+        ],
+        [
+          -95.07683294827545,
+          29.623597591641854
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.624148/-95.076225",
+      "before": {
+        "id": "tx_m_2909524_sw_15_1_20160928",
+        "date": "2016-09-28",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909524_sw_15_1_20160928"
+      },
+      "after": {
+        "id": "tx_m_2909524_sw_15_060_20181126_20190428",
+        "date": "2018-11-26",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909524_sw_15_060_20181126_20190428"
+      },
+      "season_offset_days": 58
+    },
+    {
+      "id": "H012",
+      "cover": "forest",
+      "row": 187,
+      "col": 269,
+      "latitude": 29.501429487760547,
+      "longitude": -95.16777431033539,
+      "footprint": [
+        [
+          -95.16840442771269,
+          29.501960527590377
+        ],
+        [
+          -95.16716725444672,
+          29.501980701915056
+        ],
+        [
+          -95.1671441995262,
+          29.500898444566317
+        ],
+        [
+          -95.16838135965591,
+          29.50087827112636
+        ]
+      ],
+      "status": "no season-matched full-footprint pair in returned catalogue",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.501429/-95.167774"
+    },
+    {
+      "id": "H013",
+      "cover": "forest",
+      "row": 183,
+      "col": 224,
+      "latitude": 29.504838889321018,
+      "longitude": -95.22354014535907,
+      "footprint": [
+        [
+          -95.22417055840872,
+          29.505369648155437
+        ],
+        [
+          -95.22293339004267,
+          29.505390343374412
+        ],
+        [
+          -95.22290973887768,
+          29.5043081271106
+        ],
+        [
+          -95.2241468941072,
+          29.5042874327991
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.504839/-95.223540",
+      "before": {
+        "id": "tx_m_2909531_sw_15_1_20161022",
+        "date": "2016-10-22",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_sw_15_1_20161022"
+      },
+      "after": {
+        "id": "tx_m_2909531_sw_15_060_20181210_20190428",
+        "date": "2018-12-10",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_sw_15_060_20181210_20190428"
+      },
+      "season_offset_days": 48
+    },
+    {
+      "id": "H014",
+      "cover": "forest",
+      "row": 111,
+      "col": 400,
+      "latitude": 29.586233068219787,
+      "longitude": -95.00732015244131,
+      "footprint": [
+        [
+          -95.00795003352934,
+          29.586764878603105
+        ],
+        [
+          -95.00671170031424,
+          29.58678360890334
+        ],
+        [
+          -95.00669027795229,
+          29.58570125449401
+        ],
+        [
+          -95.00792859796937,
+          29.58568252501377
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.586233/-95.007320",
+      "before": {
+        "id": "tx_m_2909532_ne_15_1_20160928",
+        "date": "2016-09-28",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909532_ne_15_1_20160928"
+      },
+      "after": {
+        "id": "tx_m_2909532_ne_15_060_20181120_20190428",
+        "date": "2018-11-20",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909532_ne_15_060_20181120_20190428"
+      },
+      "season_offset_days": 52
+    },
+    {
+      "id": "H015",
+      "cover": "forest",
+      "row": 96,
+      "col": 346,
+      "latitude": 29.601439444274515,
+      "longitude": -95.07452032417694,
+      "footprint": [
+        [
+          -95.07515063752656,
+          29.60197091282065
+        ],
+        [
+          -95.07391217054706,
+          29.601990278902353
+        ],
+        [
+          -95.07389001743029,
+          29.60090797237054
+        ],
+        [
+          -95.07512847120388,
+          29.600888607136348
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.601439/-95.074520",
+      "before": {
+        "id": "tx_m_2909532_nw_15_1_20160928",
+        "date": "2016-09-28",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909532_nw_15_1_20160928"
+      },
+      "after": {
+        "id": "tx_m_2909532_nw_15_060_20181126_20190428",
+        "date": "2018-11-26",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909532_nw_15_060_20181126_20190428"
+      },
+      "season_offset_days": 58
+    },
+    {
+      "id": "H016",
+      "cover": "forest",
+      "row": 171,
+      "col": 255,
+      "latitude": 29.51846181370901,
+      "longitude": -95.1854666091601,
+      "footprint": [
+        [
+          -95.1860969249298,
+          29.518992758172978
+        ],
+        [
+          -95.18485955911412,
+          29.51901310770452
+        ],
+        [
+          -95.18483629996388,
+          29.51793086587502
+        ],
+        [
+          -95.18607365263261,
+          29.517910517235542
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.518462/-95.185467",
+      "before": {
+        "id": "tx_m_2909531_sw_15_1_20161022",
+        "date": "2016-10-22",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_sw_15_1_20161022"
+      },
+      "after": {
+        "id": "tx_m_2909531_se_15_060_20181210_20190428",
+        "date": "2018-12-10",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_se_15_060_20181210_20190428"
+      },
+      "season_offset_days": 48
+    },
+    {
+      "id": "H017",
+      "cover": "grassland",
+      "row": 87,
+      "col": 291,
+      "latitude": 29.610097193828917,
+      "longitude": -95.14283981903611,
+      "footprint": [
+        [
+          -95.14347052673969,
+          29.61062831642787
+        ],
+        [
+          -95.14223200854374,
+          29.610648325291194
+        ],
+        [
+          -95.14220911793721,
+          29.609566067857354
+        ],
+        [
+          -95.1434476229238,
+          29.609546059869484
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.610097/-95.142840",
+      "before": {
+        "id": "tx_m_2909531_ne_15_1_20160928",
+        "date": "2016-09-28",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_ne_15_1_20160928"
+      },
+      "after": {
+        "id": "tx_m_2909531_ne_15_060_20181126_20190428",
+        "date": "2018-11-26",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_ne_15_060_20181126_20190428"
+      },
+      "season_offset_days": 58
+    },
+    {
+      "id": "H018",
+      "cover": "grassland",
+      "row": 168,
+      "col": 325,
+      "latitude": 29.523104971978647,
+      "longitude": -95.09891543001577,
+      "footprint": [
+        [
+          -95.0995453507503,
+          29.523636348137806
+        ],
+        [
+          -95.09830785824508,
+          29.523655894912693
+        ],
+        [
+          -95.09828551585771,
+          29.522573592466276
+        ],
+        [
+          -95.09952299520992,
+          29.52255404654822
+        ]
+      ],
+      "status": "no season-matched full-footprint pair in returned catalogue",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.523105/-95.098915"
+    },
+    {
+      "id": "H019",
+      "cover": "grassland",
+      "row": 164,
+      "col": 340,
+      "latitude": 29.52772613029483,
+      "longitude": -95.08044162044042,
+      "footprint": [
+        [
+          -95.08107148037553,
+          29.528257597079605
+        ],
+        [
+          -95.07983391701029,
+          29.528276974632526
+        ],
+        [
+          -95.07981176708368,
+          29.527194660160006
+        ],
+        [
+          -95.08104931729223,
+          29.52717528345643
+        ]
+      ],
+      "status": "no season-matched full-footprint pair in returned catalogue",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.527726/-95.080442"
+    },
+    {
+      "id": "H020",
+      "cover": "grassland",
+      "row": 184,
+      "col": 289,
+      "latitude": 29.505077488889487,
+      "longitude": -95.14309912713593,
+      "footprint": [
+        [
+          -95.14372914725419,
+          29.505608650876887
+        ],
+        [
+          -95.14249190950822,
+          29.505628597902536
+        ],
+        [
+          -95.14246911358744,
+          29.5045463235422
+        ],
+        [
+          -95.14370633819388,
+          29.50452637739124
+        ]
+      ],
+      "status": "no season-matched full-footprint pair in returned catalogue",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.505077/-95.143099"
+    },
+    {
+      "id": "H021",
+      "cover": "grassland",
+      "row": 123,
+      "col": 346,
+      "latitude": 29.57221710948307,
+      "longitude": -95.07392245261758,
+      "footprint": [
+        [
+          -95.07455257148831,
+          29.572748592056907
+        ],
+        [
+          -95.07331446081588,
+          29.572767935261773
+        ],
+        [
+          -95.07329234034007,
+          29.571685623555062
+        ],
+        [
+          -95.07453043782604,
+          29.571666281197245
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.572217/-95.073922",
+      "before": {
+        "id": "tx_m_2909532_nw_15_1_20160928",
+        "date": "2016-09-28",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909532_nw_15_1_20160928"
+      },
+      "after": {
+        "id": "tx_m_2909532_nw_15_060_20181126_20190428",
+        "date": "2018-11-26",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909532_nw_15_060_20181126_20190428"
+      },
+      "season_offset_days": 58
+    },
+    {
+      "id": "H022",
+      "cover": "herbaceous_wetland",
+      "row": 29,
+      "col": 419,
+      "latitude": 29.675340510715827,
+      "longitude": -94.98553224126199,
+      "footprint": [
+        [
+          -94.98616259791294,
+          29.675872397396343
+        ],
+        [
+          -94.98492315782002,
+          29.67589097495098
+        ],
+        [
+          -94.98490189124013,
+          29.67480862068637
+        ],
+        [
+          -94.9861413180749,
+          29.674790043943517
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.675341/-94.985532",
+      "before": {
+        "id": "tx_m_2909417_sw_15_1_20160928",
+        "date": "2016-09-28",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909417_sw_15_1_20160928"
+      },
+      "after": {
+        "id": "tx_m_2909417_sw_15_060_20181120_20190503",
+        "date": "2018-11-20",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909417_sw_15_060_20181120_20190503"
+      },
+      "season_offset_days": 52
+    },
+    {
+      "id": "H023",
+      "cover": "herbaceous_wetland",
+      "row": 132,
+      "col": 268,
+      "latitude": 29.56093309772742,
+      "longitude": -95.1702824896602,
+      "footprint": [
+        [
+          -95.17091300949461,
+          29.56146410170291
+        ],
+        [
+          -95.16967511389333,
+          29.56148433623868
+        ],
+        [
+          -95.16965197641365,
+          29.560402090379753
+        ],
+        [
+          -95.17088985883925,
+          29.560381856730217
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.560933/-95.170282",
+      "before": {
+        "id": "tx_m_2909531_ne_15_1_20160928",
+        "date": "2016-09-28",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_ne_15_1_20160928"
+      },
+      "after": {
+        "id": "tx_m_2909531_ne_15_060_20181126_20190428",
+        "date": "2018-11-26",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_ne_15_060_20181126_20190428"
+      },
+      "season_offset_days": 58
+    },
+    {
+      "id": "H024",
+      "cover": "herbaceous_wetland",
+      "row": 99,
+      "col": 401,
+      "latitude": 29.599240036437518,
+      "longitude": -95.00633889862208,
+      "footprint": [
+        [
+          -95.006968859932,
+          29.59977184693763
+        ],
+        [
+          -95.00573036711411,
+          29.59979057553363
+        ],
+        [
+          -95.00570894391551,
+          29.598708222593572
+        ],
+        [
+          -95.0069474235267,
+          29.59868949481727
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.599240/-95.006339",
+      "before": {
+        "id": "tx_m_2909532_ne_15_1_20160928",
+        "date": "2016-09-28",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909532_ne_15_1_20160928"
+      },
+      "after": {
+        "id": "tx_m_2909532_ne_15_060_20181120_20190428",
+        "date": "2018-11-20",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909532_ne_15_060_20181120_20190428"
+      },
+      "season_offset_days": 52
+    },
+    {
+      "id": "H025",
+      "cover": "herbaceous_wetland",
+      "row": 100,
+      "col": 362,
+      "latitude": 29.59741853712131,
+      "longitude": -95.0546170196775,
+      "footprint": [
+        [
+          -95.05524720820237,
+          29.59795010683844
+        ],
+        [
+          -95.05400877477716,
+          29.597969284840044
+        ],
+        [
+          -95.05398683775456,
+          29.59688696405083
+        ],
+        [
+          -95.05522525797588,
+          29.596867786888616
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.597419/-95.054617",
+      "before": {
+        "id": "tx_m_2909532_ne_15_1_20160928",
+        "date": "2016-09-28",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909532_ne_15_1_20160928"
+      },
+      "after": {
+        "id": "tx_m_2909532_ne_15_060_20181120_20190428",
+        "date": "2018-11-20",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909532_ne_15_060_20181120_20190428"
+      },
+      "season_offset_days": 52
+    },
+    {
+      "id": "H026",
+      "cover": "herbaceous_wetland",
+      "row": 109,
+      "col": 198,
+      "latitude": 29.58437861987451,
+      "longitude": -95.2574854533041,
+      "footprint": [
+        [
+          -95.25811655578754,
+          29.584909176111125
+        ],
+        [
+          -95.25687844729362,
+          29.584930238380576
+        ],
+        [
+          -95.25685435741475,
+          29.583848060245376
+        ],
+        [
+          -95.2580924527205,
+          29.583826998897898
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.584379/-95.257485",
+      "before": {
+        "id": "tx_m_2909530_ne_15_1_20161022",
+        "date": "2016-10-22",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909530_ne_15_1_20161022"
+      },
+      "after": {
+        "id": "tx_m_2909530_ne_15_060_20181126_20190428",
+        "date": "2018-11-26",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909530_ne_15_060_20181126_20190428"
+      },
+      "season_offset_days": 34
+    },
+    {
+      "id": "H027",
+      "cover": "herbaceous_wetland",
+      "row": 150,
+      "col": 73,
+      "latitude": 29.53729125349185,
+      "longitude": -95.41118333218414,
+      "footprint": [
+        [
+          -95.4118148749466,
+          29.537821053785034
+        ],
+        [
+          -95.41057747636462,
+          29.537843516828783
+        ],
+        [
+          -95.41055179599725,
+          29.53676144978108
+        ],
+        [
+          -95.41178918142812,
+          29.536738987721495
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.537291/-95.411183",
+      "before": {
+        "id": "tx_m_2909529_se_15_1_20161010",
+        "date": "2016-10-10",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909529_se_15_1_20161010"
+      },
+      "after": {
+        "id": "tx_m_2909529_se_15_060_20181210_20190428",
+        "date": "2018-12-10",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909529_se_15_060_20181210_20190428"
+      },
+      "season_offset_days": 60
+    },
+    {
+      "id": "H028",
+      "cover": "herbaceous_wetland",
+      "row": 87,
+      "col": 306,
+      "latitude": 29.610396021169667,
+      "longitude": -95.1242620049329,
+      "footprint": [
+        [
+          -95.1248926228988,
+          29.61092723691161
+        ],
+        [
+          -95.12365408603144,
+          29.610947072563814
+        ],
+        [
+          -95.12363139357211,
+          29.6098648020588
+        ],
+        [
+          -95.12486991722928,
+          29.609844967274473
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.610396/-95.124262",
+      "before": {
+        "id": "tx_m_2909531_ne_15_1_20160928",
+        "date": "2016-09-28",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_ne_15_1_20160928"
+      },
+      "after": {
+        "id": "tx_m_2909531_ne_15_060_20181126_20190428",
+        "date": "2018-11-26",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_ne_15_060_20181126_20190428"
+      },
+      "season_offset_days": 58
+    },
+    {
+      "id": "H029",
+      "cover": "herbaceous_wetland",
+      "row": 118,
+      "col": 341,
+      "latitude": 29.57753178425272,
+      "longitude": -95.08022393804819,
+      "footprint": [
+        [
+          -95.08085412286047,
+          29.578063233274435
+        ],
+        [
+          -95.07961595229808,
+          29.578082638382885
+        ],
+        [
+          -95.0795937598308,
+          29.57700033187492
+        ],
+        [
+          -95.08083191720338,
+          29.576980927616138
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.577532/-95.080224",
+      "before": {
+        "id": "tx_m_2909532_nw_15_1_20160928",
+        "date": "2016-09-28",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909532_nw_15_1_20160928"
+      },
+      "after": {
+        "id": "tx_m_2909532_nw_15_060_20181126_20190428",
+        "date": "2018-11-26",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909532_nw_15_060_20181126_20190428"
+      },
+      "season_offset_days": 58
+    },
+    {
+      "id": "H030",
+      "cover": "shrub",
+      "row": 121,
+      "col": 249,
+      "latitude": 29.572451071739444,
+      "longitude": -95.19405956758176,
+      "footprint": [
+        [
+          -95.19469028001917,
+          29.572981951790034
+        ],
+        [
+          -95.19345226359896,
+          29.5730024151181
+        ],
+        [
+          -95.1934288617356,
+          29.571920188310532
+        ],
+        [
+          -95.1946668649733,
+          29.571899725878488
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.572451/-95.194060",
+      "before": {
+        "id": "tx_m_2909531_nw_15_1_20161022",
+        "date": "2016-10-22",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_nw_15_1_20161022"
+      },
+      "after": {
+        "id": "tx_m_2909531_nw_15_060_20181126_20190428",
+        "date": "2018-11-26",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_nw_15_060_20181126_20190428"
+      },
+      "season_offset_days": 34
+    },
+    {
+      "id": "H031",
+      "cover": "shrub",
+      "row": 127,
+      "col": 129,
+      "latitude": 29.56341984313441,
+      "longitude": -95.34246142018927,
+      "footprint": [
+        [
+          -95.34309280045576,
+          29.563949979535135
+        ],
+        [
+          -95.34185502166963,
+          29.563971820185106
+        ],
+        [
+          -95.34183004650833,
+          29.562889703326686
+        ],
+        [
+          -95.34306781212338,
+          29.562867863633123
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.563420/-95.342461",
+      "before": {
+        "id": "tx_m_2909530_nw_15_1_20161010",
+        "date": "2016-10-10",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909530_nw_15_1_20161010"
+      },
+      "after": {
+        "id": "tx_m_2909530_nw_15_060_20181204_20190428",
+        "date": "2018-12-04",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909530_nw_15_060_20181204_20190428"
+      },
+      "season_offset_days": 54
+    },
+    {
+      "id": "H032",
+      "cover": "shrub",
+      "row": 95,
+      "col": 251,
+      "latitude": 29.600629840997904,
+      "longitude": -95.19219191148842,
+      "footprint": [
+        [
+          -95.19282280013209,
+          29.60116071931789
+        ],
+        [
+          -95.19158443815557,
+          29.601181182866377
+        ],
+        [
+          -95.19156102944541,
+          29.60009895929652
+        ],
+        [
+          -95.19279937822057,
+          29.600078496643526
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.600630/-95.192192",
+      "before": {
+        "id": "tx_m_2909531_nw_15_1_20161022",
+        "date": "2016-10-22",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_nw_15_1_20161022"
+      },
+      "after": {
+        "id": "tx_m_2909531_nw_15_060_20181126_20190428",
+        "date": "2018-11-26",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_nw_15_060_20181126_20190428"
+      },
+      "season_offset_days": 34
+    },
+    {
+      "id": "H033",
+      "cover": "woody_wetland",
+      "row": 124,
+      "col": 36,
+      "latitude": 29.564584972050575,
+      "longitude": -95.45764686410114,
+      "footprint": [
+        [
+          -95.45827881358989,
+          29.565114525518215
+        ],
+        [
+          -95.45704112529545,
+          29.565137440316224
+        ],
+        [
+          -95.45701492119609,
+          29.564055415152716
+        ],
+        [
+          -95.4582525963231,
+          29.564032501358042
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.564585/-95.457647",
+      "before": {
+        "id": "tx_m_2909529_nw_15_1_20161010",
+        "date": "2016-10-10",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909529_nw_15_1_20161010"
+      },
+      "after": {
+        "id": "tx_m_2909529_nw_15_060_20181204_20190428",
+        "date": "2018-12-04",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909529_nw_15_060_20181204_20190428"
+      },
+      "season_offset_days": 54
+    },
+    {
+      "id": "H034",
+      "cover": "woody_wetland",
+      "row": 157,
+      "col": 373,
+      "latitude": 29.535935696011897,
+      "longitude": -95.03975367679992,
+      "footprint": [
+        [
+          -95.04038338963517,
+          29.536467363020552
+        ],
+        [
+          -95.03914569457957,
+          29.53648636654184
+        ],
+        [
+          -95.0391239705464,
+          29.53540402566035
+        ],
+        [
+          -95.04036165243849,
+          29.53538502297189
+        ]
+      ],
+      "status": "no season-matched full-footprint pair in returned catalogue",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.535936/-95.039754"
+    },
+    {
+      "id": "H035",
+      "cover": "woody_wetland",
+      "row": 73,
+      "col": 268,
+      "latitude": 29.624785241232978,
+      "longitude": -95.17165019183913,
+      "footprint": [
+        [
+          -95.17228113833481,
+          29.625316213347663
+        ],
+        [
+          -95.1710424640946,
+          29.62533650020377
+        ],
+        [
+          -95.17101925195254,
+          29.624254265738085
+        ],
+        [
+          -95.1722579129746,
+          29.624233979769308
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.624785/-95.171650",
+      "before": {
+        "id": "tx_m_2909523_se_15_1_20160928",
+        "date": "2016-09-28",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909523_se_15_1_20160928"
+      },
+      "after": {
+        "id": "tx_m_2909523_se_15_060_20181126_20190503",
+        "date": "2018-11-26",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909523_se_15_060_20181126_20190503"
+      },
+      "season_offset_days": 58
+    },
+    {
+      "id": "H036",
+      "cover": "woody_wetland",
+      "row": 76,
+      "col": 375,
+      "latitude": 29.623642764920373,
+      "longitude": -95.03904023977782,
+      "footprint": [
+        [
+          -95.03967052307152,
+          29.62417440281317
+        ],
+        [
+          -95.03843175700267,
+          29.62419345073899
+        ],
+        [
+          -95.03840996309508,
+          29.623111123674164
+        ],
+        [
+          -95.03964871594204,
+          29.62309207658157
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.623643/-95.039040",
+      "before": {
+        "id": "tx_m_2909524_se_15_1_20160928",
+        "date": "2016-09-28",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909524_se_15_1_20160928"
+      },
+      "after": {
+        "id": "tx_m_2909524_se_15_060_20181120_20190428",
+        "date": "2018-11-20",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909524_se_15_060_20181120_20190428"
+      },
+      "season_offset_days": 52
+    },
+    {
+      "id": "H037",
+      "cover": "woody_wetland",
+      "row": 76,
+      "col": 333,
+      "latitude": 29.62283257777322,
+      "longitude": -95.09106707835227,
+      "footprint": [
+        [
+          -95.0916976139694,
+          29.623363955285367
+        ],
+        [
+          -95.09045889852581,
+          29.62338348853179
+        ],
+        [
+          -95.09043654934494,
+          29.622301196897293
+        ],
+        [
+          -95.0916752515689,
+          29.622281664505316
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.622833/-95.091067",
+      "before": {
+        "id": "tx_m_2909524_sw_15_1_20160928",
+        "date": "2016-09-28",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909524_sw_15_1_20160928"
+      },
+      "after": {
+        "id": "tx_m_2909532_nw_15_060_20181126_20190428",
+        "date": "2018-11-26",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909532_nw_15_060_20181126_20190428"
+      },
+      "season_offset_days": 58
+    },
+    {
+      "id": "H038",
+      "cover": "woody_wetland",
+      "row": 181,
+      "col": 305,
+      "latitude": 29.508642025247994,
+      "longitude": -95.12337105160984,
+      "footprint": [
+        [
+          -95.12400099809672,
+          29.50917328459975
+        ],
+        [
+          -95.12276370107823,
+          29.5091930502507
+        ],
+        [
+          -95.12274111169424,
+          29.50811076253989
+        ],
+        [
+          -95.12397839557016,
+          29.508090997755627
+        ]
+      ],
+      "status": "no season-matched full-footprint pair in returned catalogue",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.508642/-95.123371"
+    },
+    {
+      "id": "H039",
+      "cover": "woody_wetland",
+      "row": 42,
+      "col": 380,
+      "latitude": 29.660536994922886,
+      "longitude": -95.03358608370925,
+      "footprint": [
+        [
+          -95.03421658209778,
+          29.66106864640438
+        ],
+        [
+          -95.03297736010394,
+          29.661087664803226
+        ],
+        [
+          -95.03295559194406,
+          29.66000534008458
+        ],
+        [
+          -95.0341948006912,
+          29.659986322517025
+        ]
+      ],
+      "status": "catalogue pair (not visually checked)",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.660537/-95.033586",
+      "before": {
+        "id": "tx_m_2909524_se_15_1_20160928",
+        "date": "2016-09-28",
+        "gsd": 1.0,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909524_se_15_1_20160928"
+      },
+      "after": {
+        "id": "tx_m_2909524_se_15_060_20181120_20190428",
+        "date": "2018-11-20",
+        "gsd": 0.6,
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909524_se_15_060_20181120_20190428"
+      },
+      "season_offset_days": 52
+    },
+    {
+      "id": "H040",
+      "cover": "woody_wetland",
+      "row": 165,
+      "col": 397,
+      "latitude": 29.527729565591567,
+      "longitude": -95.00987753316741,
+      "footprint": [
+        [
+          -95.01050704484946,
+          29.528261384754114
+        ],
+        [
+          -95.00926942680253,
+          29.528280105335405
+        ],
+        [
+          -95.00924802806487,
+          29.52719774309314
+        ],
+        [
+          -95.0104856329528,
+          29.527179023332433
+        ]
+      ],
+      "status": "no season-matched full-footprint pair in returned catalogue",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.527730/-95.009878"
+    }
+  ],
+  "errors": [],
+  "source_sha256": {
+    "land_cover": "5c82efa5238452d8961ec34bcbff433445579aa2b1974eeef767ce1eb6d6f854",
+    "landsat": {
+      "2016-Q3": "4915dd60f9072b9c87b430e859a8b71e672e5b11e56f15fd37d4b4c7d5072daa",
+      "2017-Q3": "ace14a345501783d4ffba1a62af7b34956728b708cf98ead919defc031e5a6a4",
+      "2018-Q3": "eff51ff9e65ce1153ce33dc260e898e8ecdc7774b1a412586d79bd3826252b47"
+    },
+    "catalogue": [
+      {
+        "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items?bbox=-95.45827881358989%2C29.466779943432748%2C-94.98490189124013%2C29.67589097495098&datetime=2015-01-01T00%3A00%3A00Z%2F2019-12-31T23%3A59%3A59Z&limit=100",
+        "sha256": "5ff016b793a48e74a4af884ffd4f8fa68804f802fbe50df22fad389979c64280"
+      }
+    ]
+  }
+}

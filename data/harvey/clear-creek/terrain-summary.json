@@ -1,0 +1,132 @@
+{
+  "paired_centers": 40514,
+  "historical_eligible_centers": 40501,
+  "historical_change_eligible_centers": 37750,
+  "history_periods": [
+    "1990-Q3",
+    "1991-Q3",
+    "1992-Q3",
+    "1993-Q3",
+    "1994-Q3",
+    "1995-Q3",
+    "2013-Q3",
+    "2014-Q3",
+    "2015-Q3",
+    "2016-Q3"
+  ],
+  "recovery_periods": [
+    "2016-Q3",
+    "2017-Q3",
+    "2018-Q3",
+    "2019-Q3",
+    "2023-Q3"
+  ],
+  "missing_recovery_periods": [
+    "2020-Q3",
+    "2021-Q3",
+    "2022-Q3"
+  ],
+  "recovery_common_centers": 39159,
+  "reference_readiness": {
+    "ref_1990_1994": {
+      "resolved": 5,
+      "total": 5,
+      "sampled": 5,
+      "minimum": 4,
+      "eligible_centers": 39201,
+      "status": "ready"
+    },
+    "ref_1990_1999": {
+      "resolved": 6,
+      "total": 10,
+      "sampled": 6,
+      "minimum": 6,
+      "eligible_centers": null,
+      "status": "pending"
+    },
+    "ref_1990_2004": {
+      "resolved": 6,
+      "total": 15,
+      "sampled": 6,
+      "minimum": 10,
+      "eligible_centers": null,
+      "status": "pending"
+    },
+    "baseline": {
+      "resolved": 7,
+      "total": 24,
+      "sampled": 7,
+      "minimum": 15,
+      "eligible_centers": null,
+      "status": "pending"
+    }
+  },
+  "terrain_valid": {
+    "elevation_m": 53607,
+    "slope_deg": 53607,
+    "relative_stream_elevation_m": 53607,
+    "stream_distance_m": 53607
+  },
+  "elevation_bins": [
+    {
+      "section": "elevation_m",
+      "group": "-inf to <2",
+      "extent": "mapped flood extent",
+      "metric": "2017 minus 2016",
+      "n": 516,
+      "blocks": 22,
+      "status": "exploratory_interval",
+      "mean": -0.03443993198461542,
+      "lower": -0.06617441883254009,
+      "upper": -0.0031921434636468546
+    },
+    {
+      "section": "elevation_m",
+      "group": "2 to <5",
+      "extent": "mapped flood extent",
+      "metric": "2017 minus 2016",
+      "n": 668,
+      "blocks": 31,
+      "status": "exploratory_interval",
+      "mean": -0.01405194778173805,
+      "lower": -0.03735714196923643,
+      "upper": 0.007996118539637777
+    },
+    {
+      "section": "elevation_m",
+      "group": "5 to <10",
+      "extent": "mapped flood extent",
+      "metric": "2017 minus 2016",
+      "n": 1745,
+      "blocks": 32,
+      "status": "exploratory_interval",
+      "mean": 0.0007658277998510267,
+      "lower": -0.012859147673575676,
+      "upper": 0.012037621784588117
+    },
+    {
+      "section": "elevation_m",
+      "group": "10 to <20",
+      "extent": "mapped flood extent",
+      "metric": "2017 minus 2016",
+      "n": 1328,
+      "blocks": 27,
+      "status": "exploratory_interval",
+      "mean": 0.023983486058437323,
+      "lower": 0.017407387424953662,
+      "upper": 0.032230638063499205
+    },
+    {
+      "section": "elevation_m",
+      "group": "20 to <inf",
+      "extent": "mapped flood extent",
+      "metric": "2017 minus 2016",
+      "n": 0,
+      "blocks": 0,
+      "status": "no_samples",
+      "mean": null,
+      "lower": null,
+      "upper": null
+    }
+  ]
+}

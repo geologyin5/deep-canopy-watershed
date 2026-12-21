@@ -1,0 +1,1340 @@
+{
+  "periods": [
+    "2016-Q3",
+    "2017-Q3",
+    "2018-Q3"
+  ],
+  "comparisons": [
+    {
+      "group": "all paired",
+      "metric": "NDVI",
+      "n": 40514,
+      "means": [
+        0.5395825505256653,
+        0.5676445960998535,
+        0.5604499578475952
+      ]
+    },
+    {
+      "group": "all paired",
+      "metric": "NBR",
+      "n": 40514,
+      "means": [
+        0.41299864649772644,
+        0.4287719130516052,
+        0.44081661105155945
+      ]
+    },
+    {
+      "group": "all paired",
+      "metric": "spectral score",
+      "n": 40514,
+      "means": [
+        0.4889490306377411,
+        0.51209557056427,
+        0.5125966668128967
+      ]
+    },
+    {
+      "group": "forest",
+      "metric": "NDVI",
+      "n": 855,
+      "means": [
+        0.7898938059806824,
+        0.7944705486297607,
+        0.7647864818572998
+      ]
+    },
+    {
+      "group": "forest",
+      "metric": "NBR",
+      "n": 855,
+      "means": [
+        0.6588945984840393,
+        0.6573013663291931,
+        0.6573353409767151
+      ]
+    },
+    {
+      "group": "forest",
+      "metric": "spectral score",
+      "n": 855,
+      "means": [
+        0.737494170665741,
+        0.7396028637886047,
+        0.7218060493469238
+      ]
+    },
+    {
+      "group": "woody_wetland",
+      "metric": "NDVI",
+      "n": 1605,
+      "means": [
+        0.7636417746543884,
+        0.7662650942802429,
+        0.7531920075416565
+      ]
+    },
+    {
+      "group": "woody_wetland",
+      "metric": "NBR",
+      "n": 1605,
+      "means": [
+        0.6313561201095581,
+        0.6319995522499084,
+        0.6434392333030701
+      ]
+    },
+    {
+      "group": "woody_wetland",
+      "metric": "spectral score",
+      "n": 1605,
+      "means": [
+        0.7107275724411011,
+        0.7125588655471802,
+        0.7092909812927246
+      ]
+    },
+    {
+      "group": "herbaceous_wetland",
+      "metric": "NDVI",
+      "n": 677,
+      "means": [
+        0.6081019043922424,
+        0.6194642186164856,
+        0.61969393491745
+      ]
+    },
+    {
+      "group": "herbaceous_wetland",
+      "metric": "NBR",
+      "n": 677,
+      "means": [
+        0.47371774911880493,
+        0.5005248785018921,
+        0.5209538340568542
+      ]
+    },
+    {
+      "group": "herbaceous_wetland",
+      "metric": "spectral score",
+      "n": 677,
+      "means": [
+        0.5543482303619385,
+        0.5718884468078613,
+        0.5801978707313538
+      ]
+    },
+    {
+      "group": "grassland",
+      "metric": "NDVI",
+      "n": 6,
+      "means": [
+        0.7260255813598633,
+        0.6414586305618286,
+        0.7150678038597107
+      ]
+    },
+    {
+      "group": "grassland",
+      "metric": "NBR",
+      "n": 6,
+      "means": [
+        0.6649995446205139,
+        0.5126768350601196,
+        0.6368315815925598
+      ]
+    },
+    {
+      "group": "grassland",
+      "metric": "spectral score",
+      "n": 6,
+      "means": [
+        0.7016152739524841,
+        0.589945912361145,
+        0.6837732791900635
+      ]
+    },
+    {
+      "group": "shrub",
+      "metric": "NDVI",
+      "n": 6,
+      "means": [
+        0.7736808657646179,
+        0.7865704894065857,
+        0.7317398190498352
+      ]
+    },
+    {
+      "group": "shrub",
+      "metric": "NBR",
+      "n": 6,
+      "means": [
+        0.6399926543235779,
+        0.6311017870903015,
+        0.6022860407829285
+      ]
+    },
+    {
+      "group": "shrub",
+      "metric": "spectral score",
+      "n": 6,
+      "means": [
+        0.7202056050300598,
+        0.7243831157684326,
+        0.6799583435058594
+      ]
+    },
+    {
+      "group": "agriculture",
+      "metric": "NDVI",
+      "n": 5658,
+      "means": [
+        0.6843567490577698,
+        0.693885862827301,
+        0.6836439371109009
+      ]
+    },
+    {
+      "group": "agriculture",
+      "metric": "NBR",
+      "n": 5658,
+      "means": [
+        0.5306057333946228,
+        0.536288321018219,
+        0.5442405343055725
+      ]
+    },
+    {
+      "group": "agriculture",
+      "metric": "spectral score",
+      "n": 5658,
+      "means": [
+        0.6228563189506531,
+        0.6308468580245972,
+        0.6278825402259827
+      ]
+    },
+    {
+      "group": "developed",
+      "metric": "NDVI",
+      "n": 31418,
+      "means": [
+        0.4944671392440796,
+        0.528602123260498,
+        0.5219408869743347
+      ]
+    },
+    {
+      "group": "developed",
+      "metric": "NBR",
+      "n": 31418,
+      "means": [
+        0.3720220923423767,
+        0.39052316546440125,
+        0.4033328592777252
+      ]
+    },
+    {
+      "group": "developed",
+      "metric": "spectral score",
+      "n": 31418,
+      "means": [
+        0.44548916816711426,
+        0.4733705222606659,
+        0.4744976758956909
+      ]
+    },
+    {
+      "group": "other",
+      "metric": "NDVI",
+      "n": 289,
+      "means": [
+        0.4557105004787445,
+        0.43893399834632874,
+        0.5145260691642761
+      ]
+    },
+    {
+      "group": "other",
+      "metric": "NBR",
+      "n": 289,
+      "means": [
+        0.4728374481201172,
+        0.5031794905662537,
+        0.5299532413482666
+      ]
+    },
+    {
+      "group": "other",
+      "metric": "spectral score",
+      "n": 289,
+      "means": [
+        0.4625612795352936,
+        0.46463218331336975,
+        0.5206969380378723
+      ]
+    },
+    {
+      "group": "all paired / mapped extent",
+      "metric": "NDVI",
+      "n": 4257,
+      "means": [
+        0.5263153314590454,
+        0.5341620445251465,
+        0.5546329021453857
+      ]
+    },
+    {
+      "group": "all paired / mapped extent",
+      "metric": "NBR",
+      "n": 4257,
+      "means": [
+        0.41441792249679565,
+        0.40618830919265747,
+        0.44415032863616943
+      ]
+    },
+    {
+      "group": "all paired / mapped extent",
+      "metric": "spectral score",
+      "n": 4257,
+      "means": [
+        0.48155635595321655,
+        0.48297256231307983,
+        0.510439932346344
+      ]
+    },
+    {
+      "group": "all paired / outside or unknown",
+      "metric": "NDVI",
+      "n": 36257,
+      "means": [
+        0.5411403179168701,
+        0.5715758204460144,
+        0.5611329674720764
+      ]
+    },
+    {
+      "group": "all paired / outside or unknown",
+      "metric": "NBR",
+      "n": 36257,
+      "means": [
+        0.41283196210861206,
+        0.43142348527908325,
+        0.44042515754699707
+      ]
+    },
+    {
+      "group": "all paired / outside or unknown",
+      "metric": "spectral score",
+      "n": 36257,
+      "means": [
+        0.4898169934749603,
+        0.5155149102210999,
+        0.5128498077392578
+      ]
+    },
+    {
+      "group": "forest / mapped extent",
+      "metric": "NDVI",
+      "n": 50,
+      "means": [
+        0.7725266814231873,
+        0.7417777180671692,
+        0.7588715553283691
+      ]
+    },
+    {
+      "group": "forest / mapped extent",
+      "metric": "NBR",
+      "n": 50,
+      "means": [
+        0.6475926041603088,
+        0.6189807653427124,
+        0.6455729603767395
+      ]
+    },
+    {
+      "group": "forest / mapped extent",
+      "metric": "spectral score",
+      "n": 50,
+      "means": [
+        0.7225530743598938,
+        0.6926588416099548,
+        0.7135521173477173
+      ]
+    },
+    {
+      "group": "forest / outside or unknown",
+      "metric": "NDVI",
+      "n": 805,
+      "means": [
+        0.7909724712371826,
+        0.7977434396743774,
+        0.7651538252830505
+      ]
+    },
+    {
+      "group": "forest / outside or unknown",
+      "metric": "NBR",
+      "n": 805,
+      "means": [
+        0.6595966219902039,
+        0.6596814393997192,
+        0.6580659747123718
+      ]
+    },
+    {
+      "group": "forest / outside or unknown",
+      "metric": "spectral score",
+      "n": 805,
+      "means": [
+        0.7384220957756042,
+        0.7425186634063721,
+        0.722318708896637
+      ]
+    },
+    {
+      "group": "woody_wetland / mapped extent",
+      "metric": "NDVI",
+      "n": 174,
+      "means": [
+        0.7270683646202087,
+        0.6629977822303772,
+        0.7251230478286743
+      ]
+    },
+    {
+      "group": "woody_wetland / mapped extent",
+      "metric": "NBR",
+      "n": 174,
+      "means": [
+        0.6193093657493591,
+        0.5707122087478638,
+        0.6242423057556152
+      ]
+    },
+    {
+      "group": "woody_wetland / mapped extent",
+      "metric": "spectral score",
+      "n": 174,
+      "means": [
+        0.6839648485183716,
+        0.6260835528373718,
+        0.6847707033157349
+      ]
+    },
+    {
+      "group": "woody_wetland / outside or unknown",
+      "metric": "NDVI",
+      "n": 1431,
+      "means": [
+        0.7680889368057251,
+        0.7788216471672058,
+        0.7566050291061401
+      ]
+    },
+    {
+      "group": "woody_wetland / outside or unknown",
+      "metric": "NBR",
+      "n": 1431,
+      "means": [
+        0.6328208446502686,
+        0.6394516229629517,
+        0.6457735300064087
+      ]
+    },
+    {
+      "group": "woody_wetland / outside or unknown",
+      "metric": "spectral score",
+      "n": 1431,
+      "means": [
+        0.7139816880226135,
+        0.7230736613273621,
+        0.7122724056243896
+      ]
+    },
+    {
+      "group": "herbaceous_wetland / mapped extent",
+      "metric": "NDVI",
+      "n": 150,
+      "means": [
+        0.63005131483078,
+        0.5852400660514832,
+        0.6430466771125793
+      ]
+    },
+    {
+      "group": "herbaceous_wetland / mapped extent",
+      "metric": "NBR",
+      "n": 150,
+      "means": [
+        0.5447123050689697,
+        0.513840913772583,
+        0.5746524930000305
+      ]
+    },
+    {
+      "group": "herbaceous_wetland / mapped extent",
+      "metric": "spectral score",
+      "n": 150,
+      "means": [
+        0.5959157347679138,
+        0.55668044090271,
+        0.6156889796257019
+      ]
+    },
+    {
+      "group": "herbaceous_wetland / outside or unknown",
+      "metric": "NDVI",
+      "n": 527,
+      "means": [
+        0.6018544435501099,
+        0.6292054057121277,
+        0.6130470037460327
+      ]
+    },
+    {
+      "group": "herbaceous_wetland / outside or unknown",
+      "metric": "NBR",
+      "n": 527,
+      "means": [
+        0.45351049304008484,
+        0.4967346787452698,
+        0.5056695342063904
+      ]
+    },
+    {
+      "group": "herbaceous_wetland / outside or unknown",
+      "metric": "spectral score",
+      "n": 527,
+      "means": [
+        0.542516827583313,
+        0.5762171745300293,
+        0.5700960159301758
+      ]
+    },
+    {
+      "group": "grassland / mapped extent",
+      "metric": "NDVI",
+      "n": 3,
+      "means": [
+        0.7418811917304993,
+        0.7087066173553467,
+        0.7567704319953918
+      ]
+    },
+    {
+      "group": "grassland / mapped extent",
+      "metric": "NBR",
+      "n": 3,
+      "means": [
+        0.6765038371086121,
+        0.5980696678161621,
+        0.6635363698005676
+      ]
+    },
+    {
+      "group": "grassland / mapped extent",
+      "metric": "spectral score",
+      "n": 3,
+      "means": [
+        0.7157302498817444,
+        0.6644518375396729,
+        0.7194768786430359
+      ]
+    },
+    {
+      "group": "grassland / outside or unknown",
+      "metric": "NDVI",
+      "n": 3,
+      "means": [
+        0.7101699709892273,
+        0.5742105841636658,
+        0.6733649373054504
+      ]
+    },
+    {
+      "group": "grassland / outside or unknown",
+      "metric": "NBR",
+      "n": 3,
+      "means": [
+        0.6534953713417053,
+        0.42728397250175476,
+        0.6101266741752625
+      ]
+    },
+    {
+      "group": "grassland / outside or unknown",
+      "metric": "spectral score",
+      "n": 3,
+      "means": [
+        0.6875001788139343,
+        0.5154399871826172,
+        0.6480696797370911
+      ]
+    },
+    {
+      "group": "shrub / mapped extent",
+      "metric": "NDVI",
+      "n": 2,
+      "means": [
+        0.7690147161483765,
+        0.7691231966018677,
+        0.7119215130805969
+      ]
+    },
+    {
+      "group": "shrub / mapped extent",
+      "metric": "NBR",
+      "n": 2,
+      "means": [
+        0.6187961101531982,
+        0.6036697626113892,
+        0.6066312193870544
+      ]
+    },
+    {
+      "group": "shrub / mapped extent",
+      "metric": "spectral score",
+      "n": 2,
+      "means": [
+        0.7089272737503052,
+        0.7029418349266052,
+        0.6698054075241089
+      ]
+    },
+    {
+      "group": "shrub / outside or unknown",
+      "metric": "NDVI",
+      "n": 4,
+      "means": [
+        0.7760139107704163,
+        0.7952942252159119,
+        0.7416490316390991
+      ]
+    },
+    {
+      "group": "shrub / outside or unknown",
+      "metric": "NBR",
+      "n": 4,
+      "means": [
+        0.6505909562110901,
+        0.6448178291320801,
+        0.6001133918762207
+      ]
+    },
+    {
+      "group": "shrub / outside or unknown",
+      "metric": "spectral score",
+      "n": 4,
+      "means": [
+        0.7258447408676147,
+        0.7351037263870239,
+        0.6850347518920898
+      ]
+    },
+    {
+      "group": "agriculture / mapped extent",
+      "metric": "NDVI",
+      "n": 469,
+      "means": [
+        0.6833857893943787,
+        0.6578401923179626,
+        0.6936689615249634
+      ]
+    },
+    {
+      "group": "agriculture / mapped extent",
+      "metric": "NBR",
+      "n": 469,
+      "means": [
+        0.5355861783027649,
+        0.49029213190078735,
+        0.5570180416107178
+      ]
+    },
+    {
+      "group": "agriculture / mapped extent",
+      "metric": "spectral score",
+      "n": 469,
+      "means": [
+        0.6242660284042358,
+        0.5908209681510925,
+        0.6390087008476257
+      ]
+    },
+    {
+      "group": "agriculture / outside or unknown",
+      "metric": "NDVI",
+      "n": 5189,
+      "means": [
+        0.6844444870948792,
+        0.6971438527107239,
+        0.6827378273010254
+      ]
+    },
+    {
+      "group": "agriculture / outside or unknown",
+      "metric": "NBR",
+      "n": 5189,
+      "means": [
+        0.530155599117279,
+        0.5404455661773682,
+        0.5430856943130493
+      ]
+    },
+    {
+      "group": "agriculture / outside or unknown",
+      "metric": "spectral score",
+      "n": 5189,
+      "means": [
+        0.6227288842201233,
+        0.6344645619392395,
+        0.6268770098686218
+      ]
+    },
+    {
+      "group": "developed / mapped extent",
+      "metric": "NDVI",
+      "n": 3310,
+      "means": [
+        0.4861316382884979,
+        0.5078899264335632,
+        0.5196515321731567
+      ]
+    },
+    {
+      "group": "developed / mapped extent",
+      "metric": "NBR",
+      "n": 3310,
+      "means": [
+        0.3723616600036621,
+        0.3733059763908386,
+        0.40528684854507446
+      ]
+    },
+    {
+      "group": "developed / mapped extent",
+      "metric": "spectral score",
+      "n": 3310,
+      "means": [
+        0.4406236410140991,
+        0.45405641198158264,
+        0.47390565276145935
+      ]
+    },
+    {
+      "group": "developed / outside or unknown",
+      "metric": "NDVI",
+      "n": 28108,
+      "means": [
+        0.4954487681388855,
+        0.5310412049293518,
+        0.522210419178009
+      ]
+    },
+    {
+      "group": "developed / outside or unknown",
+      "metric": "NBR",
+      "n": 28108,
+      "means": [
+        0.3719821274280548,
+        0.39255067706108093,
+        0.4031027555465698
+      ]
+    },
+    {
+      "group": "developed / outside or unknown",
+      "metric": "spectral score",
+      "n": 28108,
+      "means": [
+        0.4460621178150177,
+        0.4756450057029724,
+        0.47456738352775574
+      ]
+    },
+    {
+      "group": "other / mapped extent",
+      "metric": "NDVI",
+      "n": 99,
+      "means": [
+        0.4799312949180603,
+        0.4079207479953766,
+        0.5194857716560364
+      ]
+    },
+    {
+      "group": "other / mapped extent",
+      "metric": "NBR",
+      "n": 99,
+      "means": [
+        0.5591579675674438,
+        0.5376074910163879,
+        0.5829134583473206
+      ]
+    },
+    {
+      "group": "other / mapped extent",
+      "metric": "spectral score",
+      "n": 99,
+      "means": [
+        0.5116219520568848,
+        0.4597954750061035,
+        0.54485684633255
+      ]
+    },
+    {
+      "group": "other / outside or unknown",
+      "metric": "NDVI",
+      "n": 190,
+      "means": [
+        0.44309017062187195,
+        0.45509347319602966,
+        0.5119417905807495
+      ]
+    },
+    {
+      "group": "other / outside or unknown",
+      "metric": "NBR",
+      "n": 190,
+      "means": [
+        0.427859902381897,
+        0.4852406680583954,
+        0.5023581981658936
+      ]
+    },
+    {
+      "group": "other / outside or unknown",
+      "metric": "spectral score",
+      "n": 190,
+      "means": [
+        0.43699806928634644,
+        0.46715235710144043,
+        0.508108377456665
+      ]
+    }
+  ],
+  "scope": "Same-quarter paired dry spectral sample centers. External modeled flood polygons are not field truth. Outside polygon is unknown, not verified dry. Exclusion of water-marked spectral samples may bias flood-stratified comparison.",
+  "environment": [
+    {
+      "year": 2016,
+      "status": "archived",
+      "annual_rain_cell_days": 1464,
+      "annual_gauge_records": 732,
+      "event_rain_mm": 86.85,
+      "rain_daily": [
+        {
+          "date": "2016-08-25",
+          "mean_mm": 5.35
+        },
+        {
+          "date": "2016-08-26",
+          "mean_mm": 18.025
+        },
+        {
+          "date": "2016-08-27",
+          "mean_mm": 2.975
+        },
+        {
+          "date": "2016-08-28",
+          "mean_mm": 33.5
+        },
+        {
+          "date": "2016-08-29",
+          "mean_mm": 23.225
+        },
+        {
+          "date": "2016-08-30",
+          "mean_mm": 2.85
+        },
+        {
+          "date": "2016-08-31",
+          "mean_mm": 0.625
+        },
+        {
+          "date": "2016-09-01",
+          "mean_mm": 0.3
+        }
+      ],
+      "gauge_series": [
+        {
+          "station": "USGS-08076997",
+          "parameter": "00060",
+          "series": "e86094d15d014ca2a2e35ba09aa7b542",
+          "unit": "ft^3/s",
+          "approval": "Approved",
+          "days": [
+            {
+              "date": "2016-08-25",
+              "value": 70.8,
+              "qualifier": ""
+            },
+            {
+              "date": "2016-08-26",
+              "value": 72.7,
+              "qualifier": ""
+            },
+            {
+              "date": "2016-08-27",
+              "value": 49.2,
+              "qualifier": ""
+            },
+            {
+              "date": "2016-08-28",
+              "value": 36.6,
+              "qualifier": ""
+            },
+            {
+              "date": "2016-08-29",
+              "value": 44.2,
+              "qualifier": ""
+            },
+            {
+              "date": "2016-08-30",
+              "value": 28.7,
+              "qualifier": ""
+            },
+            {
+              "date": "2016-08-31",
+              "value": 22.8,
+              "qualifier": ""
+            },
+            {
+              "date": "2016-09-01",
+              "value": 18.6,
+              "qualifier": ""
+            }
+          ],
+          "maximum_daily_mean": 72.7
+        },
+        {
+          "station": "USGS-08076997",
+          "parameter": "00065",
+          "series": "559a72e8735f44a2a43d94d172c8ed0d",
+          "unit": "ft",
+          "approval": "Approved",
+          "days": [
+            {
+              "date": "2016-08-25",
+              "value": 32.25,
+              "qualifier": ""
+            },
+            {
+              "date": "2016-08-26",
+              "value": 32.28,
+              "qualifier": ""
+            },
+            {
+              "date": "2016-08-27",
+              "value": 31.94,
+              "qualifier": ""
+            },
+            {
+              "date": "2016-08-28",
+              "value": 31.74,
+              "qualifier": ""
+            },
+            {
+              "date": "2016-08-29",
+              "value": 31.87,
+              "qualifier": ""
+            },
+            {
+              "date": "2016-08-30",
+              "value": 31.61,
+              "qualifier": ""
+            },
+            {
+              "date": "2016-08-31",
+              "value": 31.52,
+              "qualifier": ""
+            },
+            {
+              "date": "2016-09-01",
+              "value": 31.45,
+              "qualifier": ""
+            }
+          ],
+          "maximum_daily_mean": 32.28
+        }
+      ],
+      "rain_sha256": "62d6dbbd94e6d15d2e92ca3081e9b69979b96c57b4ddd28839ed2b49e7adbb34",
+      "gauge_sha256": "fa72061763710469546e12c83ad85f84cc68dc8577b636e1a7ca74bc22152564"
+    },
+    {
+      "year": 2017,
+      "status": "archived",
+      "annual_rain_cell_days": 1460,
+      "annual_gauge_records": 730,
+      "event_rain_mm": 442.8,
+      "rain_daily": [
+        {
+          "date": "2017-08-25",
+          "mean_mm": 34.275
+        },
+        {
+          "date": "2017-08-26",
+          "mean_mm": 73.025
+        },
+        {
+          "date": "2017-08-27",
+          "mean_mm": 113.85
+        },
+        {
+          "date": "2017-08-28",
+          "mean_mm": 109.675
+        },
+        {
+          "date": "2017-08-29",
+          "mean_mm": 96.65
+        },
+        {
+          "date": "2017-08-30",
+          "mean_mm": 15.175
+        },
+        {
+          "date": "2017-08-31",
+          "mean_mm": 0.0
+        },
+        {
+          "date": "2017-09-01",
+          "mean_mm": 0.15
+        }
+      ],
+      "gauge_series": [
+        {
+          "station": "USGS-08076997",
+          "parameter": "00060",
+          "series": "e86094d15d014ca2a2e35ba09aa7b542",
+          "unit": "ft^3/s",
+          "approval": "Approved",
+          "days": [
+            {
+              "date": "2017-08-25",
+              "value": 41.4,
+              "qualifier": ""
+            },
+            {
+              "date": "2017-08-26",
+              "value": 547.0,
+              "qualifier": ""
+            },
+            {
+              "date": "2017-08-27",
+              "value": 2820.0,
+              "qualifier": ""
+            },
+            {
+              "date": "2017-08-28",
+              "value": 3620.0,
+              "qualifier": ""
+            },
+            {
+              "date": "2017-08-29",
+              "value": 4270.0,
+              "qualifier": ""
+            },
+            {
+              "date": "2017-08-30",
+              "value": 3210.0,
+              "qualifier": ""
+            },
+            {
+              "date": "2017-08-31",
+              "value": 2390.0,
+              "qualifier": ""
+            },
+            {
+              "date": "2017-09-01",
+              "value": 1330.0,
+              "qualifier": ""
+            }
+          ],
+          "maximum_daily_mean": 4270.0
+        },
+        {
+          "station": "USGS-08076997",
+          "parameter": "00065",
+          "series": "559a72e8735f44a2a43d94d172c8ed0d",
+          "unit": "ft",
+          "approval": "Approved",
+          "days": [
+            {
+              "date": "2017-08-25",
+              "value": 31.7,
+              "qualifier": ""
+            },
+            {
+              "date": "2017-08-26",
+              "value": 35.95,
+              "qualifier": ""
+            },
+            {
+              "date": "2017-08-27",
+              "value": 44.83,
+              "qualifier": ""
+            },
+            {
+              "date": "2017-08-28",
+              "value": 46.13,
+              "qualifier": ""
+            },
+            {
+              "date": "2017-08-29",
+              "value": 47.09,
+              "qualifier": ""
+            },
+            {
+              "date": "2017-08-30",
+              "value": 45.51,
+              "qualifier": ""
+            },
+            {
+              "date": "2017-08-31",
+              "value": 43.96,
+              "qualifier": ""
+            },
+            {
+              "date": "2017-09-01",
+              "value": 40.47,
+              "qualifier": ""
+            }
+          ],
+          "maximum_daily_mean": 47.09
+        }
+      ],
+      "rain_sha256": "f6fef514252743d1f900d53b1823eccc1b2b4f8db458ae4caf15314c75afe48c",
+      "gauge_sha256": "bf0ae61111153cd085da87e2d4127acd11c9933ee63c9a83fb2880249c7fb432"
+    },
+    {
+      "year": 2018,
+      "status": "archived",
+      "annual_rain_cell_days": 1460,
+      "annual_gauge_records": 725,
+      "event_rain_mm": 24.325,
+      "rain_daily": [
+        {
+          "date": "2018-08-25",
+          "mean_mm": 1.025
+        },
+        {
+          "date": "2018-08-26",
+          "mean_mm": 0.825
+        },
+        {
+          "date": "2018-08-27",
+          "mean_mm": 1.475
+        },
+        {
+          "date": "2018-08-28",
+          "mean_mm": 4.975
+        },
+        {
+          "date": "2018-08-29",
+          "mean_mm": 8.525
+        },
+        {
+          "date": "2018-08-30",
+          "mean_mm": 1.075
+        },
+        {
+          "date": "2018-08-31",
+          "mean_mm": 0.725
+        },
+        {
+          "date": "2018-09-01",
+          "mean_mm": 5.7
+        }
+      ],
+      "gauge_series": [
+        {
+          "station": "USGS-08076997",
+          "parameter": "00060",
+          "series": "e86094d15d014ca2a2e35ba09aa7b542",
+          "unit": "ft^3/s",
+          "approval": "Approved",
+          "days": [
+            {
+              "date": "2018-08-25",
+              "value": 6.69,
+              "qualifier": ""
+            },
+            {
+              "date": "2018-08-26",
+              "value": 9.51,
+              "qualifier": ""
+            },
+            {
+              "date": "2018-08-27",
+              "value": 12.8,
+              "qualifier": ""
+            },
+            {
+              "date": "2018-08-28",
+              "value": 8.76,
+              "qualifier": ""
+            },
+            {
+              "date": "2018-08-29",
+              "value": 13.2,
+              "qualifier": ""
+            },
+            {
+              "date": "2018-08-30",
+              "value": 15.3,
+              "qualifier": ""
+            },
+            {
+              "date": "2018-08-31",
+              "value": 8.58,
+              "qualifier": ""
+            },
+            {
+              "date": "2018-09-01",
+              "value": 8.53,
+              "qualifier": ""
+            }
+          ],
+          "maximum_daily_mean": 15.3
+        },
+        {
+          "station": "USGS-08076997",
+          "parameter": "00065",
+          "series": "559a72e8735f44a2a43d94d172c8ed0d",
+          "unit": "ft",
+          "approval": "Approved",
+          "days": [
+            {
+              "date": "2018-08-25",
+              "value": 31.12,
+              "qualifier": ""
+            },
+            {
+              "date": "2018-08-26",
+              "value": 31.2,
+              "qualifier": ""
+            },
+            {
+              "date": "2018-08-27",
+              "value": 31.29,
+              "qualifier": ""
+            },
+            {
+              "date": "2018-08-28",
+              "value": 31.19,
+              "qualifier": ""
+            },
+            {
+              "date": "2018-08-29",
+              "value": 31.27,
+              "qualifier": ""
+            },
+            {
+              "date": "2018-08-30",
+              "value": 31.35,
+              "qualifier": ""
+            },
+            {
+              "date": "2018-08-31",
+              "value": 31.19,
+              "qualifier": ""
+            },
+            {
+              "date": "2018-09-01",
+              "value": 31.18,
+              "qualifier": ""
+            }
+          ],
+          "maximum_daily_mean": 31.35
+        }
+      ],
+      "rain_sha256": "44f3b1a5d483e0b2b19339b72b656428517d0541c29d0057a7334cd2f6839300",
+      "gauge_sha256": "7512d4d4da1e6cdc945acbd089c178962d330415a2d5c5e18ec17557d28c618c"
+    }
+  ],
+  "satellite_sha256": {
+    "2016-Q3": "4915dd60f9072b9c87b430e859a8b71e672e5b11e56f15fd37d4b4c7d5072daa",
+    "2017-Q3": "ace14a345501783d4ffba1a62af7b34956728b708cf98ead919defc031e5a6a4",
+    "2018-Q3": "eff51ff9e65ce1153ce33dc260e898e8ecdc7774b1a412586d79bd3826252b47"
+  },
+  "land": {
+    "source": "https://dmsdata.cr.usgs.gov/geoserver/mrlc_Land-Cover-Native_conus_year_data/wcs?service=WCS&version=1.0.0&coverage=mrlc_Land-Cover-Native_conus_year_data%3ALand-Cover-Native_conus_year_data&BBOX=48120%2C710310%2C104730%2C737160&CRS=EPSG%3A5070&time=2016-01-01T00%3A00%3A00.000Z&format=image%2Fgeotiff&resx=30&resy=30&request=GetCoverage",
+    "product": "USGS Annual NLCD WCS land-cover 2016",
+    "version": "service release not independently pinned; separate from Collection 1.0 archive",
+    "source_sha256": "44168c3cbae20a3bcb0906c7d4a3b7acf06b6c66594ced6fcb38afd374c47b8d",
+    "transform": [
+      29.9999999813747,
+      0.0,
+      48119.9999690448,
+      0.0,
+      -30.00000010523949,
+      737160.0059124122
+    ],
+    "shape": [
+      895,
+      1887
+    ],
+    "year": 2016,
+    "grid": {
+      "transform": [
+        120.0,
+        0.0,
+        257520.0,
+        0.0,
+        -120.0,
+        3288000.0
+      ],
+      "shape": [
+        222,
+        472
+      ],
+      "epsg": 32615,
+      "n": 53607
+    },
+    "valid_centers": 53607,
+    "archive_sha256": "5c82efa5238452d8961ec34bcbff433445579aa2b1974eeef767ce1eb6d6f854"
+  },
+  "flood": {
+    "product": "FEMA Harvey riverine depth/flood polygon layer, ArcGIS archive",
+    "layer": "https://services.arcgis.com/VZFBz62gxB8VrbIS/ArcGIS/rest/services/HurricaneHarvey_Floodplain/FeatureServer/16",
+    "sources": [
+      {
+        "url": "https://services.arcgis.com/VZFBz62gxB8VrbIS/ArcGIS/rest/services/HurricaneHarvey_Floodplain/FeatureServer/16/query?where=1%3D1&geometry=-95.50286560141097%2C29.464696263856013%2C-94.91949615085258%2C29.705425842997727&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&returnIdsOnly=true&f=json",
+        "sha256": "d295cfa9740b79e97da629da94e8c2a4b1faa82f7511a045156e50ce8f9b0603"
+      },
+      {
+        "url": "https://services.arcgis.com/VZFBz62gxB8VrbIS/ArcGIS/rest/services/HurricaneHarvey_Floodplain/FeatureServer/16/query?objectIds=253%2C254%2C255%2C256%2C257%2C258%2C259%2C260%2C261%2C262%2C263%2C264%2C265%2C266%2C267%2C268%2C269%2C270&outFields=%2A&returnGeometry=true&outSR=4326&geometryPrecision=6&f=geojson",
+        "sha256": "479c98f4621198f0792aa442feaa4dec5348fef1311a45587702ab5a3723cf8e"
+      }
+    ],
+    "grid": {
+      "transform": [
+        120.0,
+        0.0,
+        257520.0,
+        0.0,
+        -120.0,
+        3288000.0
+      ],
+      "shape": [
+        222,
+        472
+      ],
+      "epsg": 32615,
+      "n": 53607
+    },
+    "mapped_centers": 5773,
+    "outside_or_unknown_centers": 47834,
+    "outside_semantics": "outside mapped polygon; not verified non-inundated, no modeled coverage mask",
+    "archive_sha256": "01f4feedd5441de296d73fda9b9989d532a32b01670c3e8c417ee8561f697661",
+    "map_sha256": "181d6d1b2f667d037176c238178d7e193e2c16a99eac87a62eb337cfc5014fa3",
+    "prior_attempts": [
+      {
+        "layer": "https://arcgis.cuahsi.org/arcgis/rest/services/MaximumFloodExtents_Harvey2017/MapServer/0",
+        "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      }
+    ]
+  }
+}

@@ -103,7 +103,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 6,
+        "baseline_quarters": 7,
         "status": "insufficient_baseline"
       },
       "map": "2023-Q3.geojson"
@@ -210,7 +210,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 6,
+        "baseline_quarters": 7,
         "status": "insufficient_baseline"
       },
       "map": "2026-Q3.geojson"
@@ -531,7 +531,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 5,
+        "baseline_quarters": 6,
         "status": "insufficient_baseline"
       },
       "map": "1990-Q3.geojson"
@@ -959,7 +959,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 5,
+        "baseline_quarters": 6,
         "status": "insufficient_baseline"
       },
       "map": "1991-Q3.geojson"
@@ -1375,7 +1375,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 5,
+        "baseline_quarters": 6,
         "status": "insufficient_baseline"
       },
       "map": "1992-Q3.geojson"
@@ -1803,7 +1803,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 5,
+        "baseline_quarters": 6,
         "status": "insufficient_baseline"
       },
       "map": "1993-Q3.geojson"
@@ -2231,7 +2231,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 5,
+        "baseline_quarters": 6,
         "status": "insufficient_baseline"
       },
       "map": "1994-Q3.geojson"
@@ -2659,7 +2659,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 5,
+        "baseline_quarters": 6,
         "status": "insufficient_baseline"
       },
       "map": "1995-Q3.geojson"
@@ -2873,7 +2873,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 6,
+        "baseline_quarters": 7,
         "status": "insufficient_baseline"
       },
       "map": "2016-Q3.geojson"
@@ -2980,7 +2980,7 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 6,
+        "baseline_quarters": 7,
         "status": "insufficient_baseline"
       },
       "map": "2017-Q3.geojson"
@@ -3087,10 +3087,117 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 6,
+        "baseline_quarters": 7,
         "status": "insufficient_baseline"
       },
       "map": "2018-Q3.geojson"
+    },
+    "2013-Q3": {
+      "catalog_url": "https://planetarycomputer.microsoft.com/api/stac/v1/search?collections=landsat-c2-l2&bbox=-95.50286560141097%2C29.464696263856013%2C-94.91949615085258%2C29.705425842997727&datetime=2013-07-01T00%3A00%3A00Z%2F2013-09-30T23%3A59%3A59Z&limit=100",
+      "eligible_scenes": 34,
+      "scenes": [
+        {
+          "id": "LC08_L2SP_025040_20130817_02_T1",
+          "datetime": "2013-08-17T16:53:03.336796Z",
+          "cloud_cover": 0.75,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2013/025/040/LC08_L2SP_025040_20130817_20200913_02_T1/LC08_L2SP_025040_20130817_20200913_02_T1_SR_B4.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2013/025/040/LC08_L2SP_025040_20130817_20200913_02_T1/LC08_L2SP_025040_20130817_20200913_02_T1_SR_B5.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2013/025/040/LC08_L2SP_025040_20130817_20200913_02_T1/LC08_L2SP_025040_20130817_20200913_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2013/025/040/LC08_L2SP_025040_20130817_20200913_02_T1/LC08_L2SP_025040_20130817_20200913_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2013/025/040/LC08_L2SP_025040_20130817_20200913_02_T1/LC08_L2SP_025040_20130817_20200913_02_T1_QA_RADSAT.TIF"
+          }
+        },
+        {
+          "id": "LC08_L2SP_025039_20130817_02_T1",
+          "datetime": "2013-08-17T16:52:39.437287Z",
+          "cloud_cover": 0.03,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2013/025/039/LC08_L2SP_025039_20130817_20200912_02_T1/LC08_L2SP_025039_20130817_20200912_02_T1_SR_B4.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2013/025/039/LC08_L2SP_025039_20130817_20200912_02_T1/LC08_L2SP_025039_20130817_20200912_02_T1_SR_B5.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2013/025/039/LC08_L2SP_025039_20130817_20200912_02_T1/LC08_L2SP_025039_20130817_20200912_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2013/025/039/LC08_L2SP_025039_20130817_20200912_02_T1/LC08_L2SP_025039_20130817_20200912_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2013/025/039/LC08_L2SP_025039_20130817_20200912_02_T1/LC08_L2SP_025039_20130817_20200912_02_T1_QA_RADSAT.TIF"
+          }
+        },
+        {
+          "id": "LE07_L2SP_025040_20130809_02_T1",
+          "datetime": "2013-08-09T16:46:14.218025Z",
+          "cloud_cover": 12.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2013/025/040/LE07_L2SP_025040_20130809_20200907_02_T1/LE07_L2SP_025040_20130809_20200907_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2013/025/040/LE07_L2SP_025040_20130809_20200907_02_T1/LE07_L2SP_025040_20130809_20200907_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2013/025/040/LE07_L2SP_025040_20130809_20200907_02_T1/LE07_L2SP_025040_20130809_20200907_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2013/025/040/LE07_L2SP_025040_20130809_20200907_02_T1/LE07_L2SP_025040_20130809_20200907_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2013/025/040/LE07_L2SP_025040_20130809_20200907_02_T1/LE07_L2SP_025040_20130809_20200907_02_T1_QA_RADSAT.TIF"
+          }
+        },
+        {
+          "id": "LC08_L2SP_025040_20130902_02_T1",
+          "datetime": "2013-09-02T16:53:04.937307Z",
+          "cloud_cover": 15.24,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2013/025/040/LC08_L2SP_025040_20130902_20200912_02_T1/LC08_L2SP_025040_20130902_20200912_02_T1_SR_B4.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2013/025/040/LC08_L2SP_025040_20130902_20200912_02_T1/LC08_L2SP_025040_20130902_20200912_02_T1_SR_B5.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2013/025/040/LC08_L2SP_025040_20130902_20200912_02_T1/LC08_L2SP_025040_20130902_20200912_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2013/025/040/LC08_L2SP_025040_20130902_20200912_02_T1/LC08_L2SP_025040_20130902_20200912_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2013/025/040/LC08_L2SP_025040_20130902_20200912_02_T1/LC08_L2SP_025040_20130902_20200912_02_T1_QA_RADSAT.TIF"
+          }
+        }
+      ],
+      "collected": "2026-12-21",
+      "status": "sampled",
+      "archive": "2013-Q3.npz",
+      "sha256": "1e14ee06093acf440fd6ab434eaca46d88479c0a98aba90a201afb98da7f45af",
+      "summary": {
+        "all": {
+          "ndvi": {
+            "n": 53576,
+            "mean": 0.43979
+          },
+          "nbr": {
+            "n": 53576,
+            "mean": 0.36425
+          },
+          "water": {
+            "n": 53576,
+            "mean": 0.12079
+          }
+        },
+        "within_100m": {
+          "ndvi": {
+            "n": 2810,
+            "mean": 0.62105
+          },
+          "nbr": {
+            "n": 2810,
+            "mean": 0.4713
+          },
+          "water": {
+            "n": 2810,
+            "mean": 0.00433
+          }
+        },
+        "within_300m": {
+          "ndvi": {
+            "n": 8740,
+            "mean": 0.58961
+          },
+          "nbr": {
+            "n": 8740,
+            "mean": 0.45024
+          },
+          "water": {
+            "n": 8740,
+            "mean": 0.01203
+          }
+        }
+      },
+      "cdr": {
+        "baseline_quarters": 6,
+        "status": "insufficient_baseline"
+      },
+      "map": "2013-Q3.geojson"
     }
   },
   "config": {

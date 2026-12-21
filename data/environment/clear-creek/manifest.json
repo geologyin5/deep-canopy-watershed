@@ -299,6 +299,31 @@
       },
       "through": "2008-12-31",
       "retrieved_utc": "2026-12-20T04:40:10.635021+00:00"
+    },
+    "2016": {
+      "hydrology": {
+        "file": "hydrology/2016.csv",
+        "records": 732,
+        "sha256": "fa72061763710469546e12c83ad85f84cc68dc8577b636e1a7ca74bc22152564",
+        "requests": [
+          "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-08076990&parameter_code=00060&statistic_id=00003&datetime=2016-01-01%2F2016-12-31&limit=1000",
+          "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-08076990&parameter_code=00065&statistic_id=00003&datetime=2016-01-01%2F2016-12-31&limit=1000",
+          "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-08076997&parameter_code=00060&statistic_id=00003&datetime=2016-01-01%2F2016-12-31&limit=1000",
+          "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-08076997&parameter_code=00065&statistic_id=00003&datetime=2016-01-01%2F2016-12-31&limit=1000",
+          "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-08077110&parameter_code=00060&statistic_id=00003&datetime=2016-01-01%2F2016-12-31&limit=1000",
+          "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-08077110&parameter_code=00065&statistic_id=00003&datetime=2016-01-01%2F2016-12-31&limit=1000"
+        ]
+      },
+      "rainfall": {
+        "file": "rainfall/2016.csv",
+        "records": 1464,
+        "sha256": "62d6dbbd94e6d15d2e92ca3081e9b69979b96c57b4ddd28839ed2b49e7adbb34",
+        "requests": [
+          "https://archive-api.open-meteo.com/v1/archive?latitude=29.5%2C29.5%2C29.5%2C29.6%2C29.6%2C29.6%2C29.6%2C29.6%2C29.7&longitude=-95.3%2C-95.2%2C-95.1%2C-95.4%2C-95.3%2C-95.2%2C-95.1%2C-95.0%2C-95.1&start_date=2016-01-01&end_date=2016-12-31&daily=precipitation_sum&timezone=America%2FChicago&models=era5&cell_selection=nearest"
+        ]
+      },
+      "through": "2016-12-31",
+      "retrieved_utc": "2026-12-21T03:56:42.745260+00:00"
     }
   },
   "configuration": {
@@ -385,5 +410,5 @@
     }
   ],
   "scope": "Distinct returned ERA5 grid samples; not watershed-area weighted or gauges. USGS daily mean observations retain provider series, units, approval and qualifier.",
-  "updated_utc": "2026-12-20T04:40:10.635031+00:00"
+  "updated_utc": "2026-12-21T03:56:42.745273+00:00"
 }

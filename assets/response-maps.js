@@ -1,0 +1,31 @@
+"use strict";
+(() => {
+const $=id=>document.getElementById(id),base="data/response-maps/clear-creek/";
+const classColors={1:"#447d59",2:"#709bc3",3:"#c4a04c",4:"#b86356"},highColors=["#ede5d5","#d4e0c3","#a8cb95","#78a96f","#2c7050"],deficitColors=["#e7ede7","#e5c3a0","#db986f","#c86d58","#8d3c3b"],lossColors=["#e7ede7","#e5c3a0","#db986f","#c86d58","#8d3c3b"];
+const fmt=n=>Number.isFinite(n)?n.toLocaleString(undefined,{maximumFractionDigits:3}):"—";
+async function json(url){const r=await fetch(url);if(!r.ok)throw Error("Map data not yet published");return r.json();}
+function legend(id,items){const el=$(id);el.replaceChildren();for(const [color,label] of items){const s=document.createElement("span"),i=document.createElement("i");i.style.background=color;s.append(i,document.createTextNode(label));el.append(s);}}
+function table(id,rows){const body=$(id);body.replaceChildren();for(const row of rows){const tr=document.createElement("tr");for(const v of row){const td=document.createElement("td");td.textContent=v;tr.append(td);}body.append(tr);}}
+const loading=$("rm-status");
+async function main(){
+ const [d,boundary]=await Promise.all([json(base+"manifest.json"),json("data/watersheds/clear-creek/boundary.geojson")]);const data=await json(base+d.geojson);
+ $("rm-workspace").hidden=false;loading.textContent="Published 120 m systematic sample results, displayed as 600 m blocks. Unavailable blocks have no overlay; gray = tied dominant class or count.";
+ const maps=["rm-response","rm-high","rm-vuln"].map(id=>{const m=L.map(id,{scrollWheelZoom:false});L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{attribution:"© OpenStreetMap contributors",maxZoom:18}).addTo(m);const b=L.geoJSON(boundary,{style:{color:"#173b38",weight:2,fill:false},interactive:false}).addTo(m);m.fitBounds(b.getBounds());return m;});
+ const layers=[null,null,null];let active=false;for(const m of maps)m.on("moveend",()=>{if(active)return;active=true;for(const o of maps)if(o!==m)o.setView(m.getCenter(),m.getZoom(),{animate:false});active=false;});
+ function display(i,key,color,label){const m=maps[i];if(layers[i])m.removeLayer(layers[i]);layers[i]=L.geoJSON(data,{filter:f=>Number.isFinite(f.properties[key+"_n"])&&f.properties[key+"_n"]>0,style:f=>({color:"#5b635a",weight:.25,fillColor:f.properties[key]===null?"#999999":color(f.properties[key]),fillOpacity:.84}),onEachFeature:(f,l)=>{const p=f.properties,div=document.createElement("div");div.textContent=label(p[key])+" · "+p[key+"_n"]+" eligible centers of "+p.candidate_n+(Number.isFinite(p[key+"_dominant_fraction"])?" · dominant share "+Math.round(100*p[key+"_dominant_fraction"])+"%":"");l.bindPopup(div);}}).addTo(m);}
+ const select=$("rm-event"),ready=d.events.filter(e=>e.status==="ready");for(const e of ready){const o=document.createElement("option");o.value=e.event;o.textContent=e.title;select.append(o);}if(ready.some(e=>e.event==="harvey-2017"))select.value="harvey-2017";
+ legend("rm-response-legend",[...Object.entries(d.classes).map(([k,v])=>[classColors[k],v]),["#999999","Mixed tie"]]);
+ function event(){const e=ready.find(e=>e.event===select.value);if(!e){$("rm-event-status").textContent="No eligible event maps";return;}display(0,e.layer,v=>classColors[v]??"#999",v=>v===null?"Tied classes":d.classes[v]);$("rm-event-status").textContent=fmt(e.n)+" eligible matched centers · "+e.periods.join(" / ");table("rm-event-rows",Object.entries(d.classes).map(([k,v])=>[v,fmt(e.counts[k]??0),e.n?((e.counts[k]??0)/e.n*100).toFixed(1)+"%":"—"]));}select.onchange=event;event();
+ const cohort=d.cohort,groups=cohort.groups.length;
+ function countLegend(colors){return [...Array.from({length:groups+1},(_,i)=>[colors[i],String(i)+" group"+(i===1?"":"s")]),["#999999","Mixed tie"]];}
+ if(cohort.status==="ready"){
+  display(1,"high_groups",v=>highColors[v]??"#999",v=>v===null?"Tied counts":v+" high-resistance groups");legend("rm-high-legend",countLegend(highColors));
+  const h=cohort.counts.high_groups;$("rm-high-status").textContent=fmt(h.counts[String(groups)]??0)+" of "+fmt(h.n)+" centers high across all groups.";
+  function vuln(){const k=$("rm-vuln-select").value;if(k==="deficit_groups"){display(2,k,v=>deficitColors[v]??"#999",v=>v===null?"Tied counts":v+" groups with deficit");legend("rm-vuln-legend",countLegend(deficitColors));$("rm-vuln-description").textContent="A group counts if any event's following-year score is more than 0.05 below its own pre-event condition.";const a=cohort.counts[k];const repeated=Object.entries(a.counts).reduce((s,[k,n])=>s+(Number(k)>=2?n:0),0);$("rm-vuln-status").textContent=fmt(repeated)+" of "+fmt(a.n)+" centers with deficits in two or more groups.";}else{const edges=[.05,.15,.30,.50];display(2,k,v=>lossColors[edges.filter(x=>v>=x).length],v=>"Group loss score "+fmt(v));legend("rm-vuln-legend",lossColors.map((c,i)=>[c,["<0.05","0.05–<0.15","0.15–<0.30","0.30–<0.50","≥0.50"][i]]));$("rm-vuln-description").textContent="Sum of the largest positive pre-to-event decline within each overlap group; mean per displayed block. Not a physical damage dose.";const a=cohort.counts[k];$("rm-vuln-status").textContent="Mean across "+fmt(a.n)+" centers: "+fmt(a.mean)+" score units.";}}$("rm-vuln-select").onchange=vuln;vuln();
+  $("rm-cohort").textContent=fmt(cohort.counts.high_groups.n)+" identical centers across all five Q3 events. Groups: "+cohort.groups.map(g=>g.join(" + ")).join("; ");
+  table("rm-sensitivity",d.sensitivity.filter(x=>x.event==="all-Q3-grouped").map(x=>[x.resistance_threshold.toFixed(2),x.deficit_tolerance.toFixed(3),fmt(x.metrics.high_groups.n),fmt(x.metrics.high_groups.counts[String(groups)]??0),fmt(Object.entries(x.metrics.deficit_groups.counts).reduce((s,[k,n])=>s+(Number(k)>=2?n:0),0))]));
+ }else{$("rm-high-status").textContent=cohort.status;$("rm-vuln-status").textContent=cohort.status;$("rm-vuln-select").disabled=true;$("rm-cohort").textContent="No comparable Q3 map until all events are ready.";}
+ $("rm-scope").textContent=d.scope;$("rm-geo").href=base+d.geojson;$("rm-tif").href=base+d.geotiff;
+}
+main().catch(e=>{loading.textContent=e.message+"; no numerical estimates displayed.";});
+})();

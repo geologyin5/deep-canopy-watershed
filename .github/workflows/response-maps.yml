@@ -1,0 +1,46 @@
+name: Resistance and recovery spatial research
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/response-maps.yml', 'scripts/response_maps.py', 'tests/test_response_maps.py']
+permissions:
+  contents: write
+concurrency:
+  group: watershed-archive-writes
+  cancel-in-progress: false
+jobs:
+  spatial-response:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-satellite.txt
+      - name: Regression tests
+        run: |
+          python -m unittest discover -s tests -v
+          node --check assets/response-maps.js
+      - name: Generate response classes and grouped hotspot and deficit layers
+        timeout-minutes: 20
+        run: python -m scripts.response_maps
+      - name: Publish compact GIS outputs
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/response-maps/clear-creek/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish resistance-recovery classification, persistent resistance and cumulative deficit maps'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+          echo 'Systematic sample centers; no wall-to-wall ecological resilience or forecast claims.' >> "$GITHUB_STEP_SUMMARY"

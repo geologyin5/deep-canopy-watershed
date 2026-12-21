@@ -1,0 +1,37 @@
+{
+  "source": "https://dmsdata.cr.usgs.gov/geoserver/mrlc_Land-Cover-Native_conus_year_data/wcs?service=WCS&version=1.0.0&coverage=mrlc_Land-Cover-Native_conus_year_data%3ALand-Cover-Native_conus_year_data&BBOX=48120%2C710310%2C104730%2C737160&CRS=EPSG%3A5070&time=2016-01-01T00%3A00%3A00.000Z&format=image%2Fgeotiff&resx=30&resy=30&request=GetCoverage",
+  "product": "USGS Annual NLCD WCS land-cover 2016",
+  "version": "service release not independently pinned; separate from Collection 1.0 archive",
+  "source_sha256": "44168c3cbae20a3bcb0906c7d4a3b7acf06b6c66594ced6fcb38afd374c47b8d",
+  "transform": [
+    29.9999999813747,
+    0.0,
+    48119.9999690448,
+    0.0,
+    -30.00000010523949,
+    737160.0059124122
+  ],
+  "shape": [
+    895,
+    1887
+  ],
+  "year": 2016,
+  "grid": {
+    "transform": [
+      120.0,
+      0.0,
+      257520.0,
+      0.0,
+      -120.0,
+      3288000.0
+    ],
+    "shape": [
+      222,
+      472
+    ],
+    "epsg": 32615,
+    "n": 53607
+  },
+  "valid_centers": 53607,
+  "archive_sha256": "5c82efa5238452d8961ec34bcbff433445579aa2b1974eeef767ce1eb6d6f854"
+}

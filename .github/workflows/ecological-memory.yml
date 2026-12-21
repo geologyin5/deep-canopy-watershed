@@ -1,0 +1,44 @@
+name: Cumulative disturbance research
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/ecological-memory.yml', 'scripts/ecological_memory.py', 'tests/test_ecological_memory.py']
+permissions:
+  contents: write
+concurrency:
+  group: watershed-archive-writes
+  cancel-in-progress: false
+jobs:
+  memory:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-satellite.txt
+      - name: Run regression tests
+        run: python -m unittest discover -s tests -v
+      - name: Analyze archived observations only
+        timeout-minutes: 25
+        run: python -m scripts.ecological_memory
+      - name: Publish compact reproducible outputs
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/ecological-memory/clear-creek/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish cumulative disturbance and ecological memory comparisons'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+          echo 'Archive-only, descriptive associations and buffered spatial predictions; no causal ecological-memory claim.' >> "$GITHUB_STEP_SUMMARY"

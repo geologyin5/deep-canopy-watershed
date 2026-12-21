@@ -1,0 +1,43 @@
+name: Event transfer and placebo validation
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/event-validation.yml', 'scripts/event_validation.py', 'tests/test_event_validation.py']
+permissions:
+  contents: write
+concurrency:
+  group: watershed-archive-writes
+  cancel-in-progress: false
+jobs:
+  validate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-satellite.txt
+      - name: Validate scientific methods
+        run: python -m unittest discover -s tests -v
+      - name: Archived event transfer and placebo comparison
+        timeout-minutes: 22
+        env:
+          OPENBLAS_NUM_THREADS: '2'
+          OMP_NUM_THREADS: '2'
+        run: |
+          set -euo pipefail
+          timeout --kill-after=15s 20m python -m scripts.event_validation
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/event-validation/clear-creek/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish event-and-space transfer and placebo diagnostics'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+          echo 'No external downloads; complete-case buffered event holdouts and calendar placebo candidates.' >> "$GITHUB_STEP_SUMMARY"

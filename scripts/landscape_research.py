@@ -212,6 +212,25 @@ def build(root,cfg,output):
         service_years.append({"year":2016,"counts":stats(v,lc),"valid":meta["valid_centers"],
                               "map":fn,"product":meta["product"],"version":meta["version"],
                               "archive_sha256":meta["archive_sha256"]})
+    # New WCS pipeline stores each independently versioned retrieval separately.
+    # Keep the original 2016 study snapshot for reproducibility if both exist.
+    service_path=root/"data/land-cover-service"/cfg["watershed"]
+    service_manifest=service_path/"manifest.json"
+    if service_manifest.exists():
+        from scripts.land_cover_service import VERSION, read_snapshot
+        service=json.loads(service_manifest.read_text())
+        if service["grid"]!=g or service["version"]!=VERSION:
+            raise ValueError("Unexpected WCS archive provenance")
+        for y,entry in sorted(service["years"].items(),key=lambda item:int(item[0])):
+            if int(y)==2016 and service_years: continue
+            if entry["year"]!=int(y): raise ValueError("WCS year mismatch")
+            v=read_snapshot(service_path,entry,mask,g,lc["classes"])
+            fn=f"service-{y}.geojson"
+            json_write(output/fn,polygons(a,reverse,mask,v))
+            service_years.append({"year":int(y),"counts":stats(v,lc),"valid":entry["valid_centers"],
+                                  "map":fn,"product":entry["product"],"version":entry["version"],
+                                  "source":entry["source"],"archive_sha256":entry["archive_sha256"]})
+    service_years.sort(key=lambda e:e["year"])
     flood=None
     fm=harvey/"flood2017.json"; fp=harvey/"flood2017.geojson"
     if fm.exists():

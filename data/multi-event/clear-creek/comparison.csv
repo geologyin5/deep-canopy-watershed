@@ -1,0 +1,379 @@
+event,cohort,group,metric,contrast,n,blocks,status,mean,lower,upper
+ike-2008,event-specific,all cover,NDVI,pre,42148,153,exploratory_interval,0.5377952660869066,0.5257482991129153,0.5510270844951757
+ike-2008,event-specific,all cover,NDVI,event,42148,153,exploratory_interval,0.52188771013388,0.5095919357729397,0.534985043133092
+ike-2008,event-specific,all cover,NDVI,following,42148,153,exploratory_interval,0.4824515025312397,0.47046290500595284,0.49496803509701254
+ike-2008,event-specific,all cover,NDVI,event minus pre,42148,153,exploratory_interval,-0.01590755595402023,-0.019339687268941027,-0.012433328222487577
+ike-2008,event-specific,all cover,NDVI,following minus event,42148,153,exploratory_interval,-0.03943620760415194,-0.04478401779230991,-0.034404287810476546
+ike-2008,event-specific,all cover,NDVI,following minus pre,42148,153,exploratory_interval,-0.055343763555321716,-0.06042725830532093,-0.050462435338894766
+ike-2008,event-specific,all cover,NBR,pre,42148,153,exploratory_interval,0.43934924446384405,0.427947998755322,0.45164499715967343
+ike-2008,event-specific,all cover,NBR,event,42148,153,exploratory_interval,0.3965230255633922,0.38482578743038437,0.40863391458321996
+ike-2008,event-specific,all cover,NBR,following,42148,153,exploratory_interval,0.3595276740825186,0.348679537775096,0.3707556477972558
+ike-2008,event-specific,all cover,NBR,event minus pre,42148,153,exploratory_interval,-0.04282621890391102,-0.04692418501476563,-0.038875013350665746
+ike-2008,event-specific,all cover,NBR,following minus event,42148,153,exploratory_interval,-0.036995351474542554,-0.043794204219357626,-0.030327061154916977
+ike-2008,event-specific,all cover,NBR,following minus pre,42148,153,exploratory_interval,-0.07982157038675909,-0.08808670148615146,-0.07219672129851315
+ike-2008,event-specific,all cover,spectral score,pre,42148,153,exploratory_interval,0.49841687344069,0.4856560149045027,0.5111522665463358
+ike-2008,event-specific,all cover,spectral score,event,42148,153,exploratory_interval,0.4717418514121617,0.4592721018456345,0.48423517944061417
+ike-2008,event-specific,all cover,spectral score,following,42148,153,exploratory_interval,0.43328198529704565,0.42216115824790557,0.4447123592892779
+ike-2008,event-specific,all cover,spectral score,event minus pre,42148,153,exploratory_interval,-0.02667502203263831,-0.029943071693503662,-0.02339045380880443
+ike-2008,event-specific,all cover,spectral score,following minus event,42148,153,exploratory_interval,-0.03845986611532595,-0.04409456335219303,-0.032916685946303516
+ike-2008,event-specific,all cover,spectral score,following minus pre,42148,153,exploratory_interval,-0.0651348881396118,-0.0713073842002242,-0.05938820923473513
+ike-2008,event-specific,all cover,CDR ref_1990_1994,pre,34979,153,exploratory_interval,0.881843024441124,0.8701465369084032,0.8946919471030459
+ike-2008,event-specific,all cover,CDR ref_1990_1994,event,34979,153,exploratory_interval,0.8622792871262056,0.8504490257738788,0.8746391030078156
+ike-2008,event-specific,all cover,CDR ref_1990_1994,following,34979,153,exploratory_interval,0.8155767188813112,0.8019480584521124,0.82967529369493
+ike-2008,event-specific,all cover,CDR ref_1990_1994,event minus pre,34979,153,exploratory_interval,-0.019563737314917673,-0.023714490405669406,-0.01551896314950494
+ike-2008,event-specific,all cover,CDR ref_1990_1994,following minus event,34979,153,exploratory_interval,-0.046702568244894965,-0.054649495260625,-0.03944621785687197
+ike-2008,event-specific,all cover,CDR ref_1990_1994,following minus pre,34979,153,exploratory_interval,-0.06626630555981268,-0.0746786738864947,-0.05863694947804206
+ike-2008,event-specific,forest,NDVI,pre,1056,98,exploratory_interval,0.7570216927790281,0.7515712369146462,0.7624984557942301
+ike-2008,event-specific,forest,NDVI,event,1056,98,exploratory_interval,0.7274686783467504,0.7138294238947479,0.7402342665409869
+ike-2008,event-specific,forest,NDVI,following,1056,98,exploratory_interval,0.7094609489184663,0.7017098908392749,0.7170385897295316
+ike-2008,event-specific,forest,NDVI,event minus pre,1056,98,exploratory_interval,-0.029553014418166695,-0.04448772861635149,-0.01636718634723458
+ike-2008,event-specific,forest,NDVI,following minus event,1056,98,exploratory_interval,-0.018007729428284096,-0.028568173817101142,-0.005691319232324432
+ike-2008,event-specific,forest,NDVI,following minus pre,1056,98,exploratory_interval,-0.047560743846450794,-0.0548354395783743,-0.040384678000665426
+ike-2008,event-specific,forest,NBR,pre,1056,98,exploratory_interval,0.661498898640275,0.654167354106243,0.6683848257340796
+ike-2008,event-specific,forest,NBR,event,1056,98,exploratory_interval,0.6180083159949087,0.5972809988349972,0.6350709455019582
+ike-2008,event-specific,forest,NBR,following,1056,98,exploratory_interval,0.5919919707036266,0.5804371586558972,0.6045726151813834
+ike-2008,event-specific,forest,NBR,event minus pre,1056,98,exploratory_interval,-0.04349058258318991,-0.06819637036102166,-0.02525400005849397
+ike-2008,event-specific,forest,NBR,following minus event,1056,98,exploratory_interval,-0.0260163453040701,-0.0384750813218607,-0.011058680693269695
+ike-2008,event-specific,forest,NBR,following minus pre,1056,98,exploratory_interval,-0.06950692795781475,-0.08233978141534593,-0.057051445375827986
+ike-2008,event-specific,forest,spectral score,pre,1056,98,exploratory_interval,0.7188125981977491,0.7131559955492281,0.7244902125049187
+ike-2008,event-specific,forest,spectral score,event,1056,98,exploratory_interval,0.6836845546565724,0.666673047150564,0.6971306857491746
+ike-2008,event-specific,forest,spectral score,following,1056,98,exploratory_interval,0.6624733787594419,0.652455368740905,0.6712503101359838
+ike-2008,event-specific,forest,spectral score,event minus pre,1056,98,exploratory_interval,-0.03512804356939865,-0.0534128479965993,-0.019802620593545296
+ike-2008,event-specific,forest,spectral score,following minus event,1056,98,exploratory_interval,-0.021211175883019514,-0.03236346400504236,-0.009844370968687842
+ike-2008,event-specific,forest,spectral score,following minus pre,1056,98,exploratory_interval,-0.05633921946652911,-0.06586144700417572,-0.04763195019548555
+ike-2008,event-specific,forest,CDR ref_1990_1994,pre,912,93,exploratory_interval,0.9879754832922277,0.984308052421772,0.9910136547198078
+ike-2008,event-specific,forest,CDR ref_1990_1994,event,912,93,exploratory_interval,0.9570422551228441,0.9337204505459413,0.9753787080986572
+ike-2008,event-specific,forest,CDR ref_1990_1994,following,912,93,exploratory_interval,0.9432935647522124,0.9300503889578718,0.953726647561554
+ike-2008,event-specific,forest,CDR ref_1990_1994,event minus pre,912,93,exploratory_interval,-0.030933228169383712,-0.05479988671474891,-0.012650197068581148
+ike-2008,event-specific,forest,CDR ref_1990_1994,following minus event,912,93,exploratory_interval,-0.013748690370631799,-0.02954782050727759,0.004015772118914996
+ike-2008,event-specific,forest,CDR ref_1990_1994,following minus pre,912,93,exploratory_interval,-0.04468191854001548,-0.0572713553140081,-0.034511646508778575
+ike-2008,event-specific,woody_wetland,NDVI,pre,2150,116,exploratory_interval,0.7422377188469088,0.7333553760295899,0.7504316069265947
+ike-2008,event-specific,woody_wetland,NDVI,event,2150,116,exploratory_interval,0.7067373826753262,0.6955537110305133,0.7165531347050789
+ike-2008,event-specific,woody_wetland,NDVI,following,2150,116,exploratory_interval,0.6916991207939248,0.6799202477048238,0.702072082572968
+ike-2008,event-specific,woody_wetland,NDVI,event minus pre,2150,116,exploratory_interval,-0.03550033616465192,-0.043614321954850564,-0.02773345990728108
+ike-2008,event-specific,woody_wetland,NDVI,following minus event,2150,116,exploratory_interval,-0.015038261871005213,-0.02379090947352588,-0.007480974811915846
+ike-2008,event-specific,woody_wetland,NDVI,following minus pre,2150,116,exploratory_interval,-0.050538598056449446,-0.059461262175770926,-0.04219537143521338
+ike-2008,event-specific,woody_wetland,NBR,pre,2150,116,exploratory_interval,0.6437434476527364,0.6359709717098162,0.6504241197447959
+ike-2008,event-specific,woody_wetland,NBR,event,2150,116,exploratory_interval,0.5971407114629915,0.5839340003032648,0.6095457855525687
+ike-2008,event-specific,woody_wetland,NBR,following,2150,116,exploratory_interval,0.5713200992116229,0.5573126655241325,0.5850573017003305
+ike-2008,event-specific,woody_wetland,NBR,event minus pre,2150,116,exploratory_interval,-0.046602736191694125,-0.0570786831659437,-0.038028877159840095
+ike-2008,event-specific,woody_wetland,NBR,following minus event,2150,116,exploratory_interval,-0.02582061228364013,-0.035142833010046295,-0.016753275324675996
+ike-2008,event-specific,woody_wetland,NBR,following minus pre,2150,116,exploratory_interval,-0.07242334843721501,-0.08385961603817821,-0.061285943416713236
+ike-2008,event-specific,woody_wetland,spectral score,pre,2150,116,exploratory_interval,0.7028400324319685,0.6936924892213614,0.7099846237516956
+ike-2008,event-specific,woody_wetland,spectral score,event,2150,116,exploratory_interval,0.6628987349292567,0.6507349354810539,0.672644322492322
+ike-2008,event-specific,woody_wetland,spectral score,following,2150,116,exploratory_interval,0.6435475323141314,0.6312337772814454,0.6550514057954592
+ike-2008,event-specific,woody_wetland,spectral score,event minus pre,2150,116,exploratory_interval,-0.039941297499246374,-0.04779143743337551,-0.03187453572953439
+ike-2008,event-specific,woody_wetland,spectral score,following minus event,2150,116,exploratory_interval,-0.019351202554480973,-0.027740522038063622,-0.011495587081154286
+ike-2008,event-specific,woody_wetland,spectral score,following minus pre,2150,116,exploratory_interval,-0.059292500136896624,-0.06902917665833941,-0.049746067368165295
+ike-2008,event-specific,woody_wetland,CDR ref_1990_1994,pre,1952,113,exploratory_interval,0.9784185370071198,0.9730956370717573,0.982787973267396
+ike-2008,event-specific,woody_wetland,CDR ref_1990_1994,event,1952,113,exploratory_interval,0.946489106428897,0.9333450404017779,0.9574396268127917
+ike-2008,event-specific,woody_wetland,CDR ref_1990_1994,following,1952,113,exploratory_interval,0.9272097594934076,0.9134341264238519,0.9389640219375733
+ike-2008,event-specific,woody_wetland,CDR ref_1990_1994,event minus pre,1952,113,exploratory_interval,-0.0319294305782224,-0.042665060958678655,-0.02203763179701423
+ike-2008,event-specific,woody_wetland,CDR ref_1990_1994,following minus event,1952,113,exploratory_interval,-0.019279346935489505,-0.02849830653372552,-0.010394071977739765
+ike-2008,event-specific,woody_wetland,CDR ref_1990_1994,following minus pre,1952,113,exploratory_interval,-0.05120877751371194,-0.06283653835293963,-0.039582062043290386
+ike-2008,event-specific,herbaceous_wetland,NDVI,pre,824,81,exploratory_interval,0.6151718740900798,0.5824519254645023,0.637834914748418
+ike-2008,event-specific,herbaceous_wetland,NDVI,event,824,81,exploratory_interval,0.5857576762701303,0.5482577837269945,0.6143822986856325
+ike-2008,event-specific,herbaceous_wetland,NDVI,following,824,81,exploratory_interval,0.5544628233883928,0.5140154696082162,0.5814670091193426
+ike-2008,event-specific,herbaceous_wetland,NDVI,event minus pre,824,81,exploratory_interval,-0.02941419784820557,-0.047525302841139025,-0.008310440735123764
+ike-2008,event-specific,herbaceous_wetland,NDVI,following minus event,824,81,exploratory_interval,-0.03129485289530051,-0.05036063622665908,-0.014952266499663856
+ike-2008,event-specific,herbaceous_wetland,NDVI,following minus pre,824,81,exploratory_interval,-0.0607090508203628,-0.07767430009600505,-0.04314491069284151
+ike-2008,event-specific,herbaceous_wetland,NBR,pre,824,81,exploratory_interval,0.530978262824011,0.5043215357284291,0.555702652514658
+ike-2008,event-specific,herbaceous_wetland,NBR,event,824,81,exploratory_interval,0.46030405517362366,0.42406024293112643,0.49514081506994306
+ike-2008,event-specific,herbaceous_wetland,NBR,following,824,81,exploratory_interval,0.4237135661555707,0.3877011550337483,0.45393756114561895
+ike-2008,event-specific,herbaceous_wetland,NBR,event minus pre,824,81,exploratory_interval,-0.07067420780692629,-0.09434590774460216,-0.04721663097669725
+ike-2008,event-specific,herbaceous_wetland,NBR,following minus event,824,81,exploratory_interval,-0.03659048904574395,-0.06539883733076958,-0.008775146217130205
+ike-2008,event-specific,herbaceous_wetland,NBR,following minus pre,824,81,exploratory_interval,-0.10726469686453782,-0.13315540198987663,-0.08139666161164688
+ike-2008,event-specific,herbaceous_wetland,spectral score,pre,824,81,exploratory_interval,0.5814944470710419,0.5522449688641695,0.6039092237294067
+ike-2008,event-specific,herbaceous_wetland,spectral score,event,824,81,exploratory_interval,0.535576244825226,0.4975589126866284,0.5668993025687458
+ike-2008,event-specific,herbaceous_wetland,spectral score,following,824,81,exploratory_interval,0.5021631373295976,0.46650621071046844,0.5313215906394448
+ike-2008,event-specific,herbaceous_wetland,spectral score,event minus pre,824,81,exploratory_interval,-0.04591820230232823,-0.06493257170263567,-0.02406841039855903
+ike-2008,event-specific,herbaceous_wetland,spectral score,following minus event,824,81,exploratory_interval,-0.033413107513712306,-0.057191645730291604,-0.013892887317741544
+ike-2008,event-specific,herbaceous_wetland,spectral score,following minus pre,824,81,exploratory_interval,-0.07933130960242407,-0.10003741929891487,-0.059488261483123125
+ike-2008,event-specific,herbaceous_wetland,CDR ref_1990_1994,pre,723,73,exploratory_interval,0.8973422737010329,0.8487511140086067,0.9345012540517392
+ike-2008,event-specific,herbaceous_wetland,CDR ref_1990_1994,event,723,73,exploratory_interval,0.8569668057728731,0.787477036828778,0.9097924578854408
+ike-2008,event-specific,herbaceous_wetland,CDR ref_1990_1994,following,723,73,exploratory_interval,0.8229975738579262,0.75776551925406,0.8722215513137123
+ike-2008,event-specific,herbaceous_wetland,CDR ref_1990_1994,event minus pre,723,73,exploratory_interval,-0.040375467928160075,-0.06706273204476516,-0.013978491910700415
+ike-2008,event-specific,herbaceous_wetland,CDR ref_1990_1994,following minus event,723,73,exploratory_interval,-0.033969231914946676,-0.06445423503158014,-0.009838282388402625
+ike-2008,event-specific,herbaceous_wetland,CDR ref_1990_1994,following minus pre,723,73,exploratory_interval,-0.07434469984310674,-0.10409321455411681,-0.04583980325956004
+ike-2008,event-specific,grassland,NDVI,pre,5,5,insufficient_blocks_or_centers,0.6384298741817475,,
+ike-2008,event-specific,grassland,NDVI,event,5,5,insufficient_blocks_or_centers,0.6149601459503173,,
+ike-2008,event-specific,grassland,NDVI,following,5,5,insufficient_blocks_or_centers,0.5939463615417481,,
+ike-2008,event-specific,grassland,NDVI,event minus pre,5,5,insufficient_blocks_or_centers,-0.023469728231430054,,
+ike-2008,event-specific,grassland,NDVI,following minus event,5,5,insufficient_blocks_or_centers,-0.021013784408569335,,
+ike-2008,event-specific,grassland,NDVI,following minus pre,5,5,insufficient_blocks_or_centers,-0.04448351263999939,,
+ike-2008,event-specific,grassland,NBR,pre,5,5,insufficient_blocks_or_centers,0.6642961859703064,,
+ike-2008,event-specific,grassland,NBR,event,5,5,insufficient_blocks_or_centers,0.5816877126693726,,
+ike-2008,event-specific,grassland,NBR,following,5,5,insufficient_blocks_or_centers,0.6000542521476746,,
+ike-2008,event-specific,grassland,NBR,event minus pre,5,5,insufficient_blocks_or_centers,-0.08260847330093384,,
+ike-2008,event-specific,grassland,NBR,following minus event,5,5,insufficient_blocks_or_centers,0.018366539478302003,,
+ike-2008,event-specific,grassland,NBR,following minus pre,5,5,insufficient_blocks_or_centers,-0.06424193382263184,,
+ike-2008,event-specific,grassland,spectral score,pre,5,5,insufficient_blocks_or_centers,0.6487764239311218,,
+ike-2008,event-specific,grassland,spectral score,event,5,5,insufficient_blocks_or_centers,0.6016511857509613,,
+ike-2008,event-specific,grassland,spectral score,following,5,5,insufficient_blocks_or_centers,0.5963895261287689,,
+ike-2008,event-specific,grassland,spectral score,event minus pre,5,5,insufficient_blocks_or_centers,-0.047125238180160525,,
+ike-2008,event-specific,grassland,spectral score,following minus event,5,5,insufficient_blocks_or_centers,-0.005261659622192383,,
+ike-2008,event-specific,grassland,spectral score,following minus pre,5,5,insufficient_blocks_or_centers,-0.05238689780235291,,
+ike-2008,event-specific,grassland,CDR ref_1990_1994,pre,3,3,insufficient_blocks_or_centers,0.9663487066586458,,
+ike-2008,event-specific,grassland,CDR ref_1990_1994,event,3,3,insufficient_blocks_or_centers,0.9614830448263154,,
+ike-2008,event-specific,grassland,CDR ref_1990_1994,following,3,3,insufficient_blocks_or_centers,0.9754956308870807,,
+ike-2008,event-specific,grassland,CDR ref_1990_1994,event minus pre,3,3,insufficient_blocks_or_centers,-0.00486566183233043,,
+ike-2008,event-specific,grassland,CDR ref_1990_1994,following minus event,3,3,insufficient_blocks_or_centers,0.014012586060765239,,
+ike-2008,event-specific,grassland,CDR ref_1990_1994,following minus pre,3,3,insufficient_blocks_or_centers,0.009146924228434808,,
+ike-2008,event-specific,shrub,NDVI,pre,7,4,insufficient_blocks_or_centers,0.6690940856933594,,
+ike-2008,event-specific,shrub,NDVI,event,7,4,insufficient_blocks_or_centers,0.744456580707005,,
+ike-2008,event-specific,shrub,NDVI,following,7,4,insufficient_blocks_or_centers,0.7188264642442975,,
+ike-2008,event-specific,shrub,NDVI,event minus pre,7,4,insufficient_blocks_or_centers,0.07536249501364571,,
+ike-2008,event-specific,shrub,NDVI,following minus event,7,4,insufficient_blocks_or_centers,-0.02563011646270752,,
+ike-2008,event-specific,shrub,NDVI,following minus pre,7,4,insufficient_blocks_or_centers,0.0497323785509382,,
+ike-2008,event-specific,shrub,NBR,pre,7,4,insufficient_blocks_or_centers,0.5617371361170497,,
+ike-2008,event-specific,shrub,NBR,event,7,4,insufficient_blocks_or_centers,0.6383470211710248,,
+ike-2008,event-specific,shrub,NBR,following,7,4,insufficient_blocks_or_centers,0.6143704908234733,,
+ike-2008,event-specific,shrub,NBR,event minus pre,7,4,insufficient_blocks_or_centers,0.07660988398960658,,
+ike-2008,event-specific,shrub,NBR,following minus event,7,4,insufficient_blocks_or_centers,-0.02397653034755162,,
+ike-2008,event-specific,shrub,NBR,following minus pre,7,4,insufficient_blocks_or_centers,0.052633353642054966,,
+ike-2008,event-specific,shrub,spectral score,pre,7,4,insufficient_blocks_or_centers,0.6261513190610069,,
+ike-2008,event-specific,shrub,spectral score,event,7,4,insufficient_blocks_or_centers,0.7020127773284912,,
+ike-2008,event-specific,shrub,spectral score,following,7,4,insufficient_blocks_or_centers,0.6770441106387547,,
+ike-2008,event-specific,shrub,spectral score,event minus pre,7,4,insufficient_blocks_or_centers,0.07586145826748439,,
+ike-2008,event-specific,shrub,spectral score,following minus event,7,4,insufficient_blocks_or_centers,-0.0249686666897365,,
+ike-2008,event-specific,shrub,spectral score,following minus pre,7,4,insufficient_blocks_or_centers,0.05089279157774789,,
+ike-2008,event-specific,shrub,CDR ref_1990_1994,pre,3,3,insufficient_blocks_or_centers,0.7726627658992923,,
+ike-2008,event-specific,shrub,CDR ref_1990_1994,event,3,3,insufficient_blocks_or_centers,1.0,,
+ike-2008,event-specific,shrub,CDR ref_1990_1994,following,3,3,insufficient_blocks_or_centers,0.9924263500018369,,
+ike-2008,event-specific,shrub,CDR ref_1990_1994,event minus pre,3,3,insufficient_blocks_or_centers,0.2273372341007078,,
+ike-2008,event-specific,shrub,CDR ref_1990_1994,following minus event,3,3,insufficient_blocks_or_centers,-0.007573649998163161,,
+ike-2008,event-specific,shrub,CDR ref_1990_1994,following minus pre,3,3,insufficient_blocks_or_centers,0.21976358410254462,,
+ike-2008,event-specific,agriculture,NDVI,pre,7788,133,exploratory_interval,0.6611731367967315,0.6514683222306972,0.6698424823131774
+ike-2008,event-specific,agriculture,NDVI,event,7788,133,exploratory_interval,0.6375355103805816,0.6271159518131738,0.6479303587510945
+ike-2008,event-specific,agriculture,NDVI,following,7788,133,exploratory_interval,0.5713067416500628,0.5573498269625016,0.5842677544262121
+ike-2008,event-specific,agriculture,NDVI,event minus pre,7788,133,exploratory_interval,-0.023637626424879526,-0.030772793558684924,-0.016437361272887523
+ike-2008,event-specific,agriculture,NDVI,following minus event,7788,133,exploratory_interval,-0.06622876875670784,-0.07822287640275519,-0.05411404233385507
+ike-2008,event-specific,agriculture,NDVI,following minus pre,7788,133,exploratory_interval,-0.0898663951318403,-0.10337683587688053,-0.07697865152886646
+ike-2008,event-specific,agriculture,NBR,pre,7788,133,exploratory_interval,0.5528153329636343,0.5410704924648302,0.5622739276200177
+ike-2008,event-specific,agriculture,NBR,event,7788,133,exploratory_interval,0.48503836608435763,0.47329066627704225,0.4970837510553439
+ike-2008,event-specific,agriculture,NBR,following,7788,133,exploratory_interval,0.3960653170132703,0.3779014063299701,0.4149395848738038
+ike-2008,event-specific,agriculture,NBR,event minus pre,7788,133,exploratory_interval,-0.0677769668831987,-0.07759724309942548,-0.05735682598746012
+ike-2008,event-specific,agriculture,NBR,following minus event,7788,133,exploratory_interval,-0.08897304904331947,-0.10558653544028525,-0.0720331784951046
+ike-2008,event-specific,agriculture,NBR,following minus pre,7788,133,exploratory_interval,-0.15675001591838644,-0.17521664102488052,-0.1366595361348778
+ike-2008,event-specific,agriculture,spectral score,pre,7788,133,exploratory_interval,0.6178300353030195,0.6084494305917242,0.6276054522839144
+ike-2008,event-specific,agriculture,spectral score,event,7788,133,exploratory_interval,0.576536670898082,0.5652623589165118,0.5865493800581125
+ike-2008,event-specific,agriculture,spectral score,following,7788,133,exploratory_interval,0.5012101884108586,0.48673476429754675,0.5175239847013364
+ike-2008,event-specific,agriculture,spectral score,event minus pre,7788,133,exploratory_interval,-0.04129336444105194,-0.04946019674018202,-0.03380771705419327
+ike-2008,event-specific,agriculture,spectral score,following minus event,7788,133,exploratory_interval,-0.07532648248004842,-0.08908177463481236,-0.06138415918535021
+ike-2008,event-specific,agriculture,spectral score,following minus pre,7788,133,exploratory_interval,-0.11661984687207078,-0.13056653081067202,-0.10183673491264734
+ike-2008,event-specific,agriculture,CDR ref_1990_1994,pre,6747,132,exploratory_interval,0.957958073372994,0.9455768612006945,0.968791786919649
+ike-2008,event-specific,agriculture,CDR ref_1990_1994,event,6747,132,exploratory_interval,0.9275745258561683,0.9129747312247574,0.9417011008582105
+ike-2008,event-specific,agriculture,CDR ref_1990_1994,following,6747,132,exploratory_interval,0.8462884446693488,0.8229404923073274,0.8673339325921663
+ike-2008,event-specific,agriculture,CDR ref_1990_1994,event minus pre,6747,132,exploratory_interval,-0.030383547516825357,-0.041170060178163964,-0.019454210726669488
+ike-2008,event-specific,agriculture,CDR ref_1990_1994,following minus event,6747,132,exploratory_interval,-0.08128608118681972,-0.10300252949371479,-0.0616943571355912
+ike-2008,event-specific,agriculture,CDR ref_1990_1994,following minus pre,6747,132,exploratory_interval,-0.11166962870364514,-0.13298385272972257,-0.09110554293484767
+ike-2008,history eligible,all cover,historical mean,level,36698,153,exploratory_interval,0.513524530188874,0.5036916884962602,0.5238969808512988
+ike-2008,history eligible,all cover,historical SD,level,36698,153,exploratory_interval,0.06983481995462365,0.0674799107184422,0.0720312329349045
+ike-2008,history eligible,all cover,event minus historical mean,level,36698,153,exploratory_interval,-0.042313954928993716,-0.050928760623210084,-0.03367050266866139
+ike-2008,history eligible,forest,historical mean,level,912,93,exploratory_interval,0.6786652987724856,0.6733452936064562,0.6833098067045208
+ike-2008,history eligible,forest,historical SD,level,912,93,exploratory_interval,0.05508679246913903,0.05116895927411631,0.05900288774772586
+ike-2008,history eligible,forest,event minus historical mean,level,912,93,exploratory_interval,0.0022254105853407005,-0.01612230911748235,0.01805482150820921
+ike-2008,history eligible,woody_wetland,historical mean,level,1940,112,exploratory_interval,0.6691328990705234,0.659438675587582,0.6784092848957288
+ike-2008,history eligible,woody_wetland,historical SD,level,1940,112,exploratory_interval,0.060015471100077496,0.05538157229246726,0.06552303287750222
+ike-2008,history eligible,woody_wetland,event minus historical mean,level,1940,112,exploratory_interval,-0.007581873591413203,-0.01879737697487037,0.0012940734680270492
+ike-2008,history eligible,herbaceous_wetland,historical mean,level,726,74,exploratory_interval,0.5890695230404207,0.5691508864909115,0.6106566011680918
+ike-2008,history eligible,herbaceous_wetland,historical SD,level,726,74,exploratory_interval,0.07595893293721781,0.06753338228415776,0.08541762619350178
+ike-2008,history eligible,herbaceous_wetland,event minus historical mean,level,726,74,exploratory_interval,-0.05561092302983129,-0.10729077952589422,-0.015069385380221196
+ike-2008,history eligible,grassland,historical mean,level,4,4,insufficient_blocks_or_centers,0.5930250808596611,,
+ike-2008,history eligible,grassland,historical SD,level,4,4,insufficient_blocks_or_centers,0.0471458351239562,,
+ike-2008,history eligible,grassland,event minus historical mean,level,4,4,insufficient_blocks_or_centers,-0.0036215782165527344,,
+ike-2008,history eligible,shrub,historical mean,level,3,3,insufficient_blocks_or_centers,0.5966516137123108,,
+ike-2008,history eligible,shrub,historical SD,level,3,3,insufficient_blocks_or_centers,0.06523416315515836,,
+ike-2008,history eligible,shrub,event minus historical mean,level,3,3,insufficient_blocks_or_centers,0.06814785798390706,,
+ike-2008,history eligible,agriculture,historical mean,level,6624,131,exploratory_interval,0.5703724532946044,0.562885785811761,0.5774740880894044
+ike-2008,history eligible,agriculture,historical SD,level,6624,131,exploratory_interval,0.0807660651022899,0.07701105822210906,0.08507565172269461
+ike-2008,history eligible,agriculture,event minus historical mean,level,6624,131,exploratory_interval,0.007989593027924426,-0.00757725042418783,0.022896139602144833
+harvey-2017,event-specific,all cover,NDVI,pre,40514,152,exploratory_interval,0.5395825617435633,0.5272160077047922,0.5515125659735275
+harvey-2017,event-specific,all cover,NDVI,event,40514,152,exploratory_interval,0.5676445926177972,0.5561219358794852,0.578742843739126
+harvey-2017,event-specific,all cover,NDVI,following,40514,152,exploratory_interval,0.5604500121996566,0.5467156357849695,0.5731404571488301
+harvey-2017,event-specific,all cover,NDVI,event minus pre,40514,152,exploratory_interval,0.028062030872812904,0.023904659295055464,0.03184206925699419
+harvey-2017,event-specific,all cover,NDVI,following minus event,40514,152,exploratory_interval,-0.007194580418055119,-0.013361892066948563,-0.001668012372704707
+harvey-2017,event-specific,all cover,NDVI,following minus pre,40514,152,exploratory_interval,0.02086745045804502,0.014309798135891845,0.02726901866988392
+harvey-2017,event-specific,all cover,NBR,pre,40514,152,exploratory_interval,0.4129986180320683,0.4026260713374506,0.4232393808829805
+harvey-2017,event-specific,all cover,NBR,event,40514,152,exploratory_interval,0.4287719013657626,0.4190072565246397,0.43858048583861353
+harvey-2017,event-specific,all cover,NBR,following,40514,152,exploratory_interval,0.4408166014076977,0.42943360743469444,0.45242127124418546
+harvey-2017,event-specific,all cover,NBR,event minus pre,40514,152,exploratory_interval,0.015773283333127098,0.011325868134385162,0.020492781130937613
+harvey-2017,event-specific,all cover,NBR,following minus event,40514,152,exploratory_interval,0.012044700043983605,0.007190021621538781,0.016963368443709128
+harvey-2017,event-specific,all cover,NBR,following minus pre,40514,152,exploratory_interval,0.027817983379326137,0.022077918273827574,0.03383716341770661
+harvey-2017,event-specific,all cover,spectral score,pre,40514,152,exploratory_interval,0.4889490000243992,0.47687338060493584,0.5003795456877281
+harvey-2017,event-specific,all cover,spectral score,event,40514,152,exploratory_interval,0.5120955324569613,0.5008569208491117,0.5235172458683662
+harvey-2017,event-specific,all cover,spectral score,following,40514,152,exploratory_interval,0.5125966643402967,0.49960895585098086,0.525306480905573
+harvey-2017,event-specific,all cover,spectral score,event minus pre,40514,152,exploratory_interval,0.0231465324381566,0.01898337780662698,0.027101887339007955
+harvey-2017,event-specific,all cover,spectral score,following minus event,40514,152,exploratory_interval,0.0005011318833354566,-0.004436889327422942,0.004922278755011426
+harvey-2017,event-specific,all cover,spectral score,following minus pre,40514,152,exploratory_interval,0.023647664322388576,0.018085270627764653,0.029242568818419946
+harvey-2017,event-specific,all cover,CDR ref_1990_1994,pre,33831,152,exploratory_interval,0.8623407462901795,0.8503370841066921,0.87330864706327
+harvey-2017,event-specific,all cover,CDR ref_1990_1994,event,33831,152,exploratory_interval,0.8817334809110007,0.8701145467919033,0.8922537517806997
+harvey-2017,event-specific,all cover,CDR ref_1990_1994,following,33831,152,exploratory_interval,0.8739156975606913,0.8615950438586301,0.8850223447507113
+harvey-2017,event-specific,all cover,CDR ref_1990_1994,event minus pre,33831,152,exploratory_interval,0.019392734620821257,0.015220995241415498,0.02356097430908682
+harvey-2017,event-specific,all cover,CDR ref_1990_1994,following minus event,33831,152,exploratory_interval,-0.007817783350309708,-0.013115462113365157,-0.0031584649577021196
+harvey-2017,event-specific,all cover,CDR ref_1990_1994,following minus pre,33831,152,exploratory_interval,0.01157495127051155,0.004821612440412898,0.017778532740819083
+harvey-2017,event-specific,forest,NDVI,pre,855,96,exploratory_interval,0.7898937998459353,0.7821564037533084,0.7954043876743867
+harvey-2017,event-specific,forest,NDVI,event,855,96,exploratory_interval,0.7944705598143458,0.7848437046243569,0.802182922040584
+harvey-2017,event-specific,forest,NDVI,following,855,96,exploratory_interval,0.76478644494098,0.7444890030877391,0.7807973842009303
+harvey-2017,event-specific,forest,NDVI,event minus pre,855,96,exploratory_interval,0.0045767599379110055,-0.005803573976050216,0.014345877308666962
+harvey-2017,event-specific,forest,NDVI,following minus event,855,96,exploratory_interval,-0.029684114704529443,-0.047194205829383246,-0.013534873337659618
+harvey-2017,event-specific,forest,NDVI,following minus pre,855,96,exploratory_interval,-0.025107354727404857,-0.045013874671902696,-0.007319584028690149
+harvey-2017,event-specific,forest,NBR,pre,855,96,exploratory_interval,0.6588945978914785,0.6492025594020464,0.6656926438087136
+harvey-2017,event-specific,forest,NBR,event,855,96,exploratory_interval,0.657301370699329,0.645328219835529,0.667490508135805
+harvey-2017,event-specific,forest,NBR,following,855,96,exploratory_interval,0.6573354040582975,0.6409024974693875,0.669764855739599
+harvey-2017,event-specific,forest,NBR,event minus pre,855,96,exploratory_interval,-0.0015932271703642015,-0.012796430796676073,0.009463332400419203
+harvey-2017,event-specific,forest,NBR,following minus event,855,96,exploratory_interval,3.403334589729532e-05,-0.013086137693502769,0.01044790430425126
+harvey-2017,event-specific,forest,NBR,following minus pre,855,96,exploratory_interval,-0.0015591938244669062,-0.01834623131850537,0.012592778240049014
+harvey-2017,event-specific,forest,spectral score,pre,855,96,exploratory_interval,0.7374941432685183,0.7302560301180225,0.743250508827747
+harvey-2017,event-specific,forest,spectral score,event,855,96,exploratory_interval,0.7396029073941081,0.7300112374879822,0.7478202852791409
+harvey-2017,event-specific,forest,spectral score,following,855,96,exploratory_interval,0.7218060521703017,0.7041753336023285,0.7368497905867503
+harvey-2017,event-specific,forest,spectral score,event minus pre,855,96,exploratory_interval,0.0021087641255897386,-0.009042263908963864,0.012405159740161641
+harvey-2017,event-specific,forest,spectral score,following minus event,855,96,exploratory_interval,-0.01779685524123454,-0.034923875194019,-0.003553959460474745
+harvey-2017,event-specific,forest,spectral score,following minus pre,855,96,exploratory_interval,-0.015688091028503506,-0.033498891552962234,0.0009520226361896538
+harvey-2017,event-specific,forest,CDR ref_1990_1994,pre,703,89,exploratory_interval,0.9895548500677086,0.9826238013507689,0.9937197545739399
+harvey-2017,event-specific,forest,CDR ref_1990_1994,event,703,89,exploratory_interval,0.9841774276303734,0.9724983557019802,0.9926549464325181
+harvey-2017,event-specific,forest,CDR ref_1990_1994,following,703,89,exploratory_interval,0.9588184428293958,0.9337175741440304,0.9759117814712868
+harvey-2017,event-specific,forest,CDR ref_1990_1994,event minus pre,703,89,exploratory_interval,-0.005377422437335412,-0.01711767312630814,0.005535892554779767
+harvey-2017,event-specific,forest,CDR ref_1990_1994,following minus event,703,89,exploratory_interval,-0.02535898480097751,-0.04445583705680776,-0.012607166009974774
+harvey-2017,event-specific,forest,CDR ref_1990_1994,following minus pre,703,89,exploratory_interval,-0.03073640723831294,-0.05508744882582504,-0.01263433421212377
+harvey-2017,event-specific,woody_wetland,NDVI,pre,1605,111,exploratory_interval,0.7636418214839567,0.7529988502131668,0.7725451963350617
+harvey-2017,event-specific,woody_wetland,NDVI,event,1605,111,exploratory_interval,0.7662650555082107,0.7510825192547386,0.7783183416124618
+harvey-2017,event-specific,woody_wetland,NDVI,following,1605,111,exploratory_interval,0.7531920049560032,0.7402023647101339,0.7649442062865693
+harvey-2017,event-specific,woody_wetland,NDVI,event minus pre,1605,111,exploratory_interval,0.0026232340068460627,-0.007802654948405723,0.01284061645040587
+harvey-2017,event-specific,woody_wetland,NDVI,following minus event,1605,111,exploratory_interval,-0.013073050553367887,-0.028861277910455643,0.0044273002381709165
+harvey-2017,event-specific,woody_wetland,NDVI,following minus pre,1605,111,exploratory_interval,-0.010449816560448145,-0.021719867107341063,0.002487764433603268
+harvey-2017,event-specific,woody_wetland,NBR,pre,1605,111,exploratory_interval,0.6313560846670766,0.6215042194168952,0.6400351756467798
+harvey-2017,event-specific,woody_wetland,NBR,event,1605,111,exploratory_interval,0.6319994961430908,0.6185014305341867,0.6451331310121299
+harvey-2017,event-specific,woody_wetland,NBR,following,1605,111,exploratory_interval,0.6434393051164544,0.6310058397800195,0.6537882831177887
+harvey-2017,event-specific,woody_wetland,NBR,event minus pre,1605,111,exploratory_interval,0.0006434114922615598,-0.011327108446402532,0.011081848048409703
+harvey-2017,event-specific,woody_wetland,NBR,following minus event,1605,111,exploratory_interval,0.011439808933905723,0.002793066983419762,0.02073739265322162
+harvey-2017,event-specific,woody_wetland,NBR,following minus pre,1605,111,exploratory_interval,0.012083220435451496,0.003410361324431105,0.02181659650839373
+harvey-2017,event-specific,woody_wetland,spectral score,pre,1605,111,exploratory_interval,0.7107275501497067,0.7009860534795869,0.7188784576539037
+harvey-2017,event-specific,woody_wetland,spectral score,event,1605,111,exploratory_interval,0.7125588550374515,0.6993295797232392,0.7246589797950628
+harvey-2017,event-specific,woody_wetland,spectral score,following,1605,111,exploratory_interval,0.7092909476142435,0.6976481848324374,0.7192449585069985
+harvey-2017,event-specific,woody_wetland,spectral score,event minus pre,1605,111,exploratory_interval,0.0018313048691764428,-0.008071539969739739,0.011901445192438336
+harvey-2017,event-specific,woody_wetland,spectral score,following minus event,1605,111,exploratory_interval,-0.003267907418565958,-0.015296849688753882,0.009410927828420195
+harvey-2017,event-specific,woody_wetland,spectral score,following minus pre,1605,111,exploratory_interval,-0.0014366025401053029,-0.009758021486299178,0.00869472851085885
+harvey-2017,event-specific,woody_wetland,CDR ref_1990_1994,pre,1441,107,exploratory_interval,0.9765810378325933,0.9695939006053289,0.982508827070231
+harvey-2017,event-specific,woody_wetland,CDR ref_1990_1994,event,1441,107,exploratory_interval,0.9742772614434082,0.9637652102591169,0.9818948850991791
+harvey-2017,event-specific,woody_wetland,CDR ref_1990_1994,following,1441,107,exploratory_interval,0.9666052889360789,0.9577046020707276,0.9736644636706281
+harvey-2017,event-specific,woody_wetland,CDR ref_1990_1994,event minus pre,1441,107,exploratory_interval,-0.002303776389185401,-0.01181299608578303,0.005956253762404248
+harvey-2017,event-specific,woody_wetland,CDR ref_1990_1994,following minus event,1441,107,exploratory_interval,-0.007671972507328815,-0.017247945600792573,0.0023537195865578476
+harvey-2017,event-specific,woody_wetland,CDR ref_1990_1994,following minus pre,1441,107,exploratory_interval,-0.009975748896514218,-0.015576325673187804,-0.003923913658167014
+harvey-2017,event-specific,herbaceous_wetland,NDVI,pre,677,75,exploratory_interval,0.6081018893039913,0.5822294266213767,0.6296545892054549
+harvey-2017,event-specific,herbaceous_wetland,NDVI,event,677,75,exploratory_interval,0.6194641784031599,0.5925050292217036,0.6425185596044031
+harvey-2017,event-specific,herbaceous_wetland,NDVI,following,677,75,exploratory_interval,0.6196939056681433,0.5940431429279786,0.6452120755013536
+harvey-2017,event-specific,herbaceous_wetland,NDVI,event minus pre,677,75,exploratory_interval,0.011362289066152699,-0.007667491198158728,0.028587293841791914
+harvey-2017,event-specific,herbaceous_wetland,NDVI,following minus event,677,75,exploratory_interval,0.0002297272182109613,-0.023347926305911485,0.024411622263954786
+harvey-2017,event-specific,herbaceous_wetland,NDVI,following minus pre,677,75,exploratory_interval,0.01159201629536895,-0.015909648380479997,0.0380106526276301
+harvey-2017,event-specific,herbaceous_wetland,NBR,pre,677,75,exploratory_interval,0.4737176961400319,0.44371638180935813,0.5008991013862208
+harvey-2017,event-specific,herbaceous_wetland,NBR,event,677,75,exploratory_interval,0.5005248673095133,0.47965151016423574,0.5188600684592971
+harvey-2017,event-specific,herbaceous_wetland,NBR,following,677,75,exploratory_interval,0.5209538117711442,0.4944760684817588,0.5448811094512883
+harvey-2017,event-specific,herbaceous_wetland,NBR,event minus pre,677,75,exploratory_interval,0.026807171170169175,0.0059865689970613764,0.04702398186251131
+harvey-2017,event-specific,herbaceous_wetland,NBR,following minus event,677,75,exploratory_interval,0.020428944357080685,-0.004774133978989476,0.04240408920835016
+harvey-2017,event-specific,herbaceous_wetland,NBR,following minus pre,677,75,exploratory_interval,0.04723611559878424,0.01427226377666855,0.07795356624141135
+harvey-2017,event-specific,herbaceous_wetland,spectral score,pre,677,75,exploratory_interval,0.5543482290192933,0.5257825359437401,0.5787175356483554
+harvey-2017,event-specific,herbaceous_wetland,spectral score,event,677,75,exploratory_interval,0.5718884725272215,0.5480887301145648,0.5912889415915997
+harvey-2017,event-specific,herbaceous_wetland,spectral score,following,677,75,exploratory_interval,0.5801978878665887,0.5538165058621195,0.6052970198238493
+harvey-2017,event-specific,herbaceous_wetland,spectral score,event minus pre,677,75,exploratory_interval,0.017540243430891278,-0.0019474985815226653,0.0351279112249666
+harvey-2017,event-specific,herbaceous_wetland,spectral score,following minus event,677,75,exploratory_interval,0.0083094155154517,-0.014761983049361117,0.028716016472135408
+harvey-2017,event-specific,herbaceous_wetland,spectral score,following minus pre,677,75,exploratory_interval,0.025849658946342974,-0.002537246197930345,0.05226921939876035
+harvey-2017,event-specific,herbaceous_wetland,CDR ref_1990_1994,pre,605,70,exploratory_interval,0.8616432178857285,0.8115399326424801,0.900801435260608
+harvey-2017,event-specific,herbaceous_wetland,CDR ref_1990_1994,event,605,70,exploratory_interval,0.8834162459490098,0.8424295925038091,0.9141903730618818
+harvey-2017,event-specific,herbaceous_wetland,CDR ref_1990_1994,following,605,70,exploratory_interval,0.8740083009233908,0.8303487402929348,0.912342366746894
+harvey-2017,event-specific,herbaceous_wetland,CDR ref_1990_1994,event minus pre,605,70,exploratory_interval,0.02177302806328118,-0.0022129085253173725,0.044178583205625004
+harvey-2017,event-specific,herbaceous_wetland,CDR ref_1990_1994,following minus event,605,70,exploratory_interval,-0.009407945025619164,-0.040886212113594916,0.019872746608124978
+harvey-2017,event-specific,herbaceous_wetland,CDR ref_1990_1994,following minus pre,605,70,exploratory_interval,0.01236508303766201,-0.02341807599038774,0.04736268408303919
+harvey-2017,event-specific,grassland,NDVI,pre,6,6,insufficient_blocks_or_centers,0.7260255912939707,,
+harvey-2017,event-specific,grassland,NDVI,event,6,6,insufficient_blocks_or_centers,0.6414586106936137,,
+harvey-2017,event-specific,grassland,NDVI,following,6,6,insufficient_blocks_or_centers,0.715067724386851,,
+harvey-2017,event-specific,grassland,NDVI,event minus pre,6,6,insufficient_blocks_or_centers,-0.08456698060035706,,
+harvey-2017,event-specific,grassland,NDVI,following minus event,6,6,insufficient_blocks_or_centers,0.0736091136932373,,
+harvey-2017,event-specific,grassland,NDVI,following minus pre,6,6,insufficient_blocks_or_centers,-0.010957866907119751,,
+harvey-2017,event-specific,grassland,NBR,pre,6,6,insufficient_blocks_or_centers,0.6649995942910513,,
+harvey-2017,event-specific,grassland,NBR,event,6,6,insufficient_blocks_or_centers,0.5126768400271734,,
+harvey-2017,event-specific,grassland,NBR,following,6,6,insufficient_blocks_or_centers,0.636831521987915,,
+harvey-2017,event-specific,grassland,NBR,event minus pre,6,6,insufficient_blocks_or_centers,-0.15232275426387787,,
+harvey-2017,event-specific,grassland,NBR,following minus event,6,6,insufficient_blocks_or_centers,0.12415468196074168,,
+harvey-2017,event-specific,grassland,NBR,following minus pre,6,6,insufficient_blocks_or_centers,-0.02816807230313619,,
+harvey-2017,event-specific,grassland,spectral score,pre,6,6,insufficient_blocks_or_centers,0.7016152342160543,,
+harvey-2017,event-specific,grassland,spectral score,event,6,6,insufficient_blocks_or_centers,0.5899459173281988,,
+harvey-2017,event-specific,grassland,spectral score,following,6,6,insufficient_blocks_or_centers,0.6837732593218485,,
+harvey-2017,event-specific,grassland,spectral score,event minus pre,6,6,insufficient_blocks_or_centers,-0.11166931688785553,,
+harvey-2017,event-specific,grassland,spectral score,following minus event,6,6,insufficient_blocks_or_centers,0.0938273419936498,,
+harvey-2017,event-specific,grassland,spectral score,following minus pre,6,6,insufficient_blocks_or_centers,-0.01784197489420573,,
+harvey-2017,event-specific,grassland,CDR ref_1990_1994,pre,5,5,insufficient_blocks_or_centers,1.0,,
+harvey-2017,event-specific,grassland,CDR ref_1990_1994,event,5,5,insufficient_blocks_or_centers,0.9119063328069276,,
+harvey-2017,event-specific,grassland,CDR ref_1990_1994,following,5,5,insufficient_blocks_or_centers,1.0,,
+harvey-2017,event-specific,grassland,CDR ref_1990_1994,event minus pre,5,5,insufficient_blocks_or_centers,-0.0880936671930724,,
+harvey-2017,event-specific,grassland,CDR ref_1990_1994,following minus event,5,5,insufficient_blocks_or_centers,0.0880936671930724,,
+harvey-2017,event-specific,grassland,CDR ref_1990_1994,following minus pre,5,5,insufficient_blocks_or_centers,0.0,,
+harvey-2017,event-specific,shrub,NDVI,pre,6,4,insufficient_blocks_or_centers,0.7736808657646179,,
+harvey-2017,event-specific,shrub,NDVI,event,6,4,insufficient_blocks_or_centers,0.7865705291430155,,
+harvey-2017,event-specific,shrub,NDVI,following,6,4,insufficient_blocks_or_centers,0.73173987865448,,
+harvey-2017,event-specific,shrub,NDVI,event minus pre,6,4,insufficient_blocks_or_centers,0.012889663378397623,,
+harvey-2017,event-specific,shrub,NDVI,following minus event,6,4,insufficient_blocks_or_centers,-0.05483065048853556,,
+harvey-2017,event-specific,shrub,NDVI,following minus pre,6,4,insufficient_blocks_or_centers,-0.04194098711013794,,
+harvey-2017,event-specific,shrub,NBR,pre,6,4,insufficient_blocks_or_centers,0.6399926841259003,,
+harvey-2017,event-specific,shrub,NBR,event,6,4,insufficient_blocks_or_centers,0.6311018168926239,,
+harvey-2017,event-specific,shrub,NBR,following,6,4,insufficient_blocks_or_centers,0.6022860109806061,,
+harvey-2017,event-specific,shrub,NBR,event minus pre,6,4,insufficient_blocks_or_centers,-0.008890867233276367,,
+harvey-2017,event-specific,shrub,NBR,following minus event,6,4,insufficient_blocks_or_centers,-0.028815805912017822,,
+harvey-2017,event-specific,shrub,NBR,following minus pre,6,4,insufficient_blocks_or_centers,-0.03770667314529419,,
+harvey-2017,event-specific,shrub,spectral score,pre,6,4,insufficient_blocks_or_centers,0.7202056149641672,,
+harvey-2017,event-specific,shrub,spectral score,event,6,4,insufficient_blocks_or_centers,0.7243830660978953,,
+harvey-2017,event-specific,shrub,spectral score,following,6,4,insufficient_blocks_or_centers,0.6799583435058594,,
+harvey-2017,event-specific,shrub,spectral score,event minus pre,6,4,insufficient_blocks_or_centers,0.004177451133728027,,
+harvey-2017,event-specific,shrub,spectral score,following minus event,6,4,insufficient_blocks_or_centers,-0.04442472259203593,,
+harvey-2017,event-specific,shrub,spectral score,following minus pre,6,4,insufficient_blocks_or_centers,-0.0402472714583079,,
+harvey-2017,event-specific,shrub,CDR ref_1990_1994,pre,3,3,insufficient_blocks_or_centers,1.0,,
+harvey-2017,event-specific,shrub,CDR ref_1990_1994,event,3,3,insufficient_blocks_or_centers,1.0,,
+harvey-2017,event-specific,shrub,CDR ref_1990_1994,following,3,3,insufficient_blocks_or_centers,0.9832487766200283,,
+harvey-2017,event-specific,shrub,CDR ref_1990_1994,event minus pre,3,3,insufficient_blocks_or_centers,0.0,,
+harvey-2017,event-specific,shrub,CDR ref_1990_1994,following minus event,3,3,insufficient_blocks_or_centers,-0.016751223379971664,,
+harvey-2017,event-specific,shrub,CDR ref_1990_1994,following minus pre,3,3,insufficient_blocks_or_centers,-0.016751223379971664,,
+harvey-2017,event-specific,agriculture,NDVI,pre,5658,128,exploratory_interval,0.6843567120642808,0.6759434211184199,0.6927900545847953
+harvey-2017,event-specific,agriculture,NDVI,event,5658,128,exploratory_interval,0.693885914582368,0.6839415215078715,0.7028256276176331
+harvey-2017,event-specific,agriculture,NDVI,following,5658,128,exploratory_interval,0.6836439427415251,0.6678173651892633,0.6986748913386173
+harvey-2017,event-specific,agriculture,NDVI,event minus pre,5658,128,exploratory_interval,0.009529202515453616,0.000599414235775232,0.018239670730487875
+harvey-2017,event-specific,agriculture,NDVI,following minus event,5658,128,exploratory_interval,-0.01024197182164107,-0.02800557613974928,0.005260882968461117
+harvey-2017,event-specific,agriculture,NDVI,following minus pre,5658,128,exploratory_interval,-0.0007127693279150224,-0.01833572925719751,0.018283940027452837
+harvey-2017,event-specific,agriculture,NBR,pre,5658,128,exploratory_interval,0.5306057367647002,0.5206330433306899,0.5396364669053326
+harvey-2017,event-specific,agriculture,NBR,event,5658,128,exploratory_interval,0.5362882899510888,0.5263571433194945,0.5456164395555804
+harvey-2017,event-specific,agriculture,NBR,following,5658,128,exploratory_interval,0.5442405508086069,0.5283640718183334,0.5580915145890315
+harvey-2017,event-specific,agriculture,NBR,event minus pre,5658,128,exploratory_interval,0.005682553147213035,-0.004887282289231401,0.016041378938512877
+harvey-2017,event-specific,agriculture,NBR,following minus event,5658,128,exploratory_interval,0.007952260878216903,-0.010791843681759044,0.024834165329208586
+harvey-2017,event-specific,agriculture,NBR,following minus pre,5658,128,exploratory_interval,0.013634814055469947,-0.006682435685353561,0.03268261081260314
+harvey-2017,event-specific,agriculture,spectral score,pre,5658,128,exploratory_interval,0.6228563413893051,0.614042263804163,0.6325587081375328
+harvey-2017,event-specific,agriculture,spectral score,event,5658,128,exploratory_interval,0.6308468841147975,0.6209200049028808,0.6397227885864131
+harvey-2017,event-specific,agriculture,spectral score,following,5658,128,exploratory_interval,0.6278826058406044,0.6115523182042296,0.642256946160473
+harvey-2017,event-specific,agriculture,spectral score,event minus pre,5658,128,exploratory_interval,0.007990542738660565,-0.0013848552810176104,0.017130272578875044
+harvey-2017,event-specific,agriculture,spectral score,following minus event,5658,128,exploratory_interval,-0.002964278271559398,-0.021311794292343197,0.013384387297451467
+harvey-2017,event-specific,agriculture,spectral score,following minus pre,5658,128,exploratory_interval,0.005026264422329208,-0.014480702079187512,0.022578426304796277
+harvey-2017,event-specific,agriculture,CDR ref_1990_1994,pre,4908,124,exploratory_interval,0.9551992721049958,0.946016714474505,0.9627138972252034
+harvey-2017,event-specific,agriculture,CDR ref_1990_1994,event,4908,124,exploratory_interval,0.9533880590392005,0.9403351887007809,0.9641834696903225
+harvey-2017,event-specific,agriculture,CDR ref_1990_1994,following,4908,124,exploratory_interval,0.931252110277657,0.906614138253588,0.9510047495606512
+harvey-2017,event-specific,agriculture,CDR ref_1990_1994,event minus pre,4908,124,exploratory_interval,-0.0018112130657953413,-0.011616746773489358,0.007229638599445002
+harvey-2017,event-specific,agriculture,CDR ref_1990_1994,following minus event,4908,124,exploratory_interval,-0.022135948761543824,-0.04421102549587274,-0.004769803972213208
+harvey-2017,event-specific,agriculture,CDR ref_1990_1994,following minus pre,4908,124,exploratory_interval,-0.02394716182733918,-0.04685497295946893,-0.005208635555072556
+harvey-2017,history eligible,all cover,historical mean,level,40510,152,exploratory_interval,0.4886121648916562,0.4795222970884407,0.497607578056933
+harvey-2017,history eligible,all cover,historical SD,level,40510,152,exploratory_interval,0.10405816393169859,0.10073368006438585,0.1076856354995276
+harvey-2017,history eligible,all cover,event minus historical mean,level,40510,152,exploratory_interval,0.023497646660397994,0.018379230059358875,0.0287051762529363
+harvey-2017,history eligible,forest,historical mean,level,855,96,exploratory_interval,0.6975942850112915,0.6943508757047345,0.700926561213229
+harvey-2017,history eligible,forest,historical SD,level,855,96,exploratory_interval,0.061758631432962695,0.059536704770400094,0.06395556134564574
+harvey-2017,history eligible,forest,event minus historical mean,level,855,96,exploratory_interval,0.04200862245252955,0.031063430881062896,0.04972518949951426
+harvey-2017,history eligible,woody_wetland,historical mean,level,1605,111,exploratory_interval,0.6788670543012589,0.6702191042077249,0.6873264318025738
+harvey-2017,history eligible,woody_wetland,historical SD,level,1605,111,exploratory_interval,0.0695235744141901,0.0650704536613126,0.0743814767603141
+harvey-2017,history eligible,woody_wetland,event minus historical mean,level,1605,111,exploratory_interval,0.0336918007361926,0.025104889943346677,0.04155744210479336
+harvey-2017,history eligible,herbaceous_wetland,historical mean,level,677,75,exploratory_interval,0.5672029759982488,0.5543784791144275,0.5801928498531758
+harvey-2017,history eligible,herbaceous_wetland,historical SD,level,677,75,exploratory_interval,0.12594023220340117,0.11644714748631294,0.1361560227180674
+harvey-2017,history eligible,herbaceous_wetland,event minus historical mean,level,677,75,exploratory_interval,0.004685496473946282,-0.0178546951694952,0.024967457041053305
+harvey-2017,history eligible,grassland,historical mean,level,6,6,insufficient_blocks_or_centers,0.6025804628928503,,
+harvey-2017,history eligible,grassland,historical SD,level,6,6,insufficient_blocks_or_centers,0.08348690035442512,,
+harvey-2017,history eligible,grassland,event minus historical mean,level,6,6,insufficient_blocks_or_centers,-0.01263454556465149,,
+harvey-2017,history eligible,shrub,historical mean,level,6,4,insufficient_blocks_or_centers,0.6629628539085388,,
+harvey-2017,history eligible,shrub,historical SD,level,6,4,insufficient_blocks_or_centers,0.10268571103612582,,
+harvey-2017,history eligible,shrub,event minus historical mean,level,6,4,insufficient_blocks_or_centers,0.061420212189356484,,
+harvey-2017,history eligible,agriculture,historical mean,level,5657,128,exploratory_interval,0.5712519621093597,0.5630272326763108,0.5803308538953672
+harvey-2017,history eligible,agriculture,historical SD,level,5657,128,exploratory_interval,0.11617269974570034,0.11125325609042182,0.12136056363421822
+harvey-2017,history eligible,agriculture,event minus historical mean,level,5657,128,exploratory_interval,0.05958969976943311,0.0496361333419056,0.06827253141119984

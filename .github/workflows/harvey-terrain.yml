@@ -39,13 +39,13 @@ jobs:
             git pull --rebase origin main
             git push origin HEAD:main
           fi
-      - name: Prioritize four additional same-season Landsat quarters
-        timeout-minutes: 35
+      - name: Prioritize three additional same-season Landsat quarters
+        timeout-minutes: 25
         shell: bash
         run: |
           set -euo pipefail
           path=data/satellite/clear-creek
-          periods=$(python -c 'import json; p=json.load(open("data/satellite/clear-creek/manifest.json"))["periods"]; print(*[y for y in ("2013-Q3","2014-Q3","2015-Q3","2019-Q3","2020-Q3","2021-Q3","2022-Q3") if y not in p][:4])')
+          periods=$(python -c 'import json; p=json.load(open("data/satellite/clear-creek/manifest.json"))["periods"]; print(*[y for y in ("2013-Q3","2014-Q3","2015-Q3","2019-Q3","2020-Q3","2021-Q3","2022-Q3") if y not in p][:3])')
           for period in $periods; do
             if timeout --kill-after=15s 7m python -m scripts.collect_satellite --period "$period" --backfill 0; then
               git add -- "$path"
@@ -74,3 +74,15 @@ jobs:
             git push origin HEAD:main
           fi
           echo "Terrain report published. Missing historical periods remain explicit. Relative stream elevation is not HAND." >> "$GITHUB_STEP_SUMMARY"
+      - name: Spatial holdout modelling and 2023 climate context
+        timeout-minutes: 9
+        run: |
+          set -euo pipefail
+          timeout --kill-after=15s 8m python -m scripts.harvey_model
+          git add data/harvey/clear-creek/model-report.json data/harvey/clear-creek/model-report.csv data/harvey/clear-creek/model-summary.json data/harvey/clear-creek/model.html
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish spatial holdout model comparisons and 2023 climate context'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+          echo "Spatial holdouts and climate context complete; retrospective prediction, not causal attribution." >> "$GITHUB_STEP_SUMMARY"

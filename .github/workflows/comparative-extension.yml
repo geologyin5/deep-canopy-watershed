@@ -1,0 +1,54 @@
+name: Comparative evidence extension
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/comparative-extension.yml', 'scripts/comparative_extension.py', 'tests/test_comparative_extension.py']
+permissions:
+  contents: write
+concurrency:
+  group: watershed-archive-writes
+  cancel-in-progress: false
+jobs:
+  extension:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-satellite.txt
+      - name: Regression tests
+        run: python -m unittest discover -s tests -v
+      - name: Type-specific memory comparisons
+        timeout-minutes: 15
+        run: python -m scripts.comparative_extension hazard
+      - name: Independent imagery review roster and catalogue discovery
+        timeout-minutes: 10
+        run: python -m scripts.comparative_extension imagery
+      - name: Read-only Amazon annual tile pilot
+        timeout-minutes: 5
+        run: |
+          if ! python -m scripts.comparative_extension amazon; then
+            echo "::warning::Amazon source unavailable; no replication results inferred."
+          fi
+      - name: Render and publish verified outputs
+        run: |
+          set -euo pipefail
+          python -m scripts.comparative_extension page
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/comparative-extension/clear-creek/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish disturbance-type memory, aerial review roster and partial Amazon pilot'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+          echo 'Imagery metadata is not independent labels; Amazon tile averages are not exact matched-pixel replication.' >> "$GITHUB_STEP_SUMMARY"

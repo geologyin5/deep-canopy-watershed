@@ -1,0 +1,76 @@
+name: Harvey terrain and recovery
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/harvey-terrain.yml']
+  schedule:
+    - cron: '21 5 * * 0'
+permissions:
+  contents: write
+concurrency:
+  group: watershed-archive-writes
+  cancel-in-progress: false
+jobs:
+  research:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 59
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-satellite.txt
+      - name: Validate scientific methods
+        run: python -m unittest discover -s tests -v
+      - name: Collect bounded USGS 3DEP export
+        timeout-minutes: 7
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          timeout --kill-after=15s 6m python -m scripts.harvey_terrain --collect
+          git add data/harvey/clear-creek/terrain.npz data/harvey/clear-creek/terrain-source.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Archive verified USGS 3DEP terrain samples'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Prioritize four additional same-season Landsat quarters
+        timeout-minutes: 35
+        shell: bash
+        run: |
+          set -euo pipefail
+          path=data/satellite/clear-creek
+          periods=$(python -c 'import json; p=json.load(open("data/satellite/clear-creek/manifest.json"))["periods"]; print(*[y for y in ("2013-Q3","2014-Q3","2015-Q3","2019-Q3","2020-Q3","2021-Q3","2022-Q3") if y not in p][:4])')
+          for period in $periods; do
+            if timeout --kill-after=15s 7m python -m scripts.collect_satellite --period "$period" --backfill 0; then
+              git add -- "$path"
+              if ! git diff --cached --quiet; then
+                git commit -m "Checkpoint targeted Harvey Landsat quarter $period"
+                git pull --rebase origin main
+                git push origin HEAD:main
+              fi
+              echo "- $period: archived or explicitly resolved by source query." >> "$GITHUB_STEP_SUMMARY"
+            else
+              echo "::warning::Quarter $period did not finish; retry on a future run."
+              git restore --worktree -- "$path"
+              git clean -f -- "$path/"
+              echo "- $period: unfinished, no synthetic values." >> "$GITHUB_STEP_SUMMARY"
+            fi
+          done
+      - name: Analyze terrain, history, reference readiness and matched recovery
+        timeout-minutes: 10
+        run: |
+          set -euo pipefail
+          timeout --kill-after=15s 9m python -m scripts.harvey_terrain --report
+          git add data/harvey/clear-creek/terrain-report.json data/harvey/clear-creek/terrain-report.csv data/harvey/clear-creek/terrain-summary.json data/harvey/clear-creek/terrain.html
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish matched terrain and landscape response diagnostics'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+          echo "Terrain report published. Missing historical periods remain explicit. Relative stream elevation is not HAND." >> "$GITHUB_STEP_SUMMARY"

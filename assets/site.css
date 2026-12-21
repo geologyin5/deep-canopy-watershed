@@ -109,3 +109,15 @@ main.interior.readable{max-width:930px}
   .panel th,.panel td{padding:8px 10px}
   .portal-hero-copy h1,.research-hero .portal-hero-copy h1{font-size:clamp(2.55rem,12vw,3.55rem);overflow-wrap:anywhere}
 }
+
+/* Generated research reports use standalone tables rather than cards. */
+main.interior>.table-scroll{margin:0 0 24px}
+main.interior>.table-scroll+h2,main.interior>.table-scroll+h3{margin-top:28px}
+main.interior>h2:not(:first-child){margin-top:28px}
+main.interior>h3:not(:first-child){margin-top:22px}
+@media(min-width:541px) and (max-width:850px){
+  @supports(grid-template-rows:subgrid){
+    .review .rv-grid{grid-template-rows:repeat(3,auto);row-gap:8px}
+    .review .rv-grid>figure{display:grid;grid-row:span 3;grid-template-rows:subgrid}
+  }
+}

@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/multi-event.yml']
+    paths: ['.github/workflows/multi-event.yml', 'scripts/multi_event.py', 'tests/test_multi_event.py', 'tests/test_landscape_research.py', 'config/landscape-research.json']
   schedule:
     - cron: '12 2,8,14,20 * * *'
 permissions:

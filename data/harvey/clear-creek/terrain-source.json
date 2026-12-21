@@ -1,0 +1,47 @@
+{
+  "product": "USGS 3DEP dynamic bare-earth elevation service",
+  "source": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=256305.0%2C3260175.0%2C315345.0%2C3289215.0&bboxSR=32615&imageSR=32615&size=1968%2C968&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&renderingRule=%7B%22rasterFunction%22%3A+%22None%22%7D&f=image",
+  "service": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+  "retrieved_utc": "2026-12-21T04:27:43.655327+00:00",
+  "grid": {
+    "transform": [
+      120.0,
+      0.0,
+      257520.0,
+      0.0,
+      -120.0,
+      3288000.0
+    ],
+    "shape": [
+      222,
+      472
+    ],
+    "epsg": 32615,
+    "n": 53607
+  },
+  "export_grid": {
+    "transform": [
+      30.0,
+      0.0,
+      256305.0,
+      0.0,
+      -30.0,
+      3289215.0
+    ],
+    "shape": [
+      968,
+      1968
+    ],
+    "epsg": 32615
+  },
+  "source_raster_sha256": "74d5e69eb659e148f5df53502ecbbb1b9379891b7119f392f8b1f6a19f639003",
+  "archive_sha256": "d2bd85689ac36adae160b04902fe6cd3da98cc96aa5875312dc935d53a75a8f9",
+  "flowlines_sha256": "7de9177937fd885eb2911371b3b6e0121a02ae800227cfd94f298b3c4642ee34",
+  "valid_centers": {
+    "elevation_m": 53607,
+    "slope_deg": 53607,
+    "relative_stream_elevation_m": 53607,
+    "stream_distance_m": 53607
+  },
+  "scope": "USGS 3DEP contemporary multi-resolution bare-earth DEM, exported on a 30 m UTM grid; not a dated 2017 terrain survey. Slope is a centered finite-difference gradient at 30 m. Relative stream elevation is the difference from the DEM at the geometrically closest archived NHDPlus line; it is signed, not flow-routed HAND, inundation depth, hydraulic connectivity or a delineated floodplain. Negative values are retained. Outside mapped FEMA extent is unknown, not a confirmed dry control."
+}

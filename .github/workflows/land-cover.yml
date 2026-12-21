@@ -3,8 +3,11 @@ on:
   workflow_dispatch:
     inputs:
       year:
-        description: "Optional year in pinned USGS release (1985–2023)"
+        description: "Optional USGS WCS diagnostic snapshot year (1985–2023)"
         required: false
+  push:
+    branches: [main]
+    paths: ['.github/workflows/land-cover.yml']
   schedule:
     - cron: "43 3,15 * * *"
 permissions:
@@ -16,7 +19,7 @@ jobs:
   collect:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
@@ -25,29 +28,46 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements-satellite.txt
-      - name: Collect source-derived categorical samples
-        id: collect
-        continue-on-error: true
+      - name: Validate methods
+        run: python -m unittest discover -s tests -v
+      - name: Collect WCS snapshots and checkpoint each year
+        timeout-minutes: 30
+        shell: bash
         env:
           YEAR: ${{ inputs.year }}
         run: |
-          args=(--collect --backfill 4)
-          if [ -n "$YEAR" ]; then args+=(--year "$YEAR"); fi
-          python -m scripts.landscape_research "${args[@]}"
-      - run: python -m unittest discover -s tests -v
-      - name: Commit validated archive years
-        run: |
+          set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          if [ ! -d data/land-cover ]; then exit 0; fi
-          git add data/land-cover/
-          git diff --cached --quiet && exit 0
-          git commit -m 'Refresh pinned annual USGS land-cover samples'
-          for attempt in 1 2 3; do
-            git pull --rebase origin main && git push origin HEAD:main && exit 0
-            sleep 10
+          path=data/land-cover-service/clear-creek
+          years=$(python -c 'import json,sys; from pathlib import Path; from scripts.land_cover_service import plan_years; p=Path(sys.argv[1])/"manifest.json"; m=json.loads(p.read_text()) if p.exists() else {"years":{}}; print(*plan_years(m["years"],3,int(sys.argv[2]) if sys.argv[2] else None))' "$path" "$YEAR")
+          for year in $years; do
+            if timeout --kill-after=15s 8m python -m scripts.land_cover_service --year "$year"; then
+              git add -- "$path/$year.npz" "$path/manifest.json"
+              if ! git diff --cached --quiet; then
+                git commit -m "Checkpoint USGS land-cover service snapshot $year"
+                git pull --rebase origin main
+                git push origin HEAD:main
+              fi
+              echo "- $year: source-derived WCS snapshot archived separately from pinned NLCD." >> "$GITHUB_STEP_SUMMARY"
+            else
+              echo "::warning::USGS WCS snapshot $year did not complete"
+              echo "- $year: unavailable; no placeholder map generated." >> "$GITHUB_STEP_SUMMARY"
+              git restore --worktree -- "$path" 2>/dev/null || true
+              git clean -f -- "$path/" || true
+            fi
           done
-          exit 1
-      - name: Report source failures explicitly
-        if: steps.collect.outcome == 'failure'
-        run: exit 1
+      - name: Harvey spatial uncertainty and waterway distance
+        if: github.event_name != 'schedule'
+        timeout-minutes: 15
+        shell: bash
+        run: |
+          set -euo pipefail
+          timeout --kill-after=15s 12m python -m scripts.harvey_spatial
+          git add data/harvey/clear-creek/spatial-report.json data/harvey/clear-creek/spatial-report.csv data/harvey/clear-creek/spatial-summary.json data/harvey/clear-creek/spatial.html
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish matched Harvey spatial block uncertainty and stream proximity'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+          echo "Spatial report completed. Intervals are exploratory; sparse strata are withheld." >> "$GITHUB_STEP_SUMMARY"

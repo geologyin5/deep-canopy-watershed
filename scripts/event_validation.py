@@ -6,6 +6,7 @@ import csv, html, json
 import numpy as np
 from scripts.collect_watershed import ROOT,json_write
 from scripts.collect_satellite import digest
+from scripts.reference_study import read_samples
 from scripts.harvey_terrain import geo_context,spectral,history_stats
 from scripts.harvey_model import design_ridge,splits,metrics
 from scripts.harvey_spatial import paired_block_estimates,block_ids

@@ -1,0 +1,984 @@
+{
+  "schema": "bayouwatch-harvey-review-v1",
+  "roster_sha256": "f2ecf219d2cafd43b37cae95d09adf228c6e9e7c16e905664896e7f2c0bb1e01",
+  "scope": "Fixed preselected Clear Creek Harvey pilot, no CDR or NDVI values in review payload. USDA NAIP natural-color imagery via Planetary Computer, reprojected to identical 120 m Landsat sample footprints at 1 m display spacing, no artificial detail. Catalogue dates are not verified per-pixel acquisition dates; imagery spans multiple seasons and years. Coverage checks do not detect all clouds, shadows, phenology, mowing or alignment errors. Labels describe visible canopy loss across dated images, not causal Hurricane Harvey damage. Use unassessable when images cannot support interpretation; no inferred labels. Label progress is stored locally; exports are not uploaded automatically.",
+  "samples": [
+    {
+      "id": "H001",
+      "cover": "agriculture",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.467331/-95.200452",
+      "status": "ready",
+      "before": {
+        "date": "2016-10-22",
+        "item_id": "tx_m_2909539_nw_15_1_20161022",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909539_nw_15_1_20161022",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909539_nw_15_1_20161022.tif",
+        "metadata_sha256": "a948114ad6a7dabf166695f3f1fff01185565dbe507d254b08ca0764f362bfe7",
+        "image": "chips/H001-before-490ac2111cc1.png",
+        "image_sha256": "007de5b54cac1ee419a290ccca464fed37ea23465db45b8725a8a42ac66b9dc2",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-12-10",
+        "item_id": "tx_m_2909539_nw_15_060_20181210_20190503",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909539_nw_15_060_20181210_20190503",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909539_nw_15_060_20181210_20190503.tif",
+        "metadata_sha256": "a34f8f7f5cc1aed5ebfcb560605ac68660ec32246574404f4c2bb51796bd08c6",
+        "image": "chips/H001-after-490ac2111cc1.png",
+        "image_sha256": "6f8fcbfe17915392706749d84eecd42d80d18036feaf8023bb5791df9075dcc1",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "fd31ea286518d54f20cc00a03e2b264c9fdf29bf4f890511588c460c6aa57869"
+    },
+    {
+      "id": "H002",
+      "cover": "agriculture",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.512493/-95.153157",
+      "status": "no catalogue pair"
+    },
+    {
+      "id": "H003",
+      "cover": "agriculture",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.605342/-95.297595",
+      "status": "ready",
+      "before": {
+        "date": "2016-10-22",
+        "item_id": "tx_m_2909530_ne_15_1_20161022",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909530_ne_15_1_20161022",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909530_ne_15_1_20161022.tif",
+        "metadata_sha256": "5864de3b20dfc45f00dd372afa54f5226b209150df38ab80fe0a41b1166e5bd1",
+        "image": "chips/H003-before-545a29faf1b9.png",
+        "image_sha256": "1c9244cbf21d917c7eb9839f1c434ce410ec3dea1c07a9006b7cc4b48bec1a9c",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-11-26",
+        "item_id": "tx_m_2909530_ne_15_060_20181126_20190428",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909530_ne_15_060_20181126_20190428",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909530_ne_15_060_20181126_20190428.tif",
+        "metadata_sha256": "6cd695f71dd2ceafe6072357b66d79a7480095a2c13c0282632a62211bfc255d",
+        "image": "chips/H003-after-545a29faf1b9.png",
+        "image_sha256": "4eee932122bd19ea4134deda9e0a603531be67db3024e173aa8d8ace11408209",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "62091bd4da342025d26fa49b8912c16ff88de7059752d5aae301612b9b73208b"
+    },
+    {
+      "id": "H004",
+      "cover": "agriculture",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.496869/-95.309991",
+      "status": "ready",
+      "before": {
+        "date": "2016-10-22",
+        "item_id": "tx_m_2909530_se_15_1_20161022",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909530_se_15_1_20161022",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909530_se_15_1_20161022.tif",
+        "metadata_sha256": "9d4f35150a98c55f80c75cc620445e9cdcf19498246b69f8fd23d2a06f5af29e",
+        "image": "chips/H004-before-7093c702813f.png",
+        "image_sha256": "3b7d70b85cae9e6e5e05eb5bafa2f2c4197b61feb48e4a00fa074d38d2931560",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-12-10",
+        "item_id": "tx_m_2909538_ne_15_060_20181210_20190503",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909538_ne_15_060_20181210_20190503",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909538_ne_15_060_20181210_20190503.tif",
+        "metadata_sha256": "2c6e3f4e72e2f7b826ae791be9e7de90bb69e420373cd2d293434752ffd3bd36",
+        "image": "chips/H004-after-7093c702813f.png",
+        "image_sha256": "374dadbefa5fc00c2e99117947db02da5ef1aabb5584e66f6acdeb9bab0057f9",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "aabe8014fd2198e45a0415534e65c43b975aa13b82af19d6b8a60457baedce5e"
+    },
+    {
+      "id": "H005",
+      "cover": "agriculture",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.476799/-95.281079",
+      "status": "ready",
+      "before": {
+        "date": "2016-10-22",
+        "item_id": "tx_m_2909538_ne_15_1_20161022",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909538_ne_15_1_20161022",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909538_ne_15_1_20161022.tif",
+        "metadata_sha256": "aa0a7e6a591e7ea81aa2d2e7c0efdd7a3ea2df606db97e4948a12be3420d9f55",
+        "image": "chips/H005-before-e0826e16b705.png",
+        "image_sha256": "e8d9c8e32f415c1ebea638d500cfaab144330dfb3e6029a718a2222330360564",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-12-10",
+        "item_id": "tx_m_2909538_ne_15_060_20181210_20190503",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909538_ne_15_060_20181210_20190503",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909538_ne_15_060_20181210_20190503.tif",
+        "metadata_sha256": "2c6e3f4e72e2f7b826ae791be9e7de90bb69e420373cd2d293434752ffd3bd36",
+        "image": "chips/H005-after-e0826e16b705.png",
+        "image_sha256": "69cc8aee9ced90cadf312feea83d486c02f1e4d4aa6766bef966c68a78239d60",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "c313446321a0fede957b38ca2b7c8bc020562b44d49fdb3550d1ef0e7fbe9bde"
+    },
+    {
+      "id": "H006",
+      "cover": "agriculture",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.587230/-95.151027",
+      "status": "ready",
+      "before": {
+        "date": "2016-09-28",
+        "item_id": "tx_m_2909531_ne_15_1_20160928",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_ne_15_1_20160928",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909531_ne_15_1_20160928.tif",
+        "metadata_sha256": "564287089894d361142d922ce3987bd6888fd159f9b9241765ca0916fbd0b498",
+        "image": "chips/H006-before-b514f941464c.png",
+        "image_sha256": "ec34bf74f768db19b3c4ad22fd3541fe537be3a70da317e058993e249a546d26",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-11-26",
+        "item_id": "tx_m_2909531_ne_15_060_20181126_20190428",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_ne_15_060_20181126_20190428",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909531_ne_15_060_20181126_20190428.tif",
+        "metadata_sha256": "0ddd3efb8ce7f7fe86c985dbbef18d0ea7473e0724eedf30bf2b46029ef3fe5a",
+        "image": "chips/H006-after-b514f941464c.png",
+        "image_sha256": "e3c4b9b4e9d1870dd00231af9c4616c3211c166f75ee9486dfd69892bdb22c2b",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "48047a6ffce5b729bbbb49c97ec8a690ced9903911739fa0acbab45a0926c2aa"
+    },
+    {
+      "id": "H007",
+      "cover": "agriculture",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.492904/-95.288864",
+      "status": "ready",
+      "before": {
+        "date": "2016-10-22",
+        "item_id": "tx_m_2909538_ne_15_1_20161022",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909538_ne_15_1_20161022",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909538_ne_15_1_20161022.tif",
+        "metadata_sha256": "aa0a7e6a591e7ea81aa2d2e7c0efdd7a3ea2df606db97e4948a12be3420d9f55",
+        "image": "chips/H007-before-15b853eb40ba.png",
+        "image_sha256": "f76399e787768d26e28b40627d52f187f53f13c056f8b2d28fbc339bb929077e",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-12-10",
+        "item_id": "tx_m_2909538_ne_15_060_20181210_20190503",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909538_ne_15_060_20181210_20190503",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909538_ne_15_060_20181210_20190503.tif",
+        "metadata_sha256": "2c6e3f4e72e2f7b826ae791be9e7de90bb69e420373cd2d293434752ffd3bd36",
+        "image": "chips/H007-after-15b853eb40ba.png",
+        "image_sha256": "ce54a37638e8e4f09637643f2b88237ee86bb7770ed86857c876388cf93ec4a5",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "62e2dae5d8a6ce08b868353ecf9394a23ba9ff17cafc661817cf4f0a73d92e5d"
+    },
+    {
+      "id": "H008",
+      "cover": "agriculture",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.480781/-95.237862",
+      "status": "ready",
+      "before": {
+        "date": "2016-10-22",
+        "item_id": "tx_m_2909539_nw_15_1_20161022",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909539_nw_15_1_20161022",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909539_nw_15_1_20161022.tif",
+        "metadata_sha256": "a948114ad6a7dabf166695f3f1fff01185565dbe507d254b08ca0764f362bfe7",
+        "image": "chips/H008-before-a794892ef87c.png",
+        "image_sha256": "c1babe37361a2122da455215c952b4f17a9c25d326ffd0775238bc9ccf544ab7",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-12-10",
+        "item_id": "tx_m_2909539_nw_15_060_20181210_20190503",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909539_nw_15_060_20181210_20190503",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909539_nw_15_060_20181210_20190503.tif",
+        "metadata_sha256": "a34f8f7f5cc1aed5ebfcb560605ac68660ec32246574404f4c2bb51796bd08c6",
+        "image": "chips/H008-after-a794892ef87c.png",
+        "image_sha256": "efdbd573b4a4573b6dc33e055dcf971db2d360b27f1c8d03b3eabf1be7e49d3b",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "986b28ca9f0ef421fac6ec7915b73d324857b5cdd6b1c24547d2fdd713010891"
+    },
+    {
+      "id": "H009",
+      "cover": "forest",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.579366/-95.358930",
+      "status": "ready",
+      "before": {
+        "date": "2016-10-10",
+        "item_id": "tx_m_2909530_nw_15_1_20161010",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909530_nw_15_1_20161010",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909530_nw_15_1_20161010.tif",
+        "metadata_sha256": "9a9834f636d6108ee51b2c904dc2ef739e53dd30ffdd5fb7966f6911774b105e",
+        "image": "chips/H009-before-e912eab1c634.png",
+        "image_sha256": "09fe83dc1599a51ec16e70b5fe09daebe736eac082d3701f1daa268e921da6ab",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-12-04",
+        "item_id": "tx_m_2909530_nw_15_060_20181204_20190428",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909530_nw_15_060_20181204_20190428",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909530_nw_15_060_20181204_20190428.tif",
+        "metadata_sha256": "3fcdd0b8e7f663811ccb38efca7d18a74c4fe041f3e6d04cae34f8d55d32c4cb",
+        "image": "chips/H009-after-e912eab1c634.png",
+        "image_sha256": "845d505900b20e4c37c5259e41372de7046a1067e4852924f14d5d40749ceee7",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "be082a338f7fcb0a2416d64be60fb280df5397973da628954722165be34d7ed5"
+    },
+    {
+      "id": "H010",
+      "cover": "forest",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.550620/-95.269116",
+      "status": "ready",
+      "before": {
+        "date": "2016-10-22",
+        "item_id": "tx_m_2909530_se_15_1_20161022",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909530_se_15_1_20161022",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909530_se_15_1_20161022.tif",
+        "metadata_sha256": "9d4f35150a98c55f80c75cc620445e9cdcf19498246b69f8fd23d2a06f5af29e",
+        "image": "chips/H010-before-64dcbeda983c.png",
+        "image_sha256": "1a6adfaa25ffdbf93107c07bca6cd54bf36df9ebde10d8a5a11ebbb164358e11",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-12-10",
+        "item_id": "tx_m_2909530_se_15_060_20181210_20190428",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909530_se_15_060_20181210_20190428",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909530_se_15_060_20181210_20190428.tif",
+        "metadata_sha256": "3fb5595227a6f65b6de363ac8c49baa1e85d3d4490920f8c339ce5d964c0aa9f",
+        "image": "chips/H010-after-64dcbeda983c.png",
+        "image_sha256": "a9b07ec1e3e518c3f29021a171e5a08b5607e1d3458e6fd2ca70c46bc7e9e32f",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "cdcbe5a52aabba6755c3219f0e61abb6fa7a716caa9a245365d66570fc0098db"
+    },
+    {
+      "id": "H011",
+      "cover": "forest",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.624148/-95.076225",
+      "status": "ready",
+      "before": {
+        "date": "2016-09-28",
+        "item_id": "tx_m_2909524_sw_15_1_20160928",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909524_sw_15_1_20160928",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909524_sw_15_1_20160928.tif",
+        "metadata_sha256": "a98b3eaa2ee741476f6eec7f2300ba3e5d61b53bcaa0908666f1f459b4da4c0b",
+        "image": "chips/H011-before-07dbdb987a74.png",
+        "image_sha256": "c30cecad1aacff536e22cf0e4054217d5e89071d9302dae79e65c0289d9ed60a",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-11-26",
+        "item_id": "tx_m_2909524_sw_15_060_20181126_20190428",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909524_sw_15_060_20181126_20190428",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909524_sw_15_060_20181126_20190428.tif",
+        "metadata_sha256": "7894185b66ff8a78b08f44f975ca9a20871085fbcbe73999174f8d503ff2b182",
+        "image": "chips/H011-after-07dbdb987a74.png",
+        "image_sha256": "9eb6e543da019c0952acd50198ed26475400c574b4ffd91e7a45a851d06ee780",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "d6473dac8aa1ebd2a73f251064b507c054fb4ac49213d13fd32c85e043d3dcb3"
+    },
+    {
+      "id": "H012",
+      "cover": "forest",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.501429/-95.167774",
+      "status": "no catalogue pair"
+    },
+    {
+      "id": "H013",
+      "cover": "forest",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.504839/-95.223540",
+      "status": "ready",
+      "before": {
+        "date": "2016-10-22",
+        "item_id": "tx_m_2909531_sw_15_1_20161022",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_sw_15_1_20161022",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909531_sw_15_1_20161022.tif",
+        "metadata_sha256": "ee0785f054df7ac9c7929a07fe425741629ab6844cb773da3b5243479d5043dc",
+        "image": "chips/H013-before-596334cd33e2.png",
+        "image_sha256": "c73a7fbc50ca202cceaf32980b2d546ae92c0c120324f0616c430080ca9e7183",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-12-10",
+        "item_id": "tx_m_2909531_sw_15_060_20181210_20190428",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_sw_15_060_20181210_20190428",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909531_sw_15_060_20181210_20190428.tif",
+        "metadata_sha256": "808d4579397a6ab27e105250433b60e0c66926c8abe99f1bafa4650a0302eadd",
+        "image": "chips/H013-after-596334cd33e2.png",
+        "image_sha256": "370a72216db58438a59c744df19feb4cc57a06ae0fe3aba73ff720034b30dd8e",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "432b8036992e30a8a8910028d231253ba9885484dd8c6dbd2ddf390e58f5b83e"
+    },
+    {
+      "id": "H014",
+      "cover": "forest",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.586233/-95.007320",
+      "status": "ready",
+      "before": {
+        "date": "2016-09-28",
+        "item_id": "tx_m_2909532_ne_15_1_20160928",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909532_ne_15_1_20160928",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909532_ne_15_1_20160928.tif",
+        "metadata_sha256": "ef0c620642f78b477ff99d2fbbaa75aa1e81a54f2451013fd16f06959b3253e8",
+        "image": "chips/H014-before-0f05161b1ee3.png",
+        "image_sha256": "8052a6b83851ccaa21376389d63dcea57665359385eca8d8761b5480e45848da",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-11-20",
+        "item_id": "tx_m_2909532_ne_15_060_20181120_20190428",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909532_ne_15_060_20181120_20190428",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909532_ne_15_060_20181120_20190428.tif",
+        "metadata_sha256": "84378b7459621b96a1f8051af119223b577ebde8403d4a492c3205b0db345e8f",
+        "image": "chips/H014-after-0f05161b1ee3.png",
+        "image_sha256": "83b37dbc81304f18514b5b626cfc843adec647364a6bf25846a108905614ed53",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "88482ddae55ffdd65201c70b389ccb7f7714ce0e89744e3d8167e10ce3f8be7c"
+    },
+    {
+      "id": "H015",
+      "cover": "forest",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.601439/-95.074520",
+      "status": "ready",
+      "before": {
+        "date": "2016-09-28",
+        "item_id": "tx_m_2909532_nw_15_1_20160928",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909532_nw_15_1_20160928",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909532_nw_15_1_20160928.tif",
+        "metadata_sha256": "bb343f70ba9a28dc30597aa490991e07b2f5d4f6c3827963d705810fca92df25",
+        "image": "chips/H015-before-dac530451ec4.png",
+        "image_sha256": "88e12fa9eeb5150672f0ee414b874c9b74a77f6deb36d1a8a7378358ecef5019",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-11-26",
+        "item_id": "tx_m_2909532_nw_15_060_20181126_20190428",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909532_nw_15_060_20181126_20190428",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909532_nw_15_060_20181126_20190428.tif",
+        "metadata_sha256": "0c2df7540c6b21d94a2c68228a8474b0be63f6e59a3a19c7fd5c10bb27d8dcd9",
+        "image": "chips/H015-after-dac530451ec4.png",
+        "image_sha256": "14b63d2815cd1975b325ed4c59ceaffc5ebf75a8d1eaeaaa8b520677f6809901",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "7d5f738cb9e9c33a8d0a1917e6944f596273462a7befa2873c731f4ee5ee95bc"
+    },
+    {
+      "id": "H016",
+      "cover": "forest",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.518462/-95.185467",
+      "status": "ready",
+      "before": {
+        "date": "2016-10-22",
+        "item_id": "tx_m_2909531_sw_15_1_20161022",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_sw_15_1_20161022",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909531_sw_15_1_20161022.tif",
+        "metadata_sha256": "ee0785f054df7ac9c7929a07fe425741629ab6844cb773da3b5243479d5043dc",
+        "image": "chips/H016-before-034f1feac606.png",
+        "image_sha256": "a993e6d1e1a588f605684d3320394623e99a696f8b44e7cd71b64b8a678165d2",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-12-10",
+        "item_id": "tx_m_2909531_se_15_060_20181210_20190428",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_se_15_060_20181210_20190428",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909531_se_15_060_20181210_20190428.tif",
+        "metadata_sha256": "c54a31d5efe483a918d246370081563988068c5f77a3ef0d1eeeb16f1bccb379",
+        "image": "chips/H016-after-034f1feac606.png",
+        "image_sha256": "7361b4cc50b3f6697235761209532f82272f4708e8627b67c0eb592fb2eaa84d",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "8c46a5f6b94cb825b5140d0b56b5bc03b02f8ab5e0458cc4b877af45fd717083"
+    },
+    {
+      "id": "H017",
+      "cover": "grassland",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.610097/-95.142840",
+      "status": "ready",
+      "before": {
+        "date": "2016-09-28",
+        "item_id": "tx_m_2909531_ne_15_1_20160928",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_ne_15_1_20160928",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909531_ne_15_1_20160928.tif",
+        "metadata_sha256": "564287089894d361142d922ce3987bd6888fd159f9b9241765ca0916fbd0b498",
+        "image": "chips/H017-before-165f476f131f.png",
+        "image_sha256": "0ccfd1531244935408d7c1d387064f62453f156a5362c88a556c8585dd231d36",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-11-26",
+        "item_id": "tx_m_2909531_ne_15_060_20181126_20190428",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_ne_15_060_20181126_20190428",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909531_ne_15_060_20181126_20190428.tif",
+        "metadata_sha256": "0ddd3efb8ce7f7fe86c985dbbef18d0ea7473e0724eedf30bf2b46029ef3fe5a",
+        "image": "chips/H017-after-165f476f131f.png",
+        "image_sha256": "2eafb2170c5943f2f5c2afbc6d3b046d5530935a27da91218476850b8759554d",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "5918b9a79dea433ffb6c66b912be5e7317235fb7d747c83df82fb789bc0b19f7"
+    },
+    {
+      "id": "H018",
+      "cover": "grassland",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.523105/-95.098915",
+      "status": "no catalogue pair"
+    },
+    {
+      "id": "H019",
+      "cover": "grassland",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.527726/-95.080442",
+      "status": "no catalogue pair"
+    },
+    {
+      "id": "H020",
+      "cover": "grassland",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.505077/-95.143099",
+      "status": "no catalogue pair"
+    },
+    {
+      "id": "H021",
+      "cover": "grassland",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.572217/-95.073922",
+      "status": "ready",
+      "before": {
+        "date": "2016-09-28",
+        "item_id": "tx_m_2909532_nw_15_1_20160928",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909532_nw_15_1_20160928",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909532_nw_15_1_20160928.tif",
+        "metadata_sha256": "bb343f70ba9a28dc30597aa490991e07b2f5d4f6c3827963d705810fca92df25",
+        "image": "chips/H021-before-a9b3c90cd6cb.png",
+        "image_sha256": "08e04c2e3cfc9239a90ec0cd4a149e3007bef126a0b06bb8283cfa74d8767382",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-11-26",
+        "item_id": "tx_m_2909532_nw_15_060_20181126_20190428",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909532_nw_15_060_20181126_20190428",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909532_nw_15_060_20181126_20190428.tif",
+        "metadata_sha256": "0c2df7540c6b21d94a2c68228a8474b0be63f6e59a3a19c7fd5c10bb27d8dcd9",
+        "image": "chips/H021-after-a9b3c90cd6cb.png",
+        "image_sha256": "4092a379eae535cc8dcd451830c25fc9474bb18cd01d42e2d222926596b57203",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "bfc64f97c57ea7514c1935b6de4ddf8e0919c30c0c0b01d069da377fbc994656"
+    },
+    {
+      "id": "H022",
+      "cover": "herbaceous_wetland",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.675341/-94.985532",
+      "status": "ready",
+      "before": {
+        "date": "2016-09-28",
+        "item_id": "tx_m_2909417_sw_15_1_20160928",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909417_sw_15_1_20160928",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29094/m_2909417_sw_15_1_20160928.tif",
+        "metadata_sha256": "d06dd082bef229bec17e90b656de8209f97c21f82549b8601a4bc99fb5ed8662",
+        "image": "chips/H022-before-45aeadfb9b11.png",
+        "image_sha256": "7ed6f018d62e80d608f704c38b513a613489634c55046a96d4e5fd122e4249c8",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-11-20",
+        "item_id": "tx_m_2909417_sw_15_060_20181120_20190503",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909417_sw_15_060_20181120_20190503",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29094/m_2909417_sw_15_060_20181120_20190503.tif",
+        "metadata_sha256": "4c6040e9936c7b43630e3fd08861b4e6bb6f697256620b96a298ff03007756c0",
+        "image": "chips/H022-after-45aeadfb9b11.png",
+        "image_sha256": "c1966b24b8d03dc0e40286c3b689b9acd05843b229699ad32daa236c511c87ee",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "71b7e75c2933db14bbfd3676dd14763a53d4d891fe56a5de0704eaf0a22ed68f"
+    },
+    {
+      "id": "H023",
+      "cover": "herbaceous_wetland",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.560933/-95.170282",
+      "status": "ready",
+      "before": {
+        "date": "2016-09-28",
+        "item_id": "tx_m_2909531_ne_15_1_20160928",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_ne_15_1_20160928",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909531_ne_15_1_20160928.tif",
+        "metadata_sha256": "564287089894d361142d922ce3987bd6888fd159f9b9241765ca0916fbd0b498",
+        "image": "chips/H023-before-d29a5bfb1040.png",
+        "image_sha256": "c18fbbbb976c04dd979a27dc493c7ae865e3a882b01efa4eaf62d80bf9719035",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-11-26",
+        "item_id": "tx_m_2909531_ne_15_060_20181126_20190428",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_ne_15_060_20181126_20190428",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909531_ne_15_060_20181126_20190428.tif",
+        "metadata_sha256": "0ddd3efb8ce7f7fe86c985dbbef18d0ea7473e0724eedf30bf2b46029ef3fe5a",
+        "image": "chips/H023-after-d29a5bfb1040.png",
+        "image_sha256": "a40d766a21406b196ff8ca36ac6023e9a920b7916e2a84c3189be792ee358404",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "d5824a8f8adcbf2cc8913d9ce99179fe5e241da1ce15cd0593028f099a50d914"
+    },
+    {
+      "id": "H024",
+      "cover": "herbaceous_wetland",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.599240/-95.006339",
+      "status": "ready",
+      "before": {
+        "date": "2016-09-28",
+        "item_id": "tx_m_2909532_ne_15_1_20160928",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909532_ne_15_1_20160928",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909532_ne_15_1_20160928.tif",
+        "metadata_sha256": "ef0c620642f78b477ff99d2fbbaa75aa1e81a54f2451013fd16f06959b3253e8",
+        "image": "chips/H024-before-e48906e93e3b.png",
+        "image_sha256": "1dc637cc0afc62ca57f8d4ac3deb18312a29fd33be1d98326f3f27d012ff9a0a",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-11-20",
+        "item_id": "tx_m_2909532_ne_15_060_20181120_20190428",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909532_ne_15_060_20181120_20190428",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909532_ne_15_060_20181120_20190428.tif",
+        "metadata_sha256": "84378b7459621b96a1f8051af119223b577ebde8403d4a492c3205b0db345e8f",
+        "image": "chips/H024-after-e48906e93e3b.png",
+        "image_sha256": "2df02c9f08c1c150f488d49c2cfda6749114aa34be59aabfcd2f6f515a1d4ae0",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "f2e8da06d52d940e17f1831e7f9dd79d94c939626e9a90cffd47598906453c98"
+    },
+    {
+      "id": "H025",
+      "cover": "herbaceous_wetland",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.597419/-95.054617",
+      "status": "ready",
+      "before": {
+        "date": "2016-09-28",
+        "item_id": "tx_m_2909532_ne_15_1_20160928",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909532_ne_15_1_20160928",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909532_ne_15_1_20160928.tif",
+        "metadata_sha256": "ef0c620642f78b477ff99d2fbbaa75aa1e81a54f2451013fd16f06959b3253e8",
+        "image": "chips/H025-before-6cca4ea875ce.png",
+        "image_sha256": "b757c84437be9aad4df33c684496f2c58d8b749c71fe2e155e6b5171d18b837d",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-11-20",
+        "item_id": "tx_m_2909532_ne_15_060_20181120_20190428",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909532_ne_15_060_20181120_20190428",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909532_ne_15_060_20181120_20190428.tif",
+        "metadata_sha256": "84378b7459621b96a1f8051af119223b577ebde8403d4a492c3205b0db345e8f",
+        "image": "chips/H025-after-6cca4ea875ce.png",
+        "image_sha256": "582173795d1534ad89807781f3a985dc7368cc1068bd5f97892bbd55022950b9",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "cda2c4cdf2aeb37e001e6d94b22002e5adaa3d614bbe78fa0f205c9bf9fd48e8"
+    },
+    {
+      "id": "H026",
+      "cover": "herbaceous_wetland",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.584379/-95.257485",
+      "status": "ready",
+      "before": {
+        "date": "2016-10-22",
+        "item_id": "tx_m_2909530_ne_15_1_20161022",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909530_ne_15_1_20161022",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909530_ne_15_1_20161022.tif",
+        "metadata_sha256": "5864de3b20dfc45f00dd372afa54f5226b209150df38ab80fe0a41b1166e5bd1",
+        "image": "chips/H026-before-22daba5e09b0.png",
+        "image_sha256": "4fa7dd7b9d3626ebd84d2b2d1832be58443a72c25c9b7274dc2cda04b7d53f86",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-11-26",
+        "item_id": "tx_m_2909530_ne_15_060_20181126_20190428",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909530_ne_15_060_20181126_20190428",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909530_ne_15_060_20181126_20190428.tif",
+        "metadata_sha256": "6cd695f71dd2ceafe6072357b66d79a7480095a2c13c0282632a62211bfc255d",
+        "image": "chips/H026-after-22daba5e09b0.png",
+        "image_sha256": "bddfd4343a6d76ce54c6b2a429a45edd935e1ab9e30877da252c3ea9b0a6fd18",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "f45e90415041574dc52cb8cbcaa7facf9649869116fb99a0f1ac0d3fadd425ff"
+    },
+    {
+      "id": "H027",
+      "cover": "herbaceous_wetland",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.537291/-95.411183",
+      "status": "ready",
+      "before": {
+        "date": "2016-10-10",
+        "item_id": "tx_m_2909529_se_15_1_20161010",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909529_se_15_1_20161010",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909529_se_15_1_20161010.tif",
+        "metadata_sha256": "2bb50a9272ccb7e15a2b4686e4fdf41e492e354dd9e89b75ec683bd41daa78a0",
+        "image": "chips/H027-before-f3623c5d82aa.png",
+        "image_sha256": "4c4c80ad8e1c59213100944af49291f9b8499a0e7706cb38e033a43e5fa32216",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-12-10",
+        "item_id": "tx_m_2909529_se_15_060_20181210_20190428",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909529_se_15_060_20181210_20190428",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909529_se_15_060_20181210_20190428.tif",
+        "metadata_sha256": "0b2136dc49bdd2f0d2adf66ab4bbda7e7bbaa8aed00eb2a98b55343fef70a252",
+        "image": "chips/H027-after-f3623c5d82aa.png",
+        "image_sha256": "114af70987e13aa37694773a5dc6ba6ecdbc2eeb2b443d7b57197d693108da29",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "a5b5a37cabfbe573965aca07e46f4d22f84c09de5c60026ee50d4929d0e0c1e6"
+    },
+    {
+      "id": "H028",
+      "cover": "herbaceous_wetland",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.610396/-95.124262",
+      "status": "ready",
+      "before": {
+        "date": "2016-09-28",
+        "item_id": "tx_m_2909531_ne_15_1_20160928",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_ne_15_1_20160928",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909531_ne_15_1_20160928.tif",
+        "metadata_sha256": "564287089894d361142d922ce3987bd6888fd159f9b9241765ca0916fbd0b498",
+        "image": "chips/H028-before-a3fa2d07da83.png",
+        "image_sha256": "0c0f98e6e2857ce4fe83af8a186940398de9f8c0710e18eddb762152ba9d96d9",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-11-26",
+        "item_id": "tx_m_2909531_ne_15_060_20181126_20190428",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_ne_15_060_20181126_20190428",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909531_ne_15_060_20181126_20190428.tif",
+        "metadata_sha256": "0ddd3efb8ce7f7fe86c985dbbef18d0ea7473e0724eedf30bf2b46029ef3fe5a",
+        "image": "chips/H028-after-a3fa2d07da83.png",
+        "image_sha256": "7abc61880c8455ac04e0b88c564ca7b08f3fa3d3086f8a675e54e404ed79ef74",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "d3168a8672a40759d45c1e7ca1657fbace460dea6006b4881b19aab08b65d038"
+    },
+    {
+      "id": "H029",
+      "cover": "herbaceous_wetland",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.577532/-95.080224",
+      "status": "ready",
+      "before": {
+        "date": "2016-09-28",
+        "item_id": "tx_m_2909532_nw_15_1_20160928",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909532_nw_15_1_20160928",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909532_nw_15_1_20160928.tif",
+        "metadata_sha256": "bb343f70ba9a28dc30597aa490991e07b2f5d4f6c3827963d705810fca92df25",
+        "image": "chips/H029-before-4094605c4523.png",
+        "image_sha256": "ca123ba421facaf7acd18bb2624d3dd8ff76271943ee12a179280e3252e8f2fe",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-11-26",
+        "item_id": "tx_m_2909532_nw_15_060_20181126_20190428",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909532_nw_15_060_20181126_20190428",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909532_nw_15_060_20181126_20190428.tif",
+        "metadata_sha256": "0c2df7540c6b21d94a2c68228a8474b0be63f6e59a3a19c7fd5c10bb27d8dcd9",
+        "image": "chips/H029-after-4094605c4523.png",
+        "image_sha256": "6b19050a2165929388b73aeb4ec15ee9f44ec73d5525efd48ee545d0e487ab46",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "8cd02ed7055f20e04fec46933ea194127e0f41c2067da6df986266b3ae419cd0"
+    },
+    {
+      "id": "H030",
+      "cover": "shrub",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.572451/-95.194060",
+      "status": "ready",
+      "before": {
+        "date": "2016-10-22",
+        "item_id": "tx_m_2909531_nw_15_1_20161022",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_nw_15_1_20161022",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909531_nw_15_1_20161022.tif",
+        "metadata_sha256": "4b2e02ffc759bbba46dfc324a01ccb391f17773ac3d6de440492da3ca29f314c",
+        "image": "chips/H030-before-e3ad5abfe384.png",
+        "image_sha256": "93e4ea42637238b634ebd3cc5d3aa68cffb3eb680f768f8616ca503d70fdd7b6",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-11-26",
+        "item_id": "tx_m_2909531_nw_15_060_20181126_20190428",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_nw_15_060_20181126_20190428",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909531_nw_15_060_20181126_20190428.tif",
+        "metadata_sha256": "6dccf8639ab50c863fad42c902e542ef31d8996f656faa0032ad10f618706ec4",
+        "image": "chips/H030-after-e3ad5abfe384.png",
+        "image_sha256": "517e777f8f393aa13021bb0816fd1106cb88da57439447060c7120a88e30f769",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "90cbe7bb2f29edb86a74a5bf0e47faad499a46143c8c7aa452fceee849b0ad8b"
+    },
+    {
+      "id": "H031",
+      "cover": "shrub",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.563420/-95.342461",
+      "status": "ready",
+      "before": {
+        "date": "2016-10-10",
+        "item_id": "tx_m_2909530_nw_15_1_20161010",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909530_nw_15_1_20161010",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909530_nw_15_1_20161010.tif",
+        "metadata_sha256": "9a9834f636d6108ee51b2c904dc2ef739e53dd30ffdd5fb7966f6911774b105e",
+        "image": "chips/H031-before-14730307341b.png",
+        "image_sha256": "95ff6e0c18a97d757693790aa42120aafd7c58431025a74f32e47aa786a25064",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-12-04",
+        "item_id": "tx_m_2909530_nw_15_060_20181204_20190428",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909530_nw_15_060_20181204_20190428",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909530_nw_15_060_20181204_20190428.tif",
+        "metadata_sha256": "3fcdd0b8e7f663811ccb38efca7d18a74c4fe041f3e6d04cae34f8d55d32c4cb",
+        "image": "chips/H031-after-14730307341b.png",
+        "image_sha256": "2792ef9adf1360d2827d7fbe80234812ccda2b48b2497f7e5fc17465ea06321a",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "1477d85f3829d54677b809292170b72dc740e7720bffb716dcc3372ddc9aa09a"
+    },
+    {
+      "id": "H032",
+      "cover": "shrub",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.600630/-95.192192",
+      "status": "ready",
+      "before": {
+        "date": "2016-10-22",
+        "item_id": "tx_m_2909531_nw_15_1_20161022",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_nw_15_1_20161022",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909531_nw_15_1_20161022.tif",
+        "metadata_sha256": "4b2e02ffc759bbba46dfc324a01ccb391f17773ac3d6de440492da3ca29f314c",
+        "image": "chips/H032-before-87412f2b661c.png",
+        "image_sha256": "659538b3b51726cb44593f1cd2118bef1053dbce29eda561726a709aad0d7cd8",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-11-26",
+        "item_id": "tx_m_2909531_nw_15_060_20181126_20190428",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909531_nw_15_060_20181126_20190428",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909531_nw_15_060_20181126_20190428.tif",
+        "metadata_sha256": "6dccf8639ab50c863fad42c902e542ef31d8996f656faa0032ad10f618706ec4",
+        "image": "chips/H032-after-87412f2b661c.png",
+        "image_sha256": "48888e4bbde8408608f2c4eac86e354a9496dff00d26686ea0081b5723c070d6",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "9c86890e337121fd7d4955f653cf1000690a50d2187501335235f58d492829f9"
+    },
+    {
+      "id": "H033",
+      "cover": "woody_wetland",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.564585/-95.457647",
+      "status": "ready",
+      "before": {
+        "date": "2016-10-10",
+        "item_id": "tx_m_2909529_nw_15_1_20161010",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909529_nw_15_1_20161010",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909529_nw_15_1_20161010.tif",
+        "metadata_sha256": "f64563dc0001dba4f4a7e3f2df988ea30d458ca5efb705e12444fd8205037be4",
+        "image": "chips/H033-before-f8b36aca7f85.png",
+        "image_sha256": "015fb6d29d7dc3402f9c8c7ee3bc0376d904a6545f5813a2306c11cdd756d72d",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-12-04",
+        "item_id": "tx_m_2909529_nw_15_060_20181204_20190428",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909529_nw_15_060_20181204_20190428",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909529_nw_15_060_20181204_20190428.tif",
+        "metadata_sha256": "4d4154e952538ba527d9f41e378d1a63b24b47c35f1d691e423f9b2880c3d2eb",
+        "image": "chips/H033-after-f8b36aca7f85.png",
+        "image_sha256": "a6a99678ebe3cf717f8ae7883b125d300ca131d26ada340c15c10c0708b82850",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "47ed7109d3d29b08bb22befd4dfce6d681bfcf14db6d0eeaf0efbfa1338a8de5"
+    },
+    {
+      "id": "H034",
+      "cover": "woody_wetland",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.535936/-95.039754",
+      "status": "no catalogue pair"
+    },
+    {
+      "id": "H035",
+      "cover": "woody_wetland",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.624785/-95.171650",
+      "status": "ready",
+      "before": {
+        "date": "2016-09-28",
+        "item_id": "tx_m_2909523_se_15_1_20160928",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909523_se_15_1_20160928",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909523_se_15_1_20160928.tif",
+        "metadata_sha256": "bbcc9f28bc0fe19c5391548e59565881e592e75dd85fe768e1da19beb3f6848d",
+        "image": "chips/H035-before-1ce56bfe99e5.png",
+        "image_sha256": "941f697a42750cc27a4011547992ce91111747db6c894d470189f3617d43b342",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-11-26",
+        "item_id": "tx_m_2909523_se_15_060_20181126_20190503",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909523_se_15_060_20181126_20190503",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909523_se_15_060_20181126_20190503.tif",
+        "metadata_sha256": "140ba58750fca85c716933f994d0d601cb074c7a7894b4fc4695e608511f07cf",
+        "image": "chips/H035-after-1ce56bfe99e5.png",
+        "image_sha256": "806d581673bbb948a11306a43bb399fe72b28d8e84cbbd80c63de0aa52b44088",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "d793190ae937a368bcab1d624d169b9dc57b3e06074c9e12cf539b50e6aa96e6"
+    },
+    {
+      "id": "H036",
+      "cover": "woody_wetland",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.623643/-95.039040",
+      "status": "ready",
+      "before": {
+        "date": "2016-09-28",
+        "item_id": "tx_m_2909524_se_15_1_20160928",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909524_se_15_1_20160928",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909524_se_15_1_20160928.tif",
+        "metadata_sha256": "3e50c1e99f0f0ed8aef3152b81c4e193910bd0c9927743101de4249876482b4f",
+        "image": "chips/H036-before-800354622f4f.png",
+        "image_sha256": "c7656c13fb9dd5980a20b140af315dff4dd5baf4fcd805a77dd7150b62441e43",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-11-20",
+        "item_id": "tx_m_2909524_se_15_060_20181120_20190428",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909524_se_15_060_20181120_20190428",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909524_se_15_060_20181120_20190428.tif",
+        "metadata_sha256": "d4431dae814e4457d2d407d60924b6ffa751d41287a18c471b4b97a6a573915f",
+        "image": "chips/H036-after-800354622f4f.png",
+        "image_sha256": "01f61992c2e861ee6ab31fee6840a288f253489e6ca0de9fea95054e8c7884d5",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "53402704f15c436a3d55f4cf468e01da8902c19ce17e8ad4449fd18a0c87b5fb"
+    },
+    {
+      "id": "H037",
+      "cover": "woody_wetland",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.622833/-95.091067",
+      "status": "ready",
+      "before": {
+        "date": "2016-09-28",
+        "item_id": "tx_m_2909524_sw_15_1_20160928",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909524_sw_15_1_20160928",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909524_sw_15_1_20160928.tif",
+        "metadata_sha256": "a98b3eaa2ee741476f6eec7f2300ba3e5d61b53bcaa0908666f1f459b4da4c0b",
+        "image": "chips/H037-before-1b8c0ce03fef.png",
+        "image_sha256": "6aa94bfc0a4022d09319a462a025e1bb8cf710a754f7c65a4cf9d962daa8f227",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-11-26",
+        "item_id": "tx_m_2909532_nw_15_060_20181126_20190428",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909532_nw_15_060_20181126_20190428",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909532_nw_15_060_20181126_20190428.tif",
+        "metadata_sha256": "0c2df7540c6b21d94a2c68228a8474b0be63f6e59a3a19c7fd5c10bb27d8dcd9",
+        "image": "chips/H037-after-1b8c0ce03fef.png",
+        "image_sha256": "feaa2569d002ae1ba23c7f4effe3f041229bb91efc24210e93d3713dfc7c1100",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "a67440f6b80f71478fb384d09bb496fb71e872b324a6c95fa4d6a83059968a1c"
+    },
+    {
+      "id": "H038",
+      "cover": "woody_wetland",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.508642/-95.123371",
+      "status": "no catalogue pair"
+    },
+    {
+      "id": "H039",
+      "cover": "woody_wetland",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.660537/-95.033586",
+      "status": "ready",
+      "before": {
+        "date": "2016-09-28",
+        "item_id": "tx_m_2909524_se_15_1_20160928",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909524_se_15_1_20160928",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29095/m_2909524_se_15_1_20160928.tif",
+        "metadata_sha256": "3e50c1e99f0f0ed8aef3152b81c4e193910bd0c9927743101de4249876482b4f",
+        "image": "chips/H039-before-669a563c9445.png",
+        "image_sha256": "0fccbdacd6a59ba3394d6ca41e02ac58db85173d4668765985576f50cb641019",
+        "coverage": 1.0,
+        "gsd": 1.0
+      },
+      "after": {
+        "date": "2018-11-20",
+        "item_id": "tx_m_2909524_se_15_060_20181120_20190428",
+        "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909524_se_15_060_20181120_20190428",
+        "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29095/m_2909524_se_15_060_20181120_20190428.tif",
+        "metadata_sha256": "d4431dae814e4457d2d407d60924b6ffa751d41287a18c471b4b97a6a573915f",
+        "image": "chips/H039-after-669a563c9445.png",
+        "image_sha256": "11444afeaa774327f4a93b940486489021ed9b0144a9e53e907199d11762d02e",
+        "coverage": 1.0,
+        "gsd": 0.6
+      },
+      "evidence_id": "9575ff859cbe06afabccd9baff39e27855d251dc24dc8f396bc010402d0b3253"
+    },
+    {
+      "id": "H040",
+      "cover": "woody_wetland",
+      "noaa_view": "https://storms.ngs.noaa.gov/storms/harvey/index.html#18/29.527730/-95.009878",
+      "status": "no catalogue pair"
+    }
+  ],
+  "ready": 32
+}

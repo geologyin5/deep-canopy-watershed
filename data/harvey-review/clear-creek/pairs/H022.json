@@ -1,0 +1,43 @@
+{
+  "id": "H022",
+  "key": "45aeadfb9b11d917592654bb9e62804b6f8d1660b5525bad72ac322a853eab6b",
+  "evidence_id": "71b7e75c2933db14bbfd3676dd14763a53d4d891fe56a5de0704eaf0a22ed68f",
+  "source_roster_sha256": "f2ecf219d2cafd43b37cae95d09adf228c6e9e7c16e905664896e7f2c0bb1e01",
+  "grid": {
+    "crs": 32615,
+    "transform": [
+      1.0,
+      0.0,
+      307800.0,
+      0.0,
+      -1.0,
+      3284520.0
+    ],
+    "shape": [
+      120,
+      120
+    ]
+  },
+  "before": {
+    "date": "2016-09-28",
+    "item_id": "tx_m_2909417_sw_15_1_20160928",
+    "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909417_sw_15_1_20160928",
+    "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2016/tx_100cm_2016/29094/m_2909417_sw_15_1_20160928.tif",
+    "metadata_sha256": "d06dd082bef229bec17e90b656de8209f97c21f82549b8601a4bc99fb5ed8662",
+    "image": "chips/H022-before-45aeadfb9b11.png",
+    "image_sha256": "7ed6f018d62e80d608f704c38b513a613489634c55046a96d4e5fd122e4249c8",
+    "coverage": 1.0,
+    "gsd": 1.0
+  },
+  "after": {
+    "date": "2018-11-20",
+    "item_id": "tx_m_2909417_sw_15_060_20181120_20190503",
+    "item_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tx_m_2909417_sw_15_060_20181120_20190503",
+    "asset": "https://naipeuwest.blob.core.windows.net/naip/v002/tx/2018/tx_060cm_2018/29094/m_2909417_sw_15_060_20181120_20190503.tif",
+    "metadata_sha256": "4c6040e9936c7b43630e3fd08861b4e6bb6f697256620b96a298ff03007756c0",
+    "image": "chips/H022-after-45aeadfb9b11.png",
+    "image_sha256": "c1966b24b8d03dc0e40286c3b689b9acd05843b229699ad32daa236c511c87ee",
+    "coverage": 1.0,
+    "gsd": 0.6
+  }
+}

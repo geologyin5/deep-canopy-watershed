@@ -1,0 +1,87 @@
+name: Multi-disturbance research
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/multi-event.yml']
+  schedule:
+    - cron: '12 2,8,14,20 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: watershed-archive-writes
+  cancel-in-progress: false
+jobs:
+  compare:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 59
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-satellite.txt
+      - name: Validate research methods
+        run: python -m unittest discover -s tests -v
+      - name: Collect up to five missing event quarters
+        timeout-minutes: 32
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          path=data/satellite/clear-creek
+          periods=$(python -m scripts.multi_event --plan-satellite --limit 5)
+          for period in $periods; do
+            if timeout --kill-after=15s 6m python -m scripts.collect_satellite --period "$period" --backfill 0; then
+              git add -- "$path"
+              if ! git diff --cached --quiet; then
+                git commit -m "Archive event comparison quarter $period"
+                git pull --rebase origin main
+                git push origin HEAD:main
+              fi
+              echo "- $period: archived or explicitly resolved." >> "$GITHUB_STEP_SUMMARY"
+            else
+              git restore --worktree -- "$path"
+              git clean -f -- "$path/"
+              echo "::warning::Quarter $period did not finish; will retry."
+            fi
+          done
+      - name: Collect up to two missing pre-event land cover snapshots
+        timeout-minutes: 12
+        shell: bash
+        run: |
+          set -euo pipefail
+          path=data/land-cover-service/clear-creek
+          years=$(python -m scripts.multi_event --plan-cover --limit 2)
+          for year in $years; do
+            if timeout --kill-after=15s 5m python -m scripts.land_cover_service --year "$year"; then
+              git add -- "$path/$year.npz" "$path/manifest.json"
+              if ! git diff --cached --quiet; then
+                git commit -m "Archive pre-event land-cover snapshot $year"
+                git pull --rebase origin main
+                git push origin HEAD:main
+              fi
+              echo "- $year: service snapshot; release unpinned." >> "$GITHUB_STEP_SUMMARY"
+            else
+              git restore --worktree -- "$path"
+              git clean -f -- "$path/"
+              echo "::warning::Land cover $year unavailable; no substitute class."
+            fi
+          done
+      - name: Matched disturbance, CDR and memory comparisons
+        timeout-minutes: 9
+        shell: bash
+        run: |
+          set -euo pipefail
+          timeout --kill-after=15s 8m python -m scripts.multi_event
+          git add data/multi-event/clear-creek/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish multi-event comparisons and spatial holdout results'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+          python -c 'import json; d=json.load(open("data/multi-event/clear-creek/summary.json")); print("\n".join("- "+e["title"]+": "+e["status"] for e in d["events"]))' >> "$GITHUB_STEP_SUMMARY"

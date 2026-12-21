@@ -69,7 +69,8 @@ class LandscapeTests(unittest.TestCase):
     def test_real_build_no_fabrication(self):
         with tempfile.TemporaryDirectory() as tmp:
             r=build(ROOT,config(),Path(tmp))
-            self.assertEqual(len(r["events"]),5)
+            self.assertEqual({e["id"] for e in r["events"]}, {"ike-2008","drought-2011","harvey-2017","freeze-2021","drought-2023","beryl-2024"})
+            self.assertEqual(len(r["events"]),len(config()["events"]))
             for e in r["events"]:
                 if len(e["available"])!=3:self.assertEqual(e["rows"],[])
             self.assertTrue((Path(tmp)/"report.json").is_file())

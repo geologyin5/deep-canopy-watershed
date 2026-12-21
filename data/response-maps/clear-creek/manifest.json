@@ -1,0 +1,778 @@
+{
+  "scope": "Exploratory spectral response classifications, not ecological resilience, risk forecasting or hazard exposure maps. Native systematic 120 m sample centers with valid dry pre/event/following same-quarter observations and positive fixed 1990–1994 seasonal CDR reference. High resistance = event CDR >=0.95; following-year condition near or above pre = following score minus pre >= -0.05. This includes stable centers without initial loss; not a measured recovery rate. Per-event maps include the 2021 Q1 freeze separately; multi-event comparisons use only the five Q3 events on identical complete centers. Overlapping 2023 drought and 2024 Beryl triplets form one group; no independence assumed. A group counts as high resistance only if every event in it reaches the threshold. A group counts as deficit if any following-year score is more than 0.05 below its own pre-event score. Group loss sums the largest positive pre-to-event loss in each group, avoiding double counting overlapping events; this is a diagnostic in score units, not accumulated physical damage. The display uses 600 m noninterpolated blocks of sample centers, dominant class or count with ties marked mixed; group loss displayed as center mean. No wall-to-wall area inference; missing centers are masked. Fixed threshold sensitivity is descriptive, not tuned.",
+  "reference": "ref_1990_1994",
+  "classes": {
+    "1": "High CDR · near/above pre",
+    "2": "Low CDR · near/above pre",
+    "3": "High CDR · lingering deficit",
+    "4": "Low CDR · lingering deficit"
+  },
+  "events": [
+    {
+      "event": "ike-2008",
+      "title": "Hurricane Ike",
+      "periods": [
+        "2007-Q3",
+        "2008-Q3",
+        "2009-Q3"
+      ],
+      "status": "ready",
+      "layer": "event_ike-2008",
+      "n": 34979,
+      "counts": {
+        "1": 8119,
+        "2": 7978,
+        "3": 12347,
+        "4": 6535
+      }
+    },
+    {
+      "event": "drought-2011",
+      "title": "2011 dry year (summer comparison)",
+      "periods": [
+        "2010-Q3",
+        "2011-Q3",
+        "2012-Q3"
+      ],
+      "status": "ready",
+      "layer": "event_drought-2011",
+      "n": 34662,
+      "counts": {
+        "1": 3556,
+        "2": 23521,
+        "3": 823,
+        "4": 6762
+      }
+    },
+    {
+      "event": "harvey-2017",
+      "title": "Hurricane Harvey",
+      "periods": [
+        "2016-Q3",
+        "2017-Q3",
+        "2018-Q3"
+      ],
+      "status": "ready",
+      "layer": "event_harvey-2017",
+      "n": 33831,
+      "counts": {
+        "1": 18441,
+        "2": 9980,
+        "3": 3632,
+        "4": 1778
+      }
+    },
+    {
+      "event": "freeze-2021",
+      "title": "February 2021 freeze",
+      "periods": [
+        "2020-Q1",
+        "2021-Q1",
+        "2022-Q1"
+      ],
+      "status": "ready",
+      "layer": "event_freeze-2021",
+      "n": 39246,
+      "counts": {
+        "1": 8417,
+        "2": 22669,
+        "3": 1847,
+        "4": 6313
+      }
+    },
+    {
+      "event": "drought-2023",
+      "title": "2023 summer drought and heat",
+      "periods": [
+        "2022-Q3",
+        "2023-Q3",
+        "2024-Q3"
+      ],
+      "status": "ready",
+      "layer": "event_drought-2023",
+      "n": 37913,
+      "counts": {
+        "1": 9038,
+        "2": 24238,
+        "3": 1625,
+        "4": 3012
+      }
+    },
+    {
+      "event": "beryl-2024",
+      "title": "Hurricane Beryl",
+      "periods": [
+        "2023-Q3",
+        "2024-Q3",
+        "2025-Q3"
+      ],
+      "status": "ready",
+      "layer": "event_beryl-2024",
+      "n": 37302,
+      "counts": {
+        "1": 20993,
+        "2": 15075,
+        "3": 625,
+        "4": 609
+      }
+    }
+  ],
+  "cohort": {
+    "groups": [
+      [
+        "ike-2008"
+      ],
+      [
+        "drought-2011"
+      ],
+      [
+        "harvey-2017"
+      ],
+      [
+        "beryl-2024",
+        "drought-2023"
+      ]
+    ],
+    "status": "ready",
+    "counts": {
+      "high_groups": {
+        "n": 25834,
+        "counts": {
+          "0": 6792,
+          "1": 4833,
+          "2": 7536,
+          "3": 4412,
+          "4": 2261
+        }
+      },
+      "deficit_groups": {
+        "n": 25834,
+        "counts": {
+          "0": 7061,
+          "1": 11627,
+          "2": 5800,
+          "3": 1231,
+          "4": 115
+        }
+      },
+      "group_loss": {
+        "n": 25834,
+        "mean": 0.3113318085670471,
+        "max": 1.6529393196105957
+      }
+    }
+  },
+  "sensitivity": [
+    {
+      "event": "ike-2008",
+      "resistance_threshold": 0.9,
+      "deficit_tolerance": 0.05,
+      "n": 34979,
+      "counts": {
+        "1": 9175,
+        "2": 6922,
+        "3": 13908,
+        "4": 4974
+      }
+    },
+    {
+      "event": "ike-2008",
+      "resistance_threshold": 0.95,
+      "deficit_tolerance": 0.025,
+      "n": 34979,
+      "counts": {
+        "1": 5084,
+        "2": 6003,
+        "3": 15382,
+        "4": 8510
+      }
+    },
+    {
+      "event": "ike-2008",
+      "resistance_threshold": 0.95,
+      "deficit_tolerance": 0.05,
+      "n": 34979,
+      "counts": {
+        "1": 8119,
+        "2": 7978,
+        "3": 12347,
+        "4": 6535
+      }
+    },
+    {
+      "event": "ike-2008",
+      "resistance_threshold": 0.95,
+      "deficit_tolerance": 0.1,
+      "n": 34979,
+      "counts": {
+        "1": 13914,
+        "2": 10857,
+        "3": 6552,
+        "4": 3656
+      }
+    },
+    {
+      "event": "ike-2008",
+      "resistance_threshold": 0.98,
+      "deficit_tolerance": 0.05,
+      "n": 34979,
+      "counts": {
+        "1": 7209,
+        "2": 8888,
+        "3": 10996,
+        "4": 7886
+      }
+    },
+    {
+      "event": "drought-2011",
+      "resistance_threshold": 0.9,
+      "deficit_tolerance": 0.05,
+      "n": 34662,
+      "counts": {
+        "1": 5126,
+        "2": 21951,
+        "3": 1188,
+        "4": 6397
+      }
+    },
+    {
+      "event": "drought-2011",
+      "resistance_threshold": 0.95,
+      "deficit_tolerance": 0.025,
+      "n": 34662,
+      "counts": {
+        "1": 2857,
+        "2": 19715,
+        "3": 1522,
+        "4": 10568
+      }
+    },
+    {
+      "event": "drought-2011",
+      "resistance_threshold": 0.95,
+      "deficit_tolerance": 0.05,
+      "n": 34662,
+      "counts": {
+        "1": 3556,
+        "2": 23521,
+        "3": 823,
+        "4": 6762
+      }
+    },
+    {
+      "event": "drought-2011",
+      "resistance_threshold": 0.95,
+      "deficit_tolerance": 0.1,
+      "n": 34662,
+      "counts": {
+        "1": 4079,
+        "2": 27122,
+        "3": 300,
+        "4": 3161
+      }
+    },
+    {
+      "event": "drought-2011",
+      "resistance_threshold": 0.98,
+      "deficit_tolerance": 0.05,
+      "n": 34662,
+      "counts": {
+        "1": 2789,
+        "2": 24288,
+        "3": 650,
+        "4": 6935
+      }
+    },
+    {
+      "event": "harvey-2017",
+      "resistance_threshold": 0.9,
+      "deficit_tolerance": 0.05,
+      "n": 33831,
+      "counts": {
+        "1": 19775,
+        "2": 8646,
+        "3": 3881,
+        "4": 1529
+      }
+    },
+    {
+      "event": "harvey-2017",
+      "resistance_threshold": 0.95,
+      "deficit_tolerance": 0.025,
+      "n": 33831,
+      "counts": {
+        "1": 16573,
+        "2": 9192,
+        "3": 5500,
+        "4": 2566
+      }
+    },
+    {
+      "event": "harvey-2017",
+      "resistance_threshold": 0.95,
+      "deficit_tolerance": 0.05,
+      "n": 33831,
+      "counts": {
+        "1": 18441,
+        "2": 9980,
+        "3": 3632,
+        "4": 1778
+      }
+    },
+    {
+      "event": "harvey-2017",
+      "resistance_threshold": 0.95,
+      "deficit_tolerance": 0.1,
+      "n": 33831,
+      "counts": {
+        "1": 20362,
+        "2": 10776,
+        "3": 1711,
+        "4": 982
+      }
+    },
+    {
+      "event": "harvey-2017",
+      "resistance_threshold": 0.98,
+      "deficit_tolerance": 0.05,
+      "n": 33831,
+      "counts": {
+        "1": 17440,
+        "2": 10981,
+        "3": 3457,
+        "4": 1953
+      }
+    },
+    {
+      "event": "freeze-2021",
+      "resistance_threshold": 0.9,
+      "deficit_tolerance": 0.05,
+      "n": 39246,
+      "counts": {
+        "1": 10475,
+        "2": 20611,
+        "3": 2364,
+        "4": 5796
+      }
+    },
+    {
+      "event": "freeze-2021",
+      "resistance_threshold": 0.95,
+      "deficit_tolerance": 0.025,
+      "n": 39246,
+      "counts": {
+        "1": 7279,
+        "2": 19157,
+        "3": 2985,
+        "4": 9825
+      }
+    },
+    {
+      "event": "freeze-2021",
+      "resistance_threshold": 0.95,
+      "deficit_tolerance": 0.05,
+      "n": 39246,
+      "counts": {
+        "1": 8417,
+        "2": 22669,
+        "3": 1847,
+        "4": 6313
+      }
+    },
+    {
+      "event": "freeze-2021",
+      "resistance_threshold": 0.95,
+      "deficit_tolerance": 0.1,
+      "n": 39246,
+      "counts": {
+        "1": 9495,
+        "2": 26326,
+        "3": 769,
+        "4": 2656
+      }
+    },
+    {
+      "event": "freeze-2021",
+      "resistance_threshold": 0.98,
+      "deficit_tolerance": 0.05,
+      "n": 39246,
+      "counts": {
+        "1": 7394,
+        "2": 23692,
+        "3": 1589,
+        "4": 6571
+      }
+    },
+    {
+      "event": "drought-2023",
+      "resistance_threshold": 0.9,
+      "deficit_tolerance": 0.05,
+      "n": 37913,
+      "counts": {
+        "1": 11138,
+        "2": 22138,
+        "3": 2005,
+        "4": 2632
+      }
+    },
+    {
+      "event": "drought-2023",
+      "resistance_threshold": 0.95,
+      "deficit_tolerance": 0.025,
+      "n": 37913,
+      "counts": {
+        "1": 7698,
+        "2": 22548,
+        "3": 2965,
+        "4": 4702
+      }
+    },
+    {
+      "event": "drought-2023",
+      "resistance_threshold": 0.95,
+      "deficit_tolerance": 0.05,
+      "n": 37913,
+      "counts": {
+        "1": 9038,
+        "2": 24238,
+        "3": 1625,
+        "4": 3012
+      }
+    },
+    {
+      "event": "drought-2023",
+      "resistance_threshold": 0.95,
+      "deficit_tolerance": 0.1,
+      "n": 37913,
+      "counts": {
+        "1": 10122,
+        "2": 25802,
+        "3": 541,
+        "4": 1448
+      }
+    },
+    {
+      "event": "drought-2023",
+      "resistance_threshold": 0.98,
+      "deficit_tolerance": 0.05,
+      "n": 37913,
+      "counts": {
+        "1": 7821,
+        "2": 25455,
+        "3": 1386,
+        "4": 3251
+      }
+    },
+    {
+      "event": "beryl-2024",
+      "resistance_threshold": 0.9,
+      "deficit_tolerance": 0.05,
+      "n": 37302,
+      "counts": {
+        "1": 23035,
+        "2": 13033,
+        "3": 687,
+        "4": 547
+      }
+    },
+    {
+      "event": "beryl-2024",
+      "resistance_threshold": 0.95,
+      "deficit_tolerance": 0.025,
+      "n": 37302,
+      "counts": {
+        "1": 20644,
+        "2": 14763,
+        "3": 974,
+        "4": 921
+      }
+    },
+    {
+      "event": "beryl-2024",
+      "resistance_threshold": 0.95,
+      "deficit_tolerance": 0.05,
+      "n": 37302,
+      "counts": {
+        "1": 20993,
+        "2": 15075,
+        "3": 625,
+        "4": 609
+      }
+    },
+    {
+      "event": "beryl-2024",
+      "resistance_threshold": 0.95,
+      "deficit_tolerance": 0.1,
+      "n": 37302,
+      "counts": {
+        "1": 21255,
+        "2": 15322,
+        "3": 363,
+        "4": 362
+      }
+    },
+    {
+      "event": "beryl-2024",
+      "resistance_threshold": 0.98,
+      "deficit_tolerance": 0.05,
+      "n": 37302,
+      "counts": {
+        "1": 19565,
+        "2": 16503,
+        "3": 586,
+        "4": 648
+      }
+    },
+    {
+      "event": "all-Q3-grouped",
+      "resistance_threshold": 0.9,
+      "deficit_tolerance": 0.05,
+      "metrics": {
+        "high_groups": {
+          "n": 25834,
+          "counts": {
+            "0": 5667,
+            "1": 3963,
+            "2": 7496,
+            "3": 5304,
+            "4": 3404
+          }
+        },
+        "deficit_groups": {
+          "n": 25834,
+          "counts": {
+            "0": 7061,
+            "1": 11627,
+            "2": 5800,
+            "3": 1231,
+            "4": 115
+          }
+        },
+        "group_loss": {
+          "n": 25834,
+          "mean": 0.3113318085670471,
+          "max": 1.6529393196105957
+        }
+      }
+    },
+    {
+      "event": "all-Q3-grouped",
+      "resistance_threshold": 0.95,
+      "deficit_tolerance": 0.025,
+      "metrics": {
+        "high_groups": {
+          "n": 25834,
+          "counts": {
+            "0": 6792,
+            "1": 4833,
+            "2": 7536,
+            "3": 4412,
+            "4": 2261
+          }
+        },
+        "deficit_groups": {
+          "n": 25834,
+          "counts": {
+            "0": 3329,
+            "1": 10123,
+            "2": 8901,
+            "3": 3044,
+            "4": 437
+          }
+        },
+        "group_loss": {
+          "n": 25834,
+          "mean": 0.3113318085670471,
+          "max": 1.6529393196105957
+        }
+      }
+    },
+    {
+      "event": "all-Q3-grouped",
+      "resistance_threshold": 0.95,
+      "deficit_tolerance": 0.05,
+      "metrics": {
+        "high_groups": {
+          "n": 25834,
+          "counts": {
+            "0": 6792,
+            "1": 4833,
+            "2": 7536,
+            "3": 4412,
+            "4": 2261
+          }
+        },
+        "deficit_groups": {
+          "n": 25834,
+          "counts": {
+            "0": 7061,
+            "1": 11627,
+            "2": 5800,
+            "3": 1231,
+            "4": 115
+          }
+        },
+        "group_loss": {
+          "n": 25834,
+          "mean": 0.3113318085670471,
+          "max": 1.6529393196105957
+        }
+      }
+    },
+    {
+      "event": "all-Q3-grouped",
+      "resistance_threshold": 0.95,
+      "deficit_tolerance": 0.1,
+      "metrics": {
+        "high_groups": {
+          "n": 25834,
+          "counts": {
+            "0": 6792,
+            "1": 4833,
+            "2": 7536,
+            "3": 4412,
+            "4": 2261
+          }
+        },
+        "deficit_groups": {
+          "n": 25834,
+          "counts": {
+            "0": 14755,
+            "1": 8714,
+            "2": 2072,
+            "3": 275,
+            "4": 18
+          }
+        },
+        "group_loss": {
+          "n": 25834,
+          "mean": 0.3113318085670471,
+          "max": 1.6529393196105957
+        }
+      }
+    },
+    {
+      "event": "all-Q3-grouped",
+      "resistance_threshold": 0.98,
+      "deficit_tolerance": 0.05,
+      "metrics": {
+        "high_groups": {
+          "n": 25834,
+          "counts": {
+            "0": 7735,
+            "1": 5518,
+            "2": 7151,
+            "3": 3701,
+            "4": 1729
+          }
+        },
+        "deficit_groups": {
+          "n": 25834,
+          "counts": {
+            "0": 7061,
+            "1": 11627,
+            "2": 5800,
+            "3": 1231,
+            "4": 115
+          }
+        },
+        "group_loss": {
+          "n": 25834,
+          "mean": 0.3113318085670471,
+          "max": 1.6529393196105957
+        }
+      }
+    }
+  ],
+  "grid": {
+    "transform": [
+      120.0,
+      0.0,
+      257520.0,
+      0.0,
+      -120.0,
+      3288000.0
+    ],
+    "shape": [
+      222,
+      472
+    ],
+    "epsg": 32615,
+    "n": 53607
+  },
+  "block_samples": 5,
+  "geojson": "response-blocks.geojson",
+  "geotiff": "response-centers.tif",
+  "bands": [
+    {
+      "band": 1,
+      "layer": "event_ike-2008"
+    },
+    {
+      "band": 2,
+      "layer": "event_drought-2011"
+    },
+    {
+      "band": 3,
+      "layer": "event_harvey-2017"
+    },
+    {
+      "band": 4,
+      "layer": "event_freeze-2021"
+    },
+    {
+      "band": 5,
+      "layer": "event_drought-2023"
+    },
+    {
+      "band": 6,
+      "layer": "event_beryl-2024"
+    },
+    {
+      "band": 7,
+      "layer": "high_groups"
+    },
+    {
+      "band": 8,
+      "layer": "deficit_groups"
+    },
+    {
+      "band": 9,
+      "layer": "group_loss"
+    }
+  ],
+  "source_sha256": {
+    "landsat": {
+      "2007-Q3": "20be63825fd3dccdde9ea0a3690d8c636143006761c9bc2a2a964df6e19819c5",
+      "2008-Q3": "ccb3c80509147dc84167f7def08877d84be7684dff0764f8df272a21a82f4fe9",
+      "2009-Q3": "3a611a19ab2ebb021230d3f49308265669b3063bbd8d1ea0fff99aead16e0e07",
+      "2010-Q3": "e8ae7e7798dbbdc2c440688648bda6717f79a61a0e94ed7ae8169eb61a8207a8",
+      "2011-Q3": "8c867529f507a32b5469fbfa14e305810542daadc3fa4cb9a52ebe3fbce19e72",
+      "2012-Q3": "704b298107534a212c86308453e7e502b74fc3159fcb44e9f52cef273cdbd8c9",
+      "2016-Q3": "4915dd60f9072b9c87b430e859a8b71e672e5b11e56f15fd37d4b4c7d5072daa",
+      "2017-Q3": "ace14a345501783d4ffba1a62af7b34956728b708cf98ead919defc031e5a6a4",
+      "2018-Q3": "eff51ff9e65ce1153ce33dc260e898e8ecdc7774b1a412586d79bd3826252b47",
+      "2020-Q1": "3f03b97eb176684e4b9835864b0560561efd2471323ec516d8ed6b4c57a515f1",
+      "2021-Q1": "6b1d48b1604b65c7505d95832a178e5223e419cf36998263d09bab0f45de4378",
+      "2022-Q1": "a4b90514f4fb4b03d2b0778bf461c6fbbd4cc03f066ecc39839e9646f1b6d42b",
+      "2022-Q3": "04204a15858bb74ce92ac28cd0b96f3e672a69b324e0dc8019108bff6257fb84",
+      "2023-Q3": "76fc9be777c1fee1ecf2288d377c7820373dcbea21e1be3944f8feb7c024c58c",
+      "2024-Q3": "3fd8c3498462a9842ce5af9cb975fe97bebeec1063cdf3748c0eda574e4de44d",
+      "2025-Q3": "6d2db4da54ad7d27ccdfcdb627e072bb5937e4fe785a9ff5ce4f667b16e676cc"
+    },
+    "reference": {
+      "1990-Q3": "6ff888d574bd991af6be2674f4915088c51372ab0ef4801587222d9da3cd1dd1",
+      "1991-Q3": "35e0711bb696d62c82cc8530e4744f741f367a6be3d607c02d43e95360e68c7b",
+      "1992-Q3": "856012b2be41836d3240c190171c36e163bf31bc0c44abfdb20136690997832e",
+      "1993-Q3": "64c0cdca60762c40949c263d24f7441914ad97ff5e687d1d12cd1ca6e67ae489",
+      "1994-Q3": "b40f9b8935555563b96b9840be9dc6937cf5037fe3cb26515b3981249e2d0169",
+      "1990-Q1": "7447e7af06683a7621d9893ad5bb1b9cb8d5a12547097c9d1821e2204aa591a8",
+      "1991-Q1": "5f31e98c2a2a12abfbe62a66ccc56092fc991d0efb876fd13696ffa493fb8d93",
+      "1992-Q1": "5efa532c6ba33949ebd47d82ce8d39f6b6f6a46b588a01bfd2fdae811aa1ce0f",
+      "1993-Q1": "ff7e0f6bf1411f64f62443b92936d8c74790f513c70f2edab734eb0beca0730a",
+      "1994-Q1": "eac498e73fcb970ed6a0e72c408b065f11111379bb389d9d79bbe39dd7b056c0"
+    },
+    "geojson": "02035f3d475b2d06f576b2d423d74a7e81a43090b63984355c70927dae25d9cf",
+    "geotiff": "040676fab8ba4d135deb8f6ac4d271e50fda6fe263c57cadc8bbe8ff56ef93a6"
+  }
+}

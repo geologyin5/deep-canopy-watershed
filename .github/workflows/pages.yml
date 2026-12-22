@@ -3,6 +3,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Batch scheduled collector updates into a daily publication (UTC).
+  schedule:
+    - cron: '13 23 * * *'
   workflow_run:
     workflows: ["Watershed rainfall archive", "Watershed station and water-quality archive", "Watershed hydrology and regional rainfall", "Watershed satellite archive", "Watershed land-cover archive", "Harvey evidence archive", "Harvey terrain and recovery", "Multi-disturbance research", "Event transfer and placebo validation", "CDR benchmark", "Disturbance severity research", "Cumulative disturbance research", "Memory transfer and recovery research", "Comparative evidence extension", "Harvey independent imagery review", "Resistance and recovery spatial research"]
     types: [completed]
@@ -16,7 +19,10 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    if: >-
+      github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.event != 'schedule')
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -44,5 +50,6 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+          retention-days: 1
       - id: deploy
         uses: actions/deploy-pages@v4

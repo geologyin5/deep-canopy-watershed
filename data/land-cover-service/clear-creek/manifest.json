@@ -730,6 +730,48 @@
         "n": 53607
       },
       "retrieved_utc": "2026-12-22T21:03:33.920451+00:00"
+    },
+    "1992": {
+      "year": 1992,
+      "product": "USGS Annual NLCD WCS land-cover 1992",
+      "version": "USGS WCS service release not independently pinned; not Collection 1.0",
+      "source": "https://dmsdata.cr.usgs.gov/geoserver/mrlc_Land-Cover-Native_conus_year_data/wcs?service=WCS&version=1.0.0&coverage=mrlc_Land-Cover-Native_conus_year_data%3ALand-Cover-Native_conus_year_data&BBOX=48120%2C710310%2C104730%2C737160&CRS=EPSG%3A5070&time=1992-01-01T00%3A00%3A00.000Z&format=image%2Fgeotiff&resx=30&resy=30&request=GetCoverage",
+      "source_sha256": "63578ae428559175d40b74d777b4259b4f1bf5a01f0ced9f5530e51c29bf01d6",
+      "archive": "1992.npz",
+      "archive_sha256": "cce37b924bc1cd28cd709b12ead9651d0a1c09a3d16154b5fae043c1adb24e7c",
+      "native_grid": {
+        "crs": "EPSG:5070",
+        "transform": [
+          29.9999999813747,
+          0.0,
+          48119.9999690448,
+          0.0,
+          -30.00000010523949,
+          737160.0059124122
+        ],
+        "shape": [
+          895,
+          1887
+        ]
+      },
+      "valid_centers": 53607,
+      "grid": {
+        "transform": [
+          120.0,
+          0.0,
+          257520.0,
+          0.0,
+          -120.0,
+          3288000.0
+        ],
+        "shape": [
+          222,
+          472
+        ],
+        "epsg": 32615,
+        "n": 53607
+      },
+      "retrieved_utc": "2026-12-22T21:03:37.181922+00:00"
     }
   }
 }

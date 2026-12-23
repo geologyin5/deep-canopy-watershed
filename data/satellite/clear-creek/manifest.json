@@ -103,48 +103,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 19,
+        "baseline_quarters": 20,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 43112,
-            "mean": 0.78827
+            "n": 43133,
+            "mean": 0.78529
           },
           "within_100m": {
-            "n": 2663,
-            "mean": 0.83254
+            "n": 2666,
+            "mean": 0.82957
           },
           "within_300m": {
-            "n": 8104,
-            "mean": 0.82381
+            "n": 8108,
+            "mean": 0.82108
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 43112,
-            "mean": 0.77926
+            "n": 43133,
+            "mean": 0.77615
           },
           "within_100m": {
-            "n": 2663,
-            "mean": 0.82269
+            "n": 2666,
+            "mean": 0.81964
           },
           "within_300m": {
-            "n": 8104,
-            "mean": 0.81472
+            "n": 8108,
+            "mean": 0.81188
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 43112,
-            "mean": 0.7966
+            "n": 43133,
+            "mean": 0.79376
           },
           "within_100m": {
-            "n": 2663,
-            "mean": 0.84173
+            "n": 2666,
+            "mean": 0.83885
           },
           "within_300m": {
-            "n": 8104,
-            "mean": 0.83225
+            "n": 8108,
+            "mean": 0.82965
           }
         }
       },
@@ -252,48 +252,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 19,
+        "baseline_quarters": 20,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 43229,
-            "mean": 0.87939
+            "n": 43250,
+            "mean": 0.87777
           },
           "within_100m": {
-            "n": 2670,
-            "mean": 0.92429
+            "n": 2673,
+            "mean": 0.92257
           },
           "within_300m": {
-            "n": 8120,
-            "mean": 0.91157
+            "n": 8124,
+            "mean": 0.91011
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 43229,
-            "mean": 0.87528
+            "n": 43250,
+            "mean": 0.87356
           },
           "within_100m": {
-            "n": 2670,
-            "mean": 0.91975
+            "n": 2673,
+            "mean": 0.91788
           },
           "within_300m": {
-            "n": 8120,
-            "mean": 0.90726
+            "n": 8124,
+            "mean": 0.90572
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 43229,
-            "mean": 0.88302
+            "n": 43250,
+            "mean": 0.88148
           },
           "within_100m": {
-            "n": 2670,
-            "mean": 0.92833
+            "n": 2673,
+            "mean": 0.92672
           },
           "within_300m": {
-            "n": 8120,
-            "mean": 0.91533
+            "n": 8124,
+            "mean": 0.91395
           }
         }
       },
@@ -401,8 +401,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 25587,
+            "mean": 0.85318
+          },
+          "within_100m": {
+            "n": 1667,
+            "mean": 0.89179
+          },
+          "within_300m": {
+            "n": 4866,
+            "mean": 0.86788
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 25587,
+            "mean": 0.83647
+          },
+          "within_100m": {
+            "n": 1667,
+            "mean": 0.87901
+          },
+          "within_300m": {
+            "n": 4866,
+            "mean": 0.8529
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 25587,
+            "mean": 0.86771
+          },
+          "within_100m": {
+            "n": 1667,
+            "mean": 0.90307
+          },
+          "within_300m": {
+            "n": 4866,
+            "mean": 0.88116
+          }
+        }
       },
       "map": "1990-Q1.geojson"
     },
@@ -508,8 +550,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 8062,
+            "mean": 0.88945
+          },
+          "within_100m": {
+            "n": 404,
+            "mean": 0.91989
+          },
+          "within_300m": {
+            "n": 1277,
+            "mean": 0.89962
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 8062,
+            "mean": 0.88125
+          },
+          "within_100m": {
+            "n": 404,
+            "mean": 0.91593
+          },
+          "within_300m": {
+            "n": 1277,
+            "mean": 0.89279
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 8062,
+            "mean": 0.89674
+          },
+          "within_100m": {
+            "n": 404,
+            "mean": 0.92327
+          },
+          "within_300m": {
+            "n": 1277,
+            "mean": 0.90578
+          }
+        }
       },
       "map": "1990-Q2.geojson"
     },
@@ -615,48 +699,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 18,
+        "baseline_quarters": 19,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 34683,
-            "mean": 0.92164
+            "n": 34687,
+            "mean": 0.91881
           },
           "within_100m": {
-            "n": 2125,
-            "mean": 0.92095
+            "n": 2127,
+            "mean": 0.91839
           },
           "within_300m": {
-            "n": 6611,
-            "mean": 0.91803
+            "n": 6610,
+            "mean": 0.91527
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 34683,
-            "mean": 0.92286
+            "n": 34687,
+            "mean": 0.92003
           },
           "within_100m": {
-            "n": 2125,
-            "mean": 0.92259
+            "n": 2127,
+            "mean": 0.92
           },
           "within_300m": {
-            "n": 6611,
-            "mean": 0.91945
+            "n": 6610,
+            "mean": 0.9167
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 34683,
-            "mean": 0.91973
+            "n": 34687,
+            "mean": 0.91691
           },
           "within_100m": {
-            "n": 2125,
-            "mean": 0.91888
+            "n": 2127,
+            "mean": 0.9163
           },
           "within_300m": {
-            "n": 6611,
-            "mean": 0.91606
+            "n": 6610,
+            "mean": 0.91327
           }
         }
       },
@@ -764,8 +848,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 10430,
+            "mean": 0.91155
+          },
+          "within_100m": {
+            "n": 506,
+            "mean": 0.93087
+          },
+          "within_300m": {
+            "n": 1603,
+            "mean": 0.92424
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 10430,
+            "mean": 0.89789
+          },
+          "within_100m": {
+            "n": 506,
+            "mean": 0.92069
+          },
+          "within_300m": {
+            "n": 1603,
+            "mean": 0.91279
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 10430,
+            "mean": 0.92343
+          },
+          "within_100m": {
+            "n": 506,
+            "mean": 0.9394
+          },
+          "within_300m": {
+            "n": 1603,
+            "mean": 0.93398
+          }
+        }
       },
       "map": "1990-Q4.geojson"
     },
@@ -871,8 +997,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 25271,
+            "mean": 0.95258
+          },
+          "within_100m": {
+            "n": 1664,
+            "mean": 0.95181
+          },
+          "within_300m": {
+            "n": 4835,
+            "mean": 0.95053
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 25271,
+            "mean": 0.94837
+          },
+          "within_100m": {
+            "n": 1664,
+            "mean": 0.94953
+          },
+          "within_300m": {
+            "n": 4835,
+            "mean": 0.94767
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 25271,
+            "mean": 0.95604
+          },
+          "within_100m": {
+            "n": 1664,
+            "mean": 0.95373
+          },
+          "within_300m": {
+            "n": 4835,
+            "mean": 0.95285
+          }
+        }
       },
       "map": "1991-Q1.geojson"
     },
@@ -978,8 +1146,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 8051,
+            "mean": 0.98437
+          },
+          "within_100m": {
+            "n": 404,
+            "mean": 0.98867
+          },
+          "within_300m": {
+            "n": 1275,
+            "mean": 0.98427
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 8051,
+            "mean": 0.98455
+          },
+          "within_100m": {
+            "n": 404,
+            "mean": 0.98903
+          },
+          "within_300m": {
+            "n": 1275,
+            "mean": 0.98512
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 8051,
+            "mean": 0.98391
+          },
+          "within_100m": {
+            "n": 404,
+            "mean": 0.98808
+          },
+          "within_300m": {
+            "n": 1275,
+            "mean": 0.98324
+          }
+        }
       },
       "map": "1991-Q2.geojson"
     },
@@ -1085,48 +1295,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 18,
+        "baseline_quarters": 19,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 37783,
-            "mean": 0.95099
+            "n": 37802,
+            "mean": 0.94895
           },
           "within_100m": {
-            "n": 2339,
-            "mean": 0.95607
+            "n": 2341,
+            "mean": 0.9542
           },
           "within_300m": {
             "n": 7221,
-            "mean": 0.95157
+            "mean": 0.94966
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 37783,
-            "mean": 0.95139
+            "n": 37802,
+            "mean": 0.94939
           },
           "within_100m": {
-            "n": 2339,
-            "mean": 0.9576
+            "n": 2341,
+            "mean": 0.95579
           },
           "within_300m": {
             "n": 7221,
-            "mean": 0.95241
+            "mean": 0.95055
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 37783,
-            "mean": 0.94997
+            "n": 37802,
+            "mean": 0.94787
           },
           "within_100m": {
-            "n": 2339,
-            "mean": 0.95398
+            "n": 2341,
+            "mean": 0.95204
           },
           "within_300m": {
             "n": 7221,
-            "mean": 0.95013
+            "mean": 0.9482
           }
         }
       },
@@ -1234,8 +1444,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 10502,
+            "mean": 0.83797
+          },
+          "within_100m": {
+            "n": 507,
+            "mean": 0.82897
+          },
+          "within_300m": {
+            "n": 1615,
+            "mean": 0.8393
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 10502,
+            "mean": 0.82544
+          },
+          "within_100m": {
+            "n": 507,
+            "mean": 0.81796
+          },
+          "within_300m": {
+            "n": 1615,
+            "mean": 0.82691
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 10502,
+            "mean": 0.84919
+          },
+          "within_100m": {
+            "n": 507,
+            "mean": 0.83909
+          },
+          "within_300m": {
+            "n": 1615,
+            "mean": 0.85047
+          }
+        }
       },
       "map": "1991-Q4.geojson"
     },
@@ -1329,8 +1581,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 25381,
+            "mean": 0.97506
+          },
+          "within_100m": {
+            "n": 1667,
+            "mean": 0.97589
+          },
+          "within_300m": {
+            "n": 4859,
+            "mean": 0.97545
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 25381,
+            "mean": 0.97378
+          },
+          "within_100m": {
+            "n": 1667,
+            "mean": 0.9776
+          },
+          "within_300m": {
+            "n": 4859,
+            "mean": 0.97594
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 25381,
+            "mean": 0.97565
+          },
+          "within_100m": {
+            "n": 1667,
+            "mean": 0.97404
+          },
+          "within_300m": {
+            "n": 4859,
+            "mean": 0.97444
+          }
+        }
       },
       "map": "1992-Q1.geojson"
     },
@@ -1436,8 +1730,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 8067,
+            "mean": 0.90858
+          },
+          "within_100m": {
+            "n": 404,
+            "mean": 0.88227
+          },
+          "within_300m": {
+            "n": 1276,
+            "mean": 0.88672
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 8067,
+            "mean": 0.91359
+          },
+          "within_100m": {
+            "n": 404,
+            "mean": 0.88817
+          },
+          "within_300m": {
+            "n": 1276,
+            "mean": 0.89121
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 8067,
+            "mean": 0.90327
+          },
+          "within_100m": {
+            "n": 404,
+            "mean": 0.87593
+          },
+          "within_300m": {
+            "n": 1276,
+            "mean": 0.8819
+          }
+        }
       },
       "map": "1992-Q2.geojson"
     },
@@ -1543,48 +1879,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 18,
+        "baseline_quarters": 19,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 43791,
-            "mean": 0.95814
+            "n": 43808,
+            "mean": 0.95601
           },
           "within_100m": {
-            "n": 2698,
-            "mean": 0.96096
+            "n": 2701,
+            "mean": 0.95917
           },
           "within_300m": {
-            "n": 8238,
-            "mean": 0.95644
+            "n": 8240,
+            "mean": 0.95455
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 43791,
-            "mean": 0.95944
+            "n": 43808,
+            "mean": 0.95741
           },
           "within_100m": {
-            "n": 2698,
-            "mean": 0.96354
+            "n": 2701,
+            "mean": 0.96188
           },
           "within_300m": {
-            "n": 8238,
-            "mean": 0.95823
+            "n": 8240,
+            "mean": 0.95648
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 43791,
-            "mean": 0.95631
+            "n": 43808,
+            "mean": 0.95409
           },
           "within_100m": {
-            "n": 2698,
-            "mean": 0.95787
+            "n": 2701,
+            "mean": 0.95595
           },
           "within_300m": {
-            "n": 8238,
-            "mean": 0.95411
+            "n": 8240,
+            "mean": 0.95209
           }
         }
       },
@@ -1692,8 +2028,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 10436,
+            "mean": 0.95023
+          },
+          "within_100m": {
+            "n": 504,
+            "mean": 0.94815
+          },
+          "within_300m": {
+            "n": 1603,
+            "mean": 0.94701
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 10436,
+            "mean": 0.94512
+          },
+          "within_100m": {
+            "n": 504,
+            "mean": 0.94402
+          },
+          "within_300m": {
+            "n": 1603,
+            "mean": 0.94179
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 10436,
+            "mean": 0.9546
+          },
+          "within_100m": {
+            "n": 504,
+            "mean": 0.95181
+          },
+          "within_300m": {
+            "n": 1603,
+            "mean": 0.95157
+          }
+        }
       },
       "map": "1992-Q4.geojson"
     },
@@ -1799,8 +2177,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 25795,
+            "mean": 0.85516
+          },
+          "within_100m": {
+            "n": 1679,
+            "mean": 0.83567
+          },
+          "within_300m": {
+            "n": 4913,
+            "mean": 0.84332
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 25795,
+            "mean": 0.88382
+          },
+          "within_100m": {
+            "n": 1679,
+            "mean": 0.86035
+          },
+          "within_300m": {
+            "n": 4913,
+            "mean": 0.86892
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 25795,
+            "mean": 0.82684
+          },
+          "within_100m": {
+            "n": 1679,
+            "mean": 0.812
+          },
+          "within_300m": {
+            "n": 4913,
+            "mean": 0.81844
+          }
+        }
       },
       "map": "1993-Q1.geojson"
     },
@@ -1906,8 +2326,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 8059,
+            "mean": 0.95295
+          },
+          "within_100m": {
+            "n": 404,
+            "mean": 0.95828
+          },
+          "within_300m": {
+            "n": 1275,
+            "mean": 0.95521
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 8059,
+            "mean": 0.95293
+          },
+          "within_100m": {
+            "n": 404,
+            "mean": 0.95842
+          },
+          "within_300m": {
+            "n": 1275,
+            "mean": 0.95583
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 8059,
+            "mean": 0.95228
+          },
+          "within_100m": {
+            "n": 404,
+            "mean": 0.95741
+          },
+          "within_300m": {
+            "n": 1275,
+            "mean": 0.95382
+          }
+        }
       },
       "map": "1993-Q2.geojson"
     },
@@ -2013,48 +2475,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 18,
+        "baseline_quarters": 19,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 38861,
-            "mean": 0.94014
+            "n": 38889,
+            "mean": 0.93755
           },
           "within_100m": {
-            "n": 2331,
-            "mean": 0.94962
+            "n": 2334,
+            "mean": 0.94778
           },
           "within_300m": {
-            "n": 7108,
-            "mean": 0.94021
+            "n": 7110,
+            "mean": 0.9382
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 38861,
-            "mean": 0.93615
+            "n": 38889,
+            "mean": 0.93345
           },
           "within_100m": {
-            "n": 2331,
-            "mean": 0.94698
+            "n": 2334,
+            "mean": 0.94509
           },
           "within_300m": {
-            "n": 7108,
-            "mean": 0.93677
+            "n": 7110,
+            "mean": 0.93468
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 38861,
-            "mean": 0.94355
+            "n": 38889,
+            "mean": 0.94105
           },
           "within_100m": {
-            "n": 2331,
-            "mean": 0.95182
+            "n": 2334,
+            "mean": 0.95005
           },
           "within_300m": {
-            "n": 7108,
-            "mean": 0.94314
+            "n": 7110,
+            "mean": 0.9412
           }
         }
       },
@@ -2162,8 +2624,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 10544,
+            "mean": 0.75978
+          },
+          "within_100m": {
+            "n": 508,
+            "mean": 0.80449
+          },
+          "within_300m": {
+            "n": 1621,
+            "mean": 0.79285
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 10544,
+            "mean": 0.75479
+          },
+          "within_100m": {
+            "n": 508,
+            "mean": 0.80553
+          },
+          "within_300m": {
+            "n": 1621,
+            "mean": 0.79276
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 10544,
+            "mean": 0.7633
+          },
+          "within_100m": {
+            "n": 508,
+            "mean": 0.80201
+          },
+          "within_300m": {
+            "n": 1621,
+            "mean": 0.79178
+          }
+        }
       },
       "map": "1993-Q4.geojson"
     },
@@ -2269,8 +2773,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 25624,
+            "mean": 0.94311
+          },
+          "within_100m": {
+            "n": 1673,
+            "mean": 0.92742
+          },
+          "within_300m": {
+            "n": 4890,
+            "mean": 0.93154
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 25624,
+            "mean": 0.94622
+          },
+          "within_100m": {
+            "n": 1673,
+            "mean": 0.92864
+          },
+          "within_300m": {
+            "n": 4890,
+            "mean": 0.93369
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 25624,
+            "mean": 0.93909
+          },
+          "within_100m": {
+            "n": 1673,
+            "mean": 0.92548
+          },
+          "within_300m": {
+            "n": 4890,
+            "mean": 0.9287
+          }
+        }
       },
       "map": "1994-Q1.geojson"
     },
@@ -2376,8 +2922,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 8066,
+            "mean": 0.93833
+          },
+          "within_100m": {
+            "n": 404,
+            "mean": 0.9683
+          },
+          "within_300m": {
+            "n": 1276,
+            "mean": 0.9523
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 8066,
+            "mean": 0.93381
+          },
+          "within_100m": {
+            "n": 404,
+            "mean": 0.96598
+          },
+          "within_300m": {
+            "n": 1276,
+            "mean": 0.9488
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 8066,
+            "mean": 0.94221
+          },
+          "within_100m": {
+            "n": 404,
+            "mean": 0.97002
+          },
+          "within_300m": {
+            "n": 1276,
+            "mean": 0.95509
+          }
+        }
       },
       "map": "1994-Q2.geojson"
     },
@@ -2483,48 +3071,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 18,
+        "baseline_quarters": 19,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 37392,
-            "mean": 0.97606
+            "n": 37421,
+            "mean": 0.9752
           },
           "within_100m": {
-            "n": 2180,
-            "mean": 0.98074
+            "n": 2181,
+            "mean": 0.98013
           },
           "within_300m": {
-            "n": 6761,
-            "mean": 0.97818
+            "n": 6764,
+            "mean": 0.97758
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 37392,
-            "mean": 0.97646
+            "n": 37421,
+            "mean": 0.97562
           },
           "within_100m": {
-            "n": 2180,
-            "mean": 0.98053
+            "n": 2181,
+            "mean": 0.97992
           },
           "within_300m": {
-            "n": 6761,
-            "mean": 0.97798
+            "n": 6764,
+            "mean": 0.97738
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 37392,
-            "mean": 0.97532
+            "n": 37421,
+            "mean": 0.97443
           },
           "within_100m": {
-            "n": 2180,
-            "mean": 0.98076
+            "n": 2181,
+            "mean": 0.98014
           },
           "within_300m": {
-            "n": 6761,
-            "mean": 0.97813
+            "n": 6764,
+            "mean": 0.97749
           }
         }
       },
@@ -2632,8 +3220,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 10425,
+            "mean": 0.98011
+          },
+          "within_100m": {
+            "n": 506,
+            "mean": 0.98329
+          },
+          "within_300m": {
+            "n": 1603,
+            "mean": 0.98151
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 10425,
+            "mean": 0.97692
+          },
+          "within_100m": {
+            "n": 506,
+            "mean": 0.98055
+          },
+          "within_300m": {
+            "n": 1603,
+            "mean": 0.97833
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 10425,
+            "mean": 0.98266
+          },
+          "within_100m": {
+            "n": 506,
+            "mean": 0.98541
+          },
+          "within_300m": {
+            "n": 1603,
+            "mean": 0.98398
+          }
+        }
       },
       "map": "1994-Q4.geojson"
     },
@@ -2739,8 +3369,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 25575,
+            "mean": 0.90402
+          },
+          "within_100m": {
+            "n": 1671,
+            "mean": 0.89887
+          },
+          "within_300m": {
+            "n": 4880,
+            "mean": 0.90089
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 25575,
+            "mean": 0.88721
+          },
+          "within_100m": {
+            "n": 1671,
+            "mean": 0.88237
+          },
+          "within_300m": {
+            "n": 4880,
+            "mean": 0.88471
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 25575,
+            "mean": 0.91846
+          },
+          "within_100m": {
+            "n": 1671,
+            "mean": 0.91336
+          },
+          "within_300m": {
+            "n": 4880,
+            "mean": 0.91503
+          }
+        }
       },
       "map": "1995-Q1.geojson"
     },
@@ -2846,8 +3518,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 8062,
+            "mean": 0.96288
+          },
+          "within_100m": {
+            "n": 404,
+            "mean": 0.96479
+          },
+          "within_300m": {
+            "n": 1275,
+            "mean": 0.96741
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 8062,
+            "mean": 0.95925
+          },
+          "within_100m": {
+            "n": 404,
+            "mean": 0.96274
+          },
+          "within_300m": {
+            "n": 1275,
+            "mean": 0.96475
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 8062,
+            "mean": 0.96595
+          },
+          "within_100m": {
+            "n": 404,
+            "mean": 0.96647
+          },
+          "within_300m": {
+            "n": 1275,
+            "mean": 0.96962
+          }
+        }
       },
       "map": "1995-Q2.geojson"
     },
@@ -2953,48 +3667,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 18,
+        "baseline_quarters": 19,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 42853,
-            "mean": 0.94466
+            "n": 42866,
+            "mean": 0.94215
           },
           "within_100m": {
             "n": 2665,
-            "mean": 0.93695
+            "mean": 0.93456
           },
           "within_300m": {
-            "n": 8104,
-            "mean": 0.93863
+            "n": 8106,
+            "mean": 0.93623
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 42853,
-            "mean": 0.94935
+            "n": 42866,
+            "mean": 0.94694
           },
           "within_100m": {
             "n": 2665,
-            "mean": 0.94415
+            "mean": 0.94184
           },
           "within_300m": {
-            "n": 8104,
-            "mean": 0.94423
+            "n": 8106,
+            "mean": 0.94193
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 42853,
-            "mean": 0.93895
+            "n": 42866,
+            "mean": 0.93634
           },
           "within_100m": {
             "n": 2665,
-            "mean": 0.92882
+            "mean": 0.92635
           },
           "within_300m": {
-            "n": 8104,
-            "mean": 0.93209
+            "n": 8106,
+            "mean": 0.9296
           }
         }
       },
@@ -3102,8 +3816,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 10590,
+            "mean": 0.74327
+          },
+          "within_100m": {
+            "n": 510,
+            "mean": 0.72776
+          },
+          "within_300m": {
+            "n": 1629,
+            "mean": 0.73283
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 10590,
+            "mean": 0.76648
+          },
+          "within_100m": {
+            "n": 510,
+            "mean": 0.75545
+          },
+          "within_300m": {
+            "n": 1629,
+            "mean": 0.75992
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 10590,
+            "mean": 0.71825
+          },
+          "within_100m": {
+            "n": 510,
+            "mean": 0.69967
+          },
+          "within_300m": {
+            "n": 1629,
+            "mean": 0.70514
+          }
+        }
       },
       "map": "1995-Q4.geojson"
     },
@@ -3209,48 +3965,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 19,
+        "baseline_quarters": 20,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 42702,
-            "mean": 0.90942
+            "n": 42724,
+            "mean": 0.90812
           },
           "within_100m": {
-            "n": 2644,
-            "mean": 0.9423
+            "n": 2647,
+            "mean": 0.94086
           },
           "within_300m": {
-            "n": 8070,
-            "mean": 0.93185
+            "n": 8074,
+            "mean": 0.93085
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 42702,
-            "mean": 0.90752
+            "n": 42724,
+            "mean": 0.90615
           },
           "within_100m": {
-            "n": 2644,
-            "mean": 0.94024
+            "n": 2647,
+            "mean": 0.93872
           },
           "within_300m": {
-            "n": 8070,
-            "mean": 0.93
+            "n": 8074,
+            "mean": 0.92898
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 42702,
-            "mean": 0.911
+            "n": 42724,
+            "mean": 0.90976
           },
           "within_100m": {
-            "n": 2644,
-            "mean": 0.94406
+            "n": 2647,
+            "mean": 0.9427
           },
           "within_300m": {
-            "n": 8070,
-            "mean": 0.93338
+            "n": 8074,
+            "mean": 0.93241
           }
         }
       },
@@ -3358,48 +4114,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 19,
+        "baseline_quarters": 20,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 44036,
-            "mean": 0.92071
+            "n": 44057,
+            "mean": 0.91967
           },
           "within_100m": {
-            "n": 2713,
-            "mean": 0.941
+            "n": 2716,
+            "mean": 0.93965
           },
           "within_300m": {
-            "n": 8265,
-            "mean": 0.93321
+            "n": 8269,
+            "mean": 0.93224
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 44036,
-            "mean": 0.91963
+            "n": 44057,
+            "mean": 0.91853
           },
           "within_100m": {
-            "n": 2713,
-            "mean": 0.93913
+            "n": 2716,
+            "mean": 0.93769
           },
           "within_300m": {
-            "n": 8265,
-            "mean": 0.93167
+            "n": 8269,
+            "mean": 0.93062
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 44036,
-            "mean": 0.92159
+            "n": 44057,
+            "mean": 0.92063
           },
           "within_100m": {
-            "n": 2713,
-            "mean": 0.94263
+            "n": 2716,
+            "mean": 0.94137
           },
           "within_300m": {
-            "n": 8265,
-            "mean": 0.93443
+            "n": 8269,
+            "mean": 0.93354
           }
         }
       },
@@ -3507,48 +4263,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 19,
+        "baseline_quarters": 20,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 39685,
-            "mean": 0.91406
+            "n": 39701,
+            "mean": 0.91287
           },
           "within_100m": {
-            "n": 2429,
-            "mean": 0.95062
+            "n": 2432,
+            "mean": 0.94969
           },
           "within_300m": {
-            "n": 7454,
-            "mean": 0.93756
+            "n": 7458,
+            "mean": 0.93675
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 39685,
-            "mean": 0.91376
+            "n": 39701,
+            "mean": 0.91253
           },
           "within_100m": {
-            "n": 2429,
-            "mean": 0.95014
+            "n": 2432,
+            "mean": 0.94917
           },
           "within_300m": {
-            "n": 7454,
-            "mean": 0.93722
+            "n": 7458,
+            "mean": 0.93637
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 39685,
-            "mean": 0.91412
+            "n": 39701,
+            "mean": 0.91298
           },
           "within_100m": {
-            "n": 2429,
-            "mean": 0.95095
+            "n": 2432,
+            "mean": 0.95005
           },
           "within_300m": {
-            "n": 7454,
-            "mean": 0.93765
+            "n": 7458,
+            "mean": 0.93688
           }
         }
       },
@@ -3656,48 +4412,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 18,
+        "baseline_quarters": 19,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 44006,
-            "mean": 0.92451
+            "n": 44030,
+            "mean": 0.92332
           },
           "within_100m": {
             "n": 2717,
-            "mean": 0.94152
+            "mean": 0.94081
           },
           "within_300m": {
-            "n": 8273,
-            "mean": 0.93849
+            "n": 8277,
+            "mean": 0.93754
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 44006,
-            "mean": 0.92104
+            "n": 44030,
+            "mean": 0.91975
           },
           "within_100m": {
             "n": 2717,
-            "mean": 0.93775
+            "mean": 0.93686
           },
           "within_300m": {
-            "n": 8273,
-            "mean": 0.93516
+            "n": 8277,
+            "mean": 0.9341
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 44006,
-            "mean": 0.92759
+            "n": 44030,
+            "mean": 0.92648
           },
           "within_100m": {
             "n": 2717,
-            "mean": 0.94494
+            "mean": 0.94434
           },
           "within_300m": {
-            "n": 8273,
-            "mean": 0.94146
+            "n": 8277,
+            "mean": 0.94058
           }
         }
       },
@@ -3805,48 +4561,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 19,
+        "baseline_quarters": 20,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 43678,
-            "mean": 0.93412
+            "n": 43696,
+            "mean": 0.9333
           },
           "within_100m": {
-            "n": 2681,
-            "mean": 0.95615
+            "n": 2684,
+            "mean": 0.95521
           },
           "within_300m": {
-            "n": 8186,
-            "mean": 0.95022
+            "n": 8189,
+            "mean": 0.94965
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 43678,
-            "mean": 0.93241
+            "n": 43696,
+            "mean": 0.93153
           },
           "within_100m": {
-            "n": 2681,
-            "mean": 0.9545
+            "n": 2684,
+            "mean": 0.95348
           },
           "within_300m": {
-            "n": 8186,
-            "mean": 0.94875
+            "n": 8189,
+            "mean": 0.94814
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 43678,
-            "mean": 0.93561
+            "n": 43696,
+            "mean": 0.93485
           },
           "within_100m": {
-            "n": 2681,
-            "mean": 0.95755
+            "n": 2684,
+            "mean": 0.95669
           },
           "within_300m": {
-            "n": 8186,
-            "mean": 0.95145
+            "n": 8189,
+            "mean": 0.95093
           }
         }
       },
@@ -3954,48 +4710,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 19,
+        "baseline_quarters": 20,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 40311,
-            "mean": 0.88794
+            "n": 40331,
+            "mean": 0.886
           },
           "within_100m": {
-            "n": 2489,
-            "mean": 0.91362
+            "n": 2491,
+            "mean": 0.91171
           },
           "within_300m": {
-            "n": 7520,
-            "mean": 0.90869
+            "n": 7523,
+            "mean": 0.90726
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 40311,
-            "mean": 0.88326
+            "n": 40331,
+            "mean": 0.8812
           },
           "within_100m": {
-            "n": 2489,
-            "mean": 0.90918
+            "n": 2491,
+            "mean": 0.90719
           },
           "within_300m": {
-            "n": 7520,
-            "mean": 0.90448
+            "n": 7523,
+            "mean": 0.90297
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 40311,
-            "mean": 0.89215
+            "n": 40331,
+            "mean": 0.89034
           },
           "within_100m": {
-            "n": 2489,
-            "mean": 0.91774
+            "n": 2491,
+            "mean": 0.91594
           },
           "within_300m": {
-            "n": 7520,
-            "mean": 0.91255
+            "n": 7523,
+            "mean": 0.91122
           }
         }
       },
@@ -4103,48 +4859,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 19,
+        "baseline_quarters": 20,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 43637,
-            "mean": 0.90064
+            "n": 43656,
+            "mean": 0.89944
           },
           "within_100m": {
-            "n": 2707,
-            "mean": 0.942
+            "n": 2710,
+            "mean": 0.94083
           },
           "within_300m": {
-            "n": 8233,
-            "mean": 0.92749
+            "n": 8237,
+            "mean": 0.92664
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 43637,
-            "mean": 0.89778
+            "n": 43656,
+            "mean": 0.89652
           },
           "within_100m": {
-            "n": 2707,
-            "mean": 0.9397
+            "n": 2710,
+            "mean": 0.93849
           },
           "within_300m": {
-            "n": 8233,
-            "mean": 0.92521
+            "n": 8237,
+            "mean": 0.92433
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 43637,
-            "mean": 0.90309
+            "n": 43656,
+            "mean": 0.90196
           },
           "within_100m": {
-            "n": 2707,
-            "mean": 0.94398
+            "n": 2710,
+            "mean": 0.94285
           },
           "within_300m": {
-            "n": 8233,
-            "mean": 0.92942
+            "n": 8237,
+            "mean": 0.92862
           }
         }
       },
@@ -4252,48 +5008,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 19,
+        "baseline_quarters": 20,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 43304,
-            "mean": 0.89708
+            "n": 43322,
+            "mean": 0.89574
           },
           "within_100m": {
-            "n": 2681,
-            "mean": 0.93303
+            "n": 2684,
+            "mean": 0.93174
           },
           "within_300m": {
-            "n": 8174,
-            "mean": 0.92119
+            "n": 8178,
+            "mean": 0.92012
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 43304,
-            "mean": 0.89327
+            "n": 43322,
+            "mean": 0.89186
           },
           "within_100m": {
-            "n": 2681,
-            "mean": 0.92967
+            "n": 2684,
+            "mean": 0.92826
           },
           "within_300m": {
-            "n": 8174,
-            "mean": 0.91782
+            "n": 8178,
+            "mean": 0.91667
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 43304,
-            "mean": 0.90041
+            "n": 43322,
+            "mean": 0.89915
           },
           "within_100m": {
-            "n": 2681,
-            "mean": 0.93599
+            "n": 2684,
+            "mean": 0.93479
           },
           "within_300m": {
-            "n": 8174,
-            "mean": 0.92414
+            "n": 8178,
+            "mean": 0.92313
           }
         }
       },
@@ -4401,48 +5157,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 19,
+        "baseline_quarters": 20,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 43889,
-            "mean": 0.89946
+            "n": 43910,
+            "mean": 0.89829
           },
           "within_100m": {
-            "n": 2703,
-            "mean": 0.93905
+            "n": 2706,
+            "mean": 0.93788
           },
           "within_300m": {
-            "n": 8233,
-            "mean": 0.92521
+            "n": 8237,
+            "mean": 0.92422
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 43889,
-            "mean": 0.89468
+            "n": 43910,
+            "mean": 0.89341
           },
           "within_100m": {
-            "n": 2703,
-            "mean": 0.93479
+            "n": 2706,
+            "mean": 0.93353
           },
           "within_300m": {
-            "n": 8233,
-            "mean": 0.92084
+            "n": 8237,
+            "mean": 0.91978
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 43889,
-            "mean": 0.90368
+            "n": 43910,
+            "mean": 0.90258
           },
           "within_100m": {
-            "n": 2703,
-            "mean": 0.94274
+            "n": 2706,
+            "mean": 0.94165
           },
           "within_300m": {
-            "n": 8233,
-            "mean": 0.92902
+            "n": 8237,
+            "mean": 0.92811
           }
         }
       },
@@ -4550,48 +5306,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 19,
+        "baseline_quarters": 20,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 44062,
-            "mean": 0.86568
+            "n": 44083,
+            "mean": 0.86403
           },
           "within_100m": {
-            "n": 2714,
-            "mean": 0.91019
+            "n": 2717,
+            "mean": 0.90857
           },
           "within_300m": {
-            "n": 8272,
-            "mean": 0.89602
+            "n": 8276,
+            "mean": 0.89453
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 44062,
-            "mean": 0.85775
+            "n": 44083,
+            "mean": 0.85593
           },
           "within_100m": {
-            "n": 2714,
-            "mean": 0.90263
+            "n": 2717,
+            "mean": 0.90091
           },
           "within_300m": {
-            "n": 8272,
-            "mean": 0.8885
+            "n": 8276,
+            "mean": 0.88685
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 44062,
-            "mean": 0.87273
+            "n": 44083,
+            "mean": 0.87123
           },
           "within_100m": {
-            "n": 2714,
-            "mean": 0.91683
+            "n": 2717,
+            "mean": 0.91535
           },
           "within_300m": {
-            "n": 8272,
-            "mean": 0.90268
+            "n": 8276,
+            "mean": 0.90132
           }
         }
       },
@@ -4699,48 +5455,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 18,
+        "baseline_quarters": 19,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 40071,
-            "mean": 0.92133
+            "n": 40100,
+            "mean": 0.92098
           },
           "within_100m": {
-            "n": 2441,
-            "mean": 0.93584
+            "n": 2444,
+            "mean": 0.9355
           },
           "within_300m": {
-            "n": 7447,
-            "mean": 0.93278
+            "n": 7455,
+            "mean": 0.93253
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 40071,
-            "mean": 0.92128
+            "n": 40100,
+            "mean": 0.9209
           },
           "within_100m": {
-            "n": 2441,
-            "mean": 0.93489
+            "n": 2444,
+            "mean": 0.9345
           },
           "within_300m": {
-            "n": 7447,
-            "mean": 0.93243
+            "n": 7455,
+            "mean": 0.93217
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 40071,
-            "mean": 0.92111
+            "n": 40100,
+            "mean": 0.92078
           },
           "within_100m": {
-            "n": 2441,
-            "mean": 0.93656
+            "n": 2444,
+            "mean": 0.93627
           },
           "within_300m": {
-            "n": 7447,
-            "mean": 0.9329
+            "n": 7455,
+            "mean": 0.93264
           }
         }
       },
@@ -4848,48 +5604,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 18,
+        "baseline_quarters": 19,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 43968,
-            "mean": 0.90677
+            "n": 43995,
+            "mean": 0.90583
           },
           "within_100m": {
-            "n": 2717,
-            "mean": 0.93278
+            "n": 2718,
+            "mean": 0.93163
           },
           "within_300m": {
-            "n": 8274,
-            "mean": 0.92304
+            "n": 8277,
+            "mean": 0.92222
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 43968,
-            "mean": 0.90357
+            "n": 43995,
+            "mean": 0.90256
           },
           "within_100m": {
-            "n": 2717,
-            "mean": 0.92967
+            "n": 2718,
+            "mean": 0.92847
           },
           "within_300m": {
-            "n": 8274,
-            "mean": 0.92001
+            "n": 8277,
+            "mean": 0.91917
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 43968,
-            "mean": 0.90958
+            "n": 43995,
+            "mean": 0.90872
           },
           "within_100m": {
-            "n": 2717,
-            "mean": 0.93553
+            "n": 2718,
+            "mean": 0.93446
           },
           "within_300m": {
-            "n": 8274,
-            "mean": 0.92569
+            "n": 8277,
+            "mean": 0.92492
           }
         }
       },
@@ -4997,48 +5753,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 18,
+        "baseline_quarters": 19,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 43575,
-            "mean": 0.85959
+            "n": 43594,
+            "mean": 0.85682
           },
           "within_100m": {
-            "n": 2710,
-            "mean": 0.88127
+            "n": 2712,
+            "mean": 0.87864
           },
           "within_300m": {
-            "n": 8278,
-            "mean": 0.87299
+            "n": 8283,
+            "mean": 0.87054
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 43575,
-            "mean": 0.85492
+            "n": 43594,
+            "mean": 0.85203
           },
           "within_100m": {
-            "n": 2710,
-            "mean": 0.87653
+            "n": 2712,
+            "mean": 0.87384
           },
           "within_300m": {
-            "n": 8278,
-            "mean": 0.86865
+            "n": 8283,
+            "mean": 0.86613
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 43575,
-            "mean": 0.86381
+            "n": 43594,
+            "mean": 0.86117
           },
           "within_100m": {
-            "n": 2710,
-            "mean": 0.88563
+            "n": 2712,
+            "mean": 0.88307
           },
           "within_300m": {
-            "n": 8278,
-            "mean": 0.87695
+            "n": 8283,
+            "mean": 0.87458
           }
         }
       },
@@ -5146,48 +5902,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 18,
+        "baseline_quarters": 19,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 43976,
-            "mean": 0.92574
+            "n": 44004,
+            "mean": 0.92492
           },
           "within_100m": {
-            "n": 2718,
-            "mean": 0.94116
+            "n": 2719,
+            "mean": 0.94019
           },
           "within_300m": {
-            "n": 8281,
-            "mean": 0.93579
+            "n": 8284,
+            "mean": 0.93504
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 43976,
-            "mean": 0.92351
+            "n": 44004,
+            "mean": 0.92264
           },
           "within_100m": {
-            "n": 2718,
-            "mean": 0.93864
+            "n": 2719,
+            "mean": 0.93761
           },
           "within_300m": {
-            "n": 8281,
-            "mean": 0.93353
+            "n": 8284,
+            "mean": 0.93275
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 43976,
-            "mean": 0.92761
+            "n": 44004,
+            "mean": 0.92685
           },
           "within_100m": {
-            "n": 2718,
-            "mean": 0.94338
+            "n": 2719,
+            "mean": 0.94244
           },
           "within_300m": {
-            "n": 8281,
-            "mean": 0.93771
+            "n": 8284,
+            "mean": 0.937
           }
         }
       },
@@ -5295,48 +6051,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 18,
+        "baseline_quarters": 19,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 44102,
-            "mean": 0.66139
+            "n": 44126,
+            "mean": 0.65897
           },
           "within_100m": {
-            "n": 2721,
-            "mean": 0.71287
+            "n": 2722,
+            "mean": 0.71039
           },
           "within_300m": {
-            "n": 8294,
-            "mean": 0.70709
+            "n": 8297,
+            "mean": 0.70478
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 44102,
-            "mean": 0.6404
+            "n": 44126,
+            "mean": 0.63801
           },
           "within_100m": {
-            "n": 2721,
-            "mean": 0.69414
+            "n": 2722,
+            "mean": 0.6917
           },
           "within_300m": {
-            "n": 8294,
-            "mean": 0.6885
+            "n": 8297,
+            "mean": 0.68623
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 44102,
-            "mean": 0.68126
+            "n": 44126,
+            "mean": 0.67882
           },
           "within_100m": {
-            "n": 2721,
-            "mean": 0.73069
+            "n": 2722,
+            "mean": 0.72819
           },
           "within_300m": {
-            "n": 8294,
-            "mean": 0.72469
+            "n": 8297,
+            "mean": 0.72235
           }
         }
       },
@@ -5444,48 +6200,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 18,
+        "baseline_quarters": 19,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 39010,
-            "mean": 0.91274
+            "n": 39023,
+            "mean": 0.91149
           },
           "within_100m": {
-            "n": 2384,
-            "mean": 0.93121
+            "n": 2383,
+            "mean": 0.92981
           },
           "within_300m": {
-            "n": 7249,
-            "mean": 0.92487
+            "n": 7248,
+            "mean": 0.92376
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 39010,
-            "mean": 0.91006
+            "n": 39023,
+            "mean": 0.90871
           },
           "within_100m": {
-            "n": 2384,
-            "mean": 0.92795
+            "n": 2383,
+            "mean": 0.92646
           },
           "within_300m": {
-            "n": 7249,
-            "mean": 0.92196
+            "n": 7248,
+            "mean": 0.92079
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 39010,
-            "mean": 0.9149
+            "n": 39023,
+            "mean": 0.91375
           },
           "within_100m": {
-            "n": 2384,
-            "mean": 0.93397
+            "n": 2383,
+            "mean": 0.93264
           },
           "within_300m": {
-            "n": 7249,
-            "mean": 0.92722
+            "n": 7248,
+            "mean": 0.92618
           }
         }
       },
@@ -5593,48 +6349,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 12,
+        "baseline_quarters": 13,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 25488,
-            "mean": 0.88648
+            "n": 39524,
+            "mean": 0.89406
           },
           "within_100m": {
-            "n": 1673,
-            "mean": 0.92853
+            "n": 2561,
+            "mean": 0.9341
           },
           "within_300m": {
-            "n": 4877,
-            "mean": 0.90985
+            "n": 7597,
+            "mean": 0.91623
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 25488,
-            "mean": 0.88165
+            "n": 39524,
+            "mean": 0.89062
           },
           "within_100m": {
-            "n": 1673,
-            "mean": 0.92381
+            "n": 2561,
+            "mean": 0.93084
           },
           "within_300m": {
-            "n": 4877,
-            "mean": 0.90522
+            "n": 7597,
+            "mean": 0.91262
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 25488,
-            "mean": 0.89045
+            "n": 39524,
+            "mean": 0.89681
           },
           "within_100m": {
-            "n": 1673,
-            "mean": 0.93244
+            "n": 2561,
+            "mean": 0.93671
           },
           "within_300m": {
-            "n": 4877,
-            "mean": 0.91369
+            "n": 7597,
+            "mean": 0.91916
           }
         }
       },
@@ -5742,48 +6498,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 12,
+        "baseline_quarters": 13,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 25747,
-            "mean": 0.75912
+            "n": 39994,
+            "mean": 0.77088
           },
           "within_100m": {
-            "n": 1677,
-            "mean": 0.80124
+            "n": 2578,
+            "mean": 0.81125
           },
           "within_300m": {
-            "n": 4896,
-            "mean": 0.78685
+            "n": 7644,
+            "mean": 0.79591
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 25747,
-            "mean": 0.74624
+            "n": 39994,
+            "mean": 0.75982
           },
           "within_100m": {
-            "n": 1677,
-            "mean": 0.78806
+            "n": 2578,
+            "mean": 0.79957
           },
           "within_300m": {
-            "n": 4896,
-            "mean": 0.77411
+            "n": 7644,
+            "mean": 0.78419
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 25747,
-            "mean": 0.77075
+            "n": 39994,
+            "mean": 0.78077
           },
           "within_100m": {
-            "n": 1677,
-            "mean": 0.81309
+            "n": 2578,
+            "mean": 0.82165
           },
           "within_300m": {
-            "n": 4896,
-            "mean": 0.79837
+            "n": 7644,
+            "mean": 0.80633
           }
         }
       },
@@ -5891,48 +6647,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 12,
+        "baseline_quarters": 13,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 25721,
-            "mean": 0.8796
+            "n": 39982,
+            "mean": 0.88313
           },
           "within_100m": {
-            "n": 1673,
-            "mean": 0.91539
+            "n": 2569,
+            "mean": 0.92033
           },
           "within_300m": {
-            "n": 4889,
-            "mean": 0.89965
+            "n": 7631,
+            "mean": 0.90449
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 25721,
-            "mean": 0.87374
+            "n": 39982,
+            "mean": 0.87826
           },
           "within_100m": {
-            "n": 1673,
-            "mean": 0.90905
+            "n": 2569,
+            "mean": 0.91544
           },
           "within_300m": {
-            "n": 4889,
-            "mean": 0.89315
+            "n": 7631,
+            "mean": 0.89909
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 25721,
-            "mean": 0.88463
+            "n": 39982,
+            "mean": 0.88733
           },
           "within_100m": {
-            "n": 1673,
-            "mean": 0.92091
+            "n": 2569,
+            "mean": 0.92457
           },
           "within_300m": {
-            "n": 4889,
-            "mean": 0.90529
+            "n": 7631,
+            "mean": 0.90912
           }
         }
       },
@@ -6040,48 +6796,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 19,
+        "baseline_quarters": 20,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 44020,
-            "mean": 0.89608
+            "n": 44041,
+            "mean": 0.89466
           },
           "within_100m": {
-            "n": 2708,
-            "mean": 0.92843
+            "n": 2711,
+            "mean": 0.92693
           },
           "within_300m": {
-            "n": 8247,
-            "mean": 0.91989
+            "n": 8251,
+            "mean": 0.91868
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 44020,
-            "mean": 0.89149
+            "n": 44041,
+            "mean": 0.88999
           },
           "within_100m": {
-            "n": 2708,
-            "mean": 0.92336
+            "n": 2711,
+            "mean": 0.92173
           },
           "within_300m": {
-            "n": 8247,
-            "mean": 0.91494
+            "n": 8251,
+            "mean": 0.91364
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 44020,
-            "mean": 0.90005
+            "n": 44041,
+            "mean": 0.89873
           },
           "within_100m": {
-            "n": 2708,
-            "mean": 0.93297
+            "n": 2711,
+            "mean": 0.93157
           },
           "within_300m": {
-            "n": 8247,
-            "mean": 0.92417
+            "n": 8251,
+            "mean": 0.92306
           }
         }
       },
@@ -6189,48 +6945,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 19,
+        "baseline_quarters": 20,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 43097,
-            "mean": 0.90084
+            "n": 43119,
+            "mean": 0.89949
           },
           "within_100m": {
-            "n": 2676,
-            "mean": 0.94164
+            "n": 2679,
+            "mean": 0.9404
           },
           "within_300m": {
-            "n": 8163,
-            "mean": 0.92829
+            "n": 8167,
+            "mean": 0.92719
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 43097,
-            "mean": 0.89874
+            "n": 43119,
+            "mean": 0.89732
           },
           "within_100m": {
-            "n": 2676,
-            "mean": 0.93928
+            "n": 2679,
+            "mean": 0.938
           },
           "within_300m": {
-            "n": 8163,
-            "mean": 0.92602
+            "n": 8167,
+            "mean": 0.92486
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 43097,
-            "mean": 0.90265
+            "n": 43119,
+            "mean": 0.90136
           },
           "within_100m": {
-            "n": 2676,
-            "mean": 0.94363
+            "n": 2679,
+            "mean": 0.94246
           },
           "within_300m": {
-            "n": 8163,
-            "mean": 0.93021
+            "n": 8167,
+            "mean": 0.92918
           }
         }
       },
@@ -6338,8 +7094,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 25707,
+            "mean": 0.86425
+          },
+          "within_100m": {
+            "n": 1676,
+            "mean": 0.91417
+          },
+          "within_300m": {
+            "n": 4902,
+            "mean": 0.89663
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 25707,
+            "mean": 0.8435
+          },
+          "within_100m": {
+            "n": 1676,
+            "mean": 0.90236
+          },
+          "within_300m": {
+            "n": 4902,
+            "mean": 0.8822
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 25707,
+            "mean": 0.88249
+          },
+          "within_100m": {
+            "n": 1676,
+            "mean": 0.92443
+          },
+          "within_300m": {
+            "n": 4902,
+            "mean": 0.90918
+          }
+        }
       },
       "map": "1996-Q1.geojson"
     },
@@ -6445,8 +7243,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 8073,
+            "mean": 0.87997
+          },
+          "within_100m": {
+            "n": 403,
+            "mean": 0.92188
+          },
+          "within_300m": {
+            "n": 1276,
+            "mean": 0.90427
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 8073,
+            "mean": 0.87237
+          },
+          "within_100m": {
+            "n": 403,
+            "mean": 0.9187
+          },
+          "within_300m": {
+            "n": 1276,
+            "mean": 0.89895
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 8073,
+            "mean": 0.88675
+          },
+          "within_100m": {
+            "n": 403,
+            "mean": 0.92459
+          },
+          "within_300m": {
+            "n": 1276,
+            "mean": 0.90887
+          }
+        }
       },
       "map": "1996-Q2.geojson"
     },
@@ -6552,48 +7392,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 18,
+        "baseline_quarters": 19,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 40907,
-            "mean": 0.97329
+            "n": 40928,
+            "mean": 0.97229
           },
           "within_100m": {
-            "n": 2568,
-            "mean": 0.98054
+            "n": 2571,
+            "mean": 0.97995
           },
           "within_300m": {
-            "n": 7837,
-            "mean": 0.9775
+            "n": 7840,
+            "mean": 0.97685
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 40907,
-            "mean": 0.97304
+            "n": 40928,
+            "mean": 0.97202
           },
           "within_100m": {
-            "n": 2568,
-            "mean": 0.98059
+            "n": 2571,
+            "mean": 0.98001
           },
           "within_300m": {
-            "n": 7837,
-            "mean": 0.97741
+            "n": 7840,
+            "mean": 0.97678
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 40907,
-            "mean": 0.97321
+            "n": 40928,
+            "mean": 0.97221
           },
           "within_100m": {
-            "n": 2568,
-            "mean": 0.98017
+            "n": 2571,
+            "mean": 0.97958
           },
           "within_300m": {
-            "n": 7837,
-            "mean": 0.97723
+            "n": 7840,
+            "mean": 0.97656
           }
         }
       },
@@ -6701,8 +7541,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 10572,
+            "mean": 0.7652
+          },
+          "within_100m": {
+            "n": 510,
+            "mean": 0.79604
+          },
+          "within_300m": {
+            "n": 1626,
+            "mean": 0.77816
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 10572,
+            "mean": 0.75107
+          },
+          "within_100m": {
+            "n": 510,
+            "mean": 0.7844
+          },
+          "within_300m": {
+            "n": 1626,
+            "mean": 0.76536
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 10572,
+            "mean": 0.77808
+          },
+          "within_100m": {
+            "n": 510,
+            "mean": 0.80675
+          },
+          "within_300m": {
+            "n": 1626,
+            "mean": 0.78983
+          }
+        }
       },
       "map": "1996-Q4.geojson"
     },
@@ -6808,8 +7690,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 25753,
+            "mean": 0.85812
+          },
+          "within_100m": {
+            "n": 1676,
+            "mean": 0.84679
+          },
+          "within_300m": {
+            "n": 4903,
+            "mean": 0.85384
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 25753,
+            "mean": 0.84293
+          },
+          "within_100m": {
+            "n": 1676,
+            "mean": 0.82911
+          },
+          "within_300m": {
+            "n": 4903,
+            "mean": 0.83749
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 25753,
+            "mean": 0.87144
+          },
+          "within_100m": {
+            "n": 1676,
+            "mean": 0.86277
+          },
+          "within_300m": {
+            "n": 4903,
+            "mean": 0.86845
+          }
+        }
       },
       "map": "1997-Q1.geojson"
     },
@@ -6915,8 +7839,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 8061,
+            "mean": 0.93569
+          },
+          "within_100m": {
+            "n": 403,
+            "mean": 0.94455
+          },
+          "within_300m": {
+            "n": 1272,
+            "mean": 0.9454
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 8061,
+            "mean": 0.93635
+          },
+          "within_100m": {
+            "n": 403,
+            "mean": 0.94537
+          },
+          "within_300m": {
+            "n": 1272,
+            "mean": 0.94612
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 8061,
+            "mean": 0.93462
+          },
+          "within_100m": {
+            "n": 403,
+            "mean": 0.9435
+          },
+          "within_300m": {
+            "n": 1272,
+            "mean": 0.94447
+          }
+        }
       },
       "map": "1997-Q2.geojson"
     },
@@ -7022,48 +7988,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 18,
+        "baseline_quarters": 19,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 43988,
-            "mean": 0.96741
+            "n": 44016,
+            "mean": 0.96649
           },
           "within_100m": {
-            "n": 2715,
-            "mean": 0.97768
+            "n": 2718,
+            "mean": 0.97695
           },
           "within_300m": {
-            "n": 8271,
-            "mean": 0.97185
+            "n": 8275,
+            "mean": 0.97119
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 43988,
-            "mean": 0.96449
+            "n": 44016,
+            "mean": 0.96348
           },
           "within_100m": {
-            "n": 2715,
-            "mean": 0.97584
+            "n": 2718,
+            "mean": 0.97504
           },
           "within_300m": {
-            "n": 8271,
-            "mean": 0.96945
+            "n": 8275,
+            "mean": 0.96873
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 43988,
-            "mean": 0.97
+            "n": 44016,
+            "mean": 0.96915
           },
           "within_100m": {
-            "n": 2715,
-            "mean": 0.97933
+            "n": 2718,
+            "mean": 0.97865
           },
           "within_300m": {
-            "n": 8271,
-            "mean": 0.97397
+            "n": 8275,
+            "mean": 0.97336
           }
         }
       },
@@ -7171,8 +8137,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 10518,
+            "mean": 0.92754
+          },
+          "within_100m": {
+            "n": 507,
+            "mean": 0.90475
+          },
+          "within_300m": {
+            "n": 1614,
+            "mean": 0.91012
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 10518,
+            "mean": 0.9264
+          },
+          "within_100m": {
+            "n": 507,
+            "mean": 0.90089
+          },
+          "within_300m": {
+            "n": 1614,
+            "mean": 0.9079
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 10518,
+            "mean": 0.92829
+          },
+          "within_100m": {
+            "n": 507,
+            "mean": 0.90812
+          },
+          "within_300m": {
+            "n": 1614,
+            "mean": 0.91193
+          }
+        }
       },
       "map": "1997-Q4.geojson"
     },
@@ -7278,8 +8286,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 25566,
+            "mean": 0.97173
+          },
+          "within_100m": {
+            "n": 1671,
+            "mean": 0.98188
+          },
+          "within_300m": {
+            "n": 4869,
+            "mean": 0.97879
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 25566,
+            "mean": 0.97018
+          },
+          "within_100m": {
+            "n": 1671,
+            "mean": 0.98095
+          },
+          "within_300m": {
+            "n": 4869,
+            "mean": 0.97757
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 25566,
+            "mean": 0.97283
+          },
+          "within_100m": {
+            "n": 1671,
+            "mean": 0.9825
+          },
+          "within_300m": {
+            "n": 4869,
+            "mean": 0.97965
+          }
+        }
       },
       "map": "1998-Q1.geojson"
     },
@@ -7385,8 +8435,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 8066,
+            "mean": 0.83551
+          },
+          "within_100m": {
+            "n": 403,
+            "mean": 0.86894
+          },
+          "within_300m": {
+            "n": 1275,
+            "mean": 0.86514
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 8066,
+            "mean": 0.82957
+          },
+          "within_100m": {
+            "n": 403,
+            "mean": 0.86781
+          },
+          "within_300m": {
+            "n": 1275,
+            "mean": 0.86215
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 8066,
+            "mean": 0.84066
+          },
+          "within_100m": {
+            "n": 403,
+            "mean": 0.86972
+          },
+          "within_300m": {
+            "n": 1275,
+            "mean": 0.86749
+          }
+        }
       },
       "map": "1998-Q2.geojson"
     },
@@ -7492,48 +8584,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 18,
+        "baseline_quarters": 19,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 43816,
-            "mean": 0.91245
+            "n": 43853,
+            "mean": 0.91035
           },
           "within_100m": {
-            "n": 2693,
-            "mean": 0.9323
+            "n": 2697,
+            "mean": 0.93061
           },
           "within_300m": {
-            "n": 8219,
-            "mean": 0.92143
+            "n": 8227,
+            "mean": 0.9198
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 43816,
-            "mean": 0.90341
+            "n": 43853,
+            "mean": 0.90113
           },
           "within_100m": {
-            "n": 2693,
-            "mean": 0.9255
+            "n": 2697,
+            "mean": 0.92371
           },
           "within_300m": {
-            "n": 8219,
-            "mean": 0.91373
+            "n": 8227,
+            "mean": 0.91198
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 43816,
-            "mean": 0.92056
+            "n": 43853,
+            "mean": 0.91863
           },
           "within_100m": {
-            "n": 2693,
-            "mean": 0.93836
+            "n": 2697,
+            "mean": 0.93682
           },
           "within_300m": {
-            "n": 8219,
-            "mean": 0.92831
+            "n": 8227,
+            "mean": 0.92681
           }
         }
       },
@@ -7641,8 +8733,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 10514,
+            "mean": 0.95355
+          },
+          "within_100m": {
+            "n": 506,
+            "mean": 0.96023
+          },
+          "within_300m": {
+            "n": 1611,
+            "mean": 0.95656
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 10514,
+            "mean": 0.94954
+          },
+          "within_100m": {
+            "n": 506,
+            "mean": 0.95536
+          },
+          "within_300m": {
+            "n": 1611,
+            "mean": 0.95225
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 10514,
+            "mean": 0.95687
+          },
+          "within_100m": {
+            "n": 506,
+            "mean": 0.96438
+          },
+          "within_300m": {
+            "n": 1611,
+            "mean": 0.96003
+          }
+        }
       },
       "map": "1998-Q4.geojson"
     },
@@ -7748,8 +8882,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 25586,
+            "mean": 0.95322
+          },
+          "within_100m": {
+            "n": 1674,
+            "mean": 0.94525
+          },
+          "within_300m": {
+            "n": 4871,
+            "mean": 0.94797
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 25586,
+            "mean": 0.94772
+          },
+          "within_100m": {
+            "n": 1674,
+            "mean": 0.93882
+          },
+          "within_300m": {
+            "n": 4871,
+            "mean": 0.94192
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 25586,
+            "mean": 0.95766
+          },
+          "within_100m": {
+            "n": 1674,
+            "mean": 0.95068
+          },
+          "within_300m": {
+            "n": 4871,
+            "mean": 0.95307
+          }
+        }
       },
       "map": "1999-Q1.geojson"
     },
@@ -7855,8 +9031,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 8075,
+            "mean": 0.90505
+          },
+          "within_100m": {
+            "n": 404,
+            "mean": 0.91343
+          },
+          "within_300m": {
+            "n": 1279,
+            "mean": 0.91202
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 8075,
+            "mean": 0.89629
+          },
+          "within_100m": {
+            "n": 404,
+            "mean": 0.90447
+          },
+          "within_300m": {
+            "n": 1279,
+            "mean": 0.90368
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 8075,
+            "mean": 0.91291
+          },
+          "within_100m": {
+            "n": 404,
+            "mean": 0.92142
+          },
+          "within_300m": {
+            "n": 1279,
+            "mean": 0.91945
+          }
+        }
       },
       "map": "1999-Q2.geojson"
     },
@@ -7962,48 +9180,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 18,
+        "baseline_quarters": 19,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 44105,
-            "mean": 0.86807
+            "n": 44127,
+            "mean": 0.8651
           },
           "within_100m": {
-            "n": 2722,
-            "mean": 0.87676
+            "n": 2721,
+            "mean": 0.87417
           },
           "within_300m": {
-            "n": 8290,
-            "mean": 0.86847
+            "n": 8293,
+            "mean": 0.8657
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 44105,
-            "mean": 0.85759
+            "n": 44127,
+            "mean": 0.85447
           },
           "within_100m": {
-            "n": 2722,
-            "mean": 0.86704
+            "n": 2721,
+            "mean": 0.86436
           },
           "within_300m": {
-            "n": 8290,
-            "mean": 0.85829
+            "n": 8293,
+            "mean": 0.85542
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 44105,
-            "mean": 0.8778
+            "n": 44127,
+            "mean": 0.87499
           },
           "within_100m": {
-            "n": 2722,
-            "mean": 0.88591
+            "n": 2721,
+            "mean": 0.88341
           },
           "within_300m": {
-            "n": 8290,
-            "mean": 0.87805
+            "n": 8293,
+            "mean": 0.87541
           }
         }
       },
@@ -8111,8 +9329,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 10492,
+            "mean": 0.93475
+          },
+          "within_100m": {
+            "n": 507,
+            "mean": 0.95686
+          },
+          "within_300m": {
+            "n": 1612,
+            "mean": 0.94352
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 10492,
+            "mean": 0.92438
+          },
+          "within_100m": {
+            "n": 507,
+            "mean": 0.94939
+          },
+          "within_300m": {
+            "n": 1612,
+            "mean": 0.93467
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 10492,
+            "mean": 0.94367
+          },
+          "within_100m": {
+            "n": 507,
+            "mean": 0.96331
+          },
+          "within_300m": {
+            "n": 1612,
+            "mean": 0.95108
+          }
+        }
       },
       "map": "1999-Q4.geojson"
     },
@@ -8218,8 +9478,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 25522,
+            "mean": 0.92465
+          },
+          "within_100m": {
+            "n": 1670,
+            "mean": 0.94576
+          },
+          "within_300m": {
+            "n": 4865,
+            "mean": 0.93857
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 25522,
+            "mean": 0.91098
+          },
+          "within_100m": {
+            "n": 1670,
+            "mean": 0.93682
+          },
+          "within_300m": {
+            "n": 4865,
+            "mean": 0.92852
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 25522,
+            "mean": 0.93584
+          },
+          "within_100m": {
+            "n": 1670,
+            "mean": 0.95333
+          },
+          "within_300m": {
+            "n": 4865,
+            "mean": 0.94695
+          }
+        }
       },
       "map": "2000-Q1.geojson"
     },
@@ -8325,8 +9627,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 8064,
+            "mean": 0.93069
+          },
+          "within_100m": {
+            "n": 404,
+            "mean": 0.93978
+          },
+          "within_300m": {
+            "n": 1277,
+            "mean": 0.9301
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 8064,
+            "mean": 0.92639
+          },
+          "within_100m": {
+            "n": 404,
+            "mean": 0.93382
+          },
+          "within_300m": {
+            "n": 1277,
+            "mean": 0.92484
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 8064,
+            "mean": 0.93434
+          },
+          "within_100m": {
+            "n": 404,
+            "mean": 0.94484
+          },
+          "within_300m": {
+            "n": 1277,
+            "mean": 0.93463
+          }
+        }
       },
       "map": "2000-Q2.geojson"
     },
@@ -8432,48 +9776,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 18,
+        "baseline_quarters": 19,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 44084,
-            "mean": 0.80315
+            "n": 44117,
+            "mean": 0.80014
           },
           "within_100m": {
-            "n": 2719,
-            "mean": 0.82138
+            "n": 2722,
+            "mean": 0.81837
           },
           "within_300m": {
-            "n": 8290,
-            "mean": 0.80263
+            "n": 8295,
+            "mean": 0.79985
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 44084,
-            "mean": 0.78526
+            "n": 44117,
+            "mean": 0.78214
           },
           "within_100m": {
-            "n": 2719,
-            "mean": 0.8049
+            "n": 2722,
+            "mean": 0.80186
           },
           "within_300m": {
-            "n": 8290,
-            "mean": 0.78505
+            "n": 8295,
+            "mean": 0.78221
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 44084,
-            "mean": 0.81983
+            "n": 44117,
+            "mean": 0.81694
           },
           "within_100m": {
-            "n": 2719,
-            "mean": 0.83681
+            "n": 2722,
+            "mean": 0.83389
           },
           "within_300m": {
-            "n": 8290,
-            "mean": 0.81905
+            "n": 8295,
+            "mean": 0.81638
           }
         }
       },
@@ -8581,8 +9925,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 10473,
+            "mean": 0.97539
+          },
+          "within_100m": {
+            "n": 507,
+            "mean": 0.9823
+          },
+          "within_300m": {
+            "n": 1610,
+            "mean": 0.97656
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 10473,
+            "mean": 0.97549
+          },
+          "within_100m": {
+            "n": 507,
+            "mean": 0.98208
+          },
+          "within_300m": {
+            "n": 1610,
+            "mean": 0.97649
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 10473,
+            "mean": 0.97498
+          },
+          "within_100m": {
+            "n": 507,
+            "mean": 0.98226
+          },
+          "within_300m": {
+            "n": 1610,
+            "mean": 0.97629
+          }
+        }
       },
       "map": "2000-Q4.geojson"
     },
@@ -8688,8 +10074,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 25815,
+            "mean": 0.88246
+          },
+          "within_100m": {
+            "n": 1677,
+            "mean": 0.87405
+          },
+          "within_300m": {
+            "n": 4901,
+            "mean": 0.87696
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 25815,
+            "mean": 0.88318
+          },
+          "within_100m": {
+            "n": 1677,
+            "mean": 0.87248
+          },
+          "within_300m": {
+            "n": 4901,
+            "mean": 0.87674
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 25815,
+            "mean": 0.88117
+          },
+          "within_100m": {
+            "n": 1677,
+            "mean": 0.87513
+          },
+          "within_300m": {
+            "n": 4901,
+            "mean": 0.87669
+          }
+        }
       },
       "map": "2001-Q1.geojson"
     },
@@ -8795,8 +10223,50 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 8068,
+            "mean": 0.91783
+          },
+          "within_100m": {
+            "n": 404,
+            "mean": 0.9479
+          },
+          "within_300m": {
+            "n": 1278,
+            "mean": 0.93434
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 8068,
+            "mean": 0.91141
+          },
+          "within_100m": {
+            "n": 404,
+            "mean": 0.9439
+          },
+          "within_300m": {
+            "n": 1278,
+            "mean": 0.92938
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 8068,
+            "mean": 0.92341
+          },
+          "within_100m": {
+            "n": 404,
+            "mean": 0.95135
+          },
+          "within_300m": {
+            "n": 1278,
+            "mean": 0.93863
+          }
+        }
       },
       "map": "2001-Q2.geojson"
     },
@@ -8902,48 +10372,48 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 18,
+        "baseline_quarters": 19,
         "status": "experimental",
         "0.6/0.4": {
           "all": {
-            "n": 43242,
-            "mean": 0.94774
+            "n": 43269,
+            "mean": 0.94816
           },
           "within_100m": {
             "n": 2670,
-            "mean": 0.96078
+            "mean": 0.96126
           },
           "within_300m": {
-            "n": 8088,
-            "mean": 0.95489
+            "n": 8091,
+            "mean": 0.95511
           }
         },
         "0.5/0.5": {
           "all": {
-            "n": 43242,
-            "mean": 0.9453
+            "n": 43269,
+            "mean": 0.94564
           },
           "within_100m": {
             "n": 2670,
-            "mean": 0.95866
+            "mean": 0.9591
           },
           "within_300m": {
-            "n": 8088,
-            "mean": 0.95273
+            "n": 8091,
+            "mean": 0.95288
           }
         },
         "0.7/0.3": {
           "all": {
-            "n": 43242,
-            "mean": 0.94977
+            "n": 43269,
+            "mean": 0.95026
           },
           "within_100m": {
             "n": 2670,
-            "mean": 0.96251
+            "mean": 0.96303
           },
           "within_300m": {
-            "n": 8088,
-            "mean": 0.95668
+            "n": 8091,
+            "mean": 0.95694
           }
         }
       },
@@ -9051,10 +10521,648 @@
         }
       },
       "cdr": {
-        "baseline_quarters": 11,
-        "status": "insufficient_baseline"
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 10491,
+            "mean": 0.95399
+          },
+          "within_100m": {
+            "n": 507,
+            "mean": 0.97238
+          },
+          "within_300m": {
+            "n": 1614,
+            "mean": 0.96522
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 10491,
+            "mean": 0.95024
+          },
+          "within_100m": {
+            "n": 507,
+            "mean": 0.96982
+          },
+          "within_300m": {
+            "n": 1614,
+            "mean": 0.96195
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 10491,
+            "mean": 0.95709
+          },
+          "within_100m": {
+            "n": 507,
+            "mean": 0.97443
+          },
+          "within_300m": {
+            "n": 1614,
+            "mean": 0.96794
+          }
+        }
       },
       "map": "2001-Q4.geojson"
+    },
+    "2002-Q1": {
+      "catalog_url": "https://planetarycomputer.microsoft.com/api/stac/v1/search?collections=landsat-c2-l2&bbox=-95.50286560141097%2C29.464696263856013%2C-94.91949615085258%2C29.705425842997727&datetime=2002-01-01T00%3A00%3A00Z%2F2002-03-31T23%3A59%3A59Z&limit=100",
+      "eligible_scenes": 15,
+      "scenes": [
+        {
+          "id": "LE07_L2SP_025040_20020115_02_T1",
+          "datetime": "2002-01-15T16:39:47.864866Z",
+          "cloud_cover": 0.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20020115_20200917_02_T1/LE07_L2SP_025040_20020115_20200917_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20020115_20200917_02_T1/LE07_L2SP_025040_20020115_20200917_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20020115_20200917_02_T1/LE07_L2SP_025040_20020115_20200917_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20020115_20200917_02_T1/LE07_L2SP_025040_20020115_20200917_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20020115_20200917_02_T1/LE07_L2SP_025040_20020115_20200917_02_T1_QA_RADSAT.TIF"
+          }
+        },
+        {
+          "id": "LE07_L2SP_025040_20020304_02_T1",
+          "datetime": "2002-03-04T16:39:58.598566Z",
+          "cloud_cover": 2.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20020304_20200917_02_T1/LE07_L2SP_025040_20020304_20200917_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20020304_20200917_02_T1/LE07_L2SP_025040_20020304_20200917_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20020304_20200917_02_T1/LE07_L2SP_025040_20020304_20200917_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20020304_20200917_02_T1/LE07_L2SP_025040_20020304_20200917_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20020304_20200917_02_T1/LE07_L2SP_025040_20020304_20200917_02_T1_QA_RADSAT.TIF"
+          }
+        },
+        {
+          "id": "LT05_L2SP_025040_20020224_02_T1",
+          "datetime": "2002-02-24T16:29:21.696050Z",
+          "cloud_cover": 2.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20020224_20200905_02_T1/LT05_L2SP_025040_20020224_20200905_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20020224_20200905_02_T1/LT05_L2SP_025040_20020224_20200905_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20020224_20200905_02_T1/LT05_L2SP_025040_20020224_20200905_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20020224_20200905_02_T1/LT05_L2SP_025040_20020224_20200905_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20020224_20200905_02_T1/LT05_L2SP_025040_20020224_20200905_02_T1_QA_RADSAT.TIF"
+          }
+        },
+        {
+          "id": "LT05_L2SP_025040_20020208_02_T1",
+          "datetime": "2002-02-08T16:29:42.621038Z",
+          "cloud_cover": 9.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20020208_20200905_02_T1/LT05_L2SP_025040_20020208_20200905_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20020208_20200905_02_T1/LT05_L2SP_025040_20020208_20200905_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20020208_20200905_02_T1/LT05_L2SP_025040_20020208_20200905_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20020208_20200905_02_T1/LT05_L2SP_025040_20020208_20200905_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20020208_20200905_02_T1/LT05_L2SP_025040_20020208_20200905_02_T1_QA_RADSAT.TIF"
+          }
+        }
+      ],
+      "collected": "2026-12-23",
+      "status": "sampled",
+      "archive": "2002-Q1.npz",
+      "sha256": "2606c4299b258ae96099941894d7598c0953152fde295e2dc1d906ae3493aa1e",
+      "summary": {
+        "all": {
+          "ndvi": {
+            "n": 53176,
+            "mean": 0.26808
+          },
+          "nbr": {
+            "n": 53176,
+            "mean": 0.21028
+          },
+          "water": {
+            "n": 53275,
+            "mean": 0.12183
+          }
+        },
+        "within_100m": {
+          "ndvi": {
+            "n": 2806,
+            "mean": 0.40274
+          },
+          "nbr": {
+            "n": 2806,
+            "mean": 0.19874
+          },
+          "water": {
+            "n": 2806,
+            "mean": 0.00636
+          }
+        },
+        "within_300m": {
+          "ndvi": {
+            "n": 8724,
+            "mean": 0.37796
+          },
+          "nbr": {
+            "n": 8724,
+            "mean": 0.19097
+          },
+          "water": {
+            "n": 8724,
+            "mean": 0.0142
+          }
+        }
+      },
+      "cdr": {
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 25775,
+            "mean": 0.81025
+          },
+          "within_100m": {
+            "n": 1678,
+            "mean": 0.80209
+          },
+          "within_300m": {
+            "n": 4897,
+            "mean": 0.80908
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 25775,
+            "mean": 0.79122
+          },
+          "within_100m": {
+            "n": 1678,
+            "mean": 0.78222
+          },
+          "within_300m": {
+            "n": 4897,
+            "mean": 0.78989
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 25775,
+            "mean": 0.82716
+          },
+          "within_100m": {
+            "n": 1678,
+            "mean": 0.82002
+          },
+          "within_300m": {
+            "n": 4897,
+            "mean": 0.82628
+          }
+        }
+      },
+      "map": "2002-Q1.geojson"
+    },
+    "2002-Q2": {
+      "catalog_url": "https://planetarycomputer.microsoft.com/api/stac/v1/search?collections=landsat-c2-l2&bbox=-95.50286560141097%2C29.464696263856013%2C-94.91949615085258%2C29.705425842997727&datetime=2002-04-01T00%3A00%3A00Z%2F2002-06-30T23%3A59%3A59Z&limit=100",
+      "eligible_scenes": 16,
+      "scenes": [
+        {
+          "id": "LE07_L2SP_025040_20020608_02_T1",
+          "datetime": "2002-06-08T16:39:36.448878Z",
+          "cloud_cover": 24.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20020608_20200916_02_T1/LE07_L2SP_025040_20020608_20200916_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20020608_20200916_02_T1/LE07_L2SP_025040_20020608_20200916_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20020608_20200916_02_T1/LE07_L2SP_025040_20020608_20200916_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20020608_20200916_02_T1/LE07_L2SP_025040_20020608_20200916_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20020608_20200916_02_T1/LE07_L2SP_025040_20020608_20200916_02_T1_QA_RADSAT.TIF"
+          }
+        },
+        {
+          "id": "LE07_L2SP_025040_20020624_02_T1",
+          "datetime": "2002-06-24T16:39:28.977943Z",
+          "cloud_cover": 27.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20020624_20200916_02_T1/LE07_L2SP_025040_20020624_20200916_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20020624_20200916_02_T1/LE07_L2SP_025040_20020624_20200916_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20020624_20200916_02_T1/LE07_L2SP_025040_20020624_20200916_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20020624_20200916_02_T1/LE07_L2SP_025040_20020624_20200916_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20020624_20200916_02_T1/LE07_L2SP_025040_20020624_20200916_02_T1_QA_RADSAT.TIF"
+          }
+        },
+        {
+          "id": "LT05_L2SP_025039_20020515_02_T1",
+          "datetime": "2002-05-15T16:27:32.951050Z",
+          "cloud_cover": 11.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/039/LT05_L2SP_025039_20020515_20200905_02_T1/LT05_L2SP_025039_20020515_20200905_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/039/LT05_L2SP_025039_20020515_20200905_02_T1/LT05_L2SP_025039_20020515_20200905_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/039/LT05_L2SP_025039_20020515_20200905_02_T1/LT05_L2SP_025039_20020515_20200905_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/039/LT05_L2SP_025039_20020515_20200905_02_T1/LT05_L2SP_025039_20020515_20200905_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/039/LT05_L2SP_025039_20020515_20200905_02_T1/LT05_L2SP_025039_20020515_20200905_02_T1_QA_RADSAT.TIF"
+          }
+        },
+        {
+          "id": "LE07_L2SP_025040_20020421_02_T1",
+          "datetime": "2002-04-21T16:39:48.456266Z",
+          "cloud_cover": 36.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20020421_20200916_02_T1/LE07_L2SP_025040_20020421_20200916_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20020421_20200916_02_T1/LE07_L2SP_025040_20020421_20200916_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20020421_20200916_02_T1/LE07_L2SP_025040_20020421_20200916_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20020421_20200916_02_T1/LE07_L2SP_025040_20020421_20200916_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20020421_20200916_02_T1/LE07_L2SP_025040_20020421_20200916_02_T1_QA_RADSAT.TIF"
+          }
+        }
+      ],
+      "collected": "2026-12-23",
+      "status": "sampled",
+      "archive": "2002-Q2.npz",
+      "sha256": "74c68848a2c779602b38e41da66f5ab64f8f2bcc030e424d8c7531d55ce0e327",
+      "summary": {
+        "all": {
+          "ndvi": {
+            "n": 44754,
+            "mean": 0.43793
+          },
+          "nbr": {
+            "n": 44754,
+            "mean": 0.38998
+          },
+          "water": {
+            "n": 44754,
+            "mean": 0.13079
+          }
+        },
+        "within_100m": {
+          "ndvi": {
+            "n": 2204,
+            "mean": 0.60309
+          },
+          "nbr": {
+            "n": 2204,
+            "mean": 0.46479
+          },
+          "water": {
+            "n": 2204,
+            "mean": 0.0028
+          }
+        },
+        "within_300m": {
+          "ndvi": {
+            "n": 6959,
+            "mean": 0.56666
+          },
+          "nbr": {
+            "n": 6959,
+            "mean": 0.43514
+          },
+          "water": {
+            "n": 6959,
+            "mean": 0.01015
+          }
+        }
+      },
+      "cdr": {
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 8060,
+            "mean": 0.9003
+          },
+          "within_100m": {
+            "n": 403,
+            "mean": 0.88197
+          },
+          "within_300m": {
+            "n": 1276,
+            "mean": 0.888
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 8060,
+            "mean": 0.89538
+          },
+          "within_100m": {
+            "n": 403,
+            "mean": 0.87499
+          },
+          "within_300m": {
+            "n": 1276,
+            "mean": 0.88128
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 8060,
+            "mean": 0.90458
+          },
+          "within_100m": {
+            "n": 403,
+            "mean": 0.88826
+          },
+          "within_300m": {
+            "n": 1276,
+            "mean": 0.89391
+          }
+        }
+      },
+      "map": "2002-Q2.geojson"
+    },
+    "2002-Q3": {
+      "catalog_url": "https://planetarycomputer.microsoft.com/api/stac/v1/search?collections=landsat-c2-l2&bbox=-95.50286560141097%2C29.464696263856013%2C-94.91949615085258%2C29.705425842997727&datetime=2002-07-01T00%3A00%3A00Z%2F2002-09-30T23%3A59%3A59Z&limit=100",
+      "eligible_scenes": 23,
+      "scenes": [
+        {
+          "id": "LE07_L2SP_025040_20020912_02_T1",
+          "datetime": "2002-09-12T16:38:56.497486Z",
+          "cloud_cover": 7.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20020912_20200916_02_T1/LE07_L2SP_025040_20020912_20200916_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20020912_20200916_02_T1/LE07_L2SP_025040_20020912_20200916_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20020912_20200916_02_T1/LE07_L2SP_025040_20020912_20200916_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20020912_20200916_02_T1/LE07_L2SP_025040_20020912_20200916_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20020912_20200916_02_T1/LE07_L2SP_025040_20020912_20200916_02_T1_QA_RADSAT.TIF"
+          }
+        },
+        {
+          "id": "LT05_L2SP_025040_20020718_02_T1",
+          "datetime": "2002-07-18T16:26:30.605019Z",
+          "cloud_cover": 11.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20020718_20200905_02_T1/LT05_L2SP_025040_20020718_20200905_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20020718_20200905_02_T1/LT05_L2SP_025040_20020718_20200905_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20020718_20200905_02_T1/LT05_L2SP_025040_20020718_20200905_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20020718_20200905_02_T1/LT05_L2SP_025040_20020718_20200905_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20020718_20200905_02_T1/LT05_L2SP_025040_20020718_20200905_02_T1_QA_RADSAT.TIF"
+          }
+        },
+        {
+          "id": "LT05_L2SP_025040_20020819_02_T1",
+          "datetime": "2002-08-19T16:25:35.045019Z",
+          "cloud_cover": 11.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20020819_20200905_02_T1/LT05_L2SP_025040_20020819_20200905_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20020819_20200905_02_T1/LT05_L2SP_025040_20020819_20200905_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20020819_20200905_02_T1/LT05_L2SP_025040_20020819_20200905_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20020819_20200905_02_T1/LT05_L2SP_025040_20020819_20200905_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20020819_20200905_02_T1/LT05_L2SP_025040_20020819_20200905_02_T1_QA_RADSAT.TIF"
+          }
+        },
+        {
+          "id": "LT05_L2SP_025040_20020803_02_T1",
+          "datetime": "2002-08-03T16:26:05.042025Z",
+          "cloud_cover": 14.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20020803_20200905_02_T1/LT05_L2SP_025040_20020803_20200905_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20020803_20200905_02_T1/LT05_L2SP_025040_20020803_20200905_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20020803_20200905_02_T1/LT05_L2SP_025040_20020803_20200905_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20020803_20200905_02_T1/LT05_L2SP_025040_20020803_20200905_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20020803_20200905_02_T1/LT05_L2SP_025040_20020803_20200905_02_T1_QA_RADSAT.TIF"
+          }
+        }
+      ],
+      "collected": "2026-12-23",
+      "status": "sampled",
+      "archive": "2002-Q3.npz",
+      "sha256": "0c66274cbf6f9b66b84f1bab20b71520b3e7fece1e80170431941e481d70fd20",
+      "summary": {
+        "all": {
+          "ndvi": {
+            "n": 53438,
+            "mean": 0.48973
+          },
+          "nbr": {
+            "n": 53438,
+            "mean": 0.47375
+          },
+          "water": {
+            "n": 53438,
+            "mean": 0.1164
+          }
+        },
+        "within_100m": {
+          "ndvi": {
+            "n": 2812,
+            "mean": 0.63302
+          },
+          "nbr": {
+            "n": 2812,
+            "mean": 0.52177
+          },
+          "water": {
+            "n": 2812,
+            "mean": 0.00284
+          }
+        },
+        "within_300m": {
+          "ndvi": {
+            "n": 8744,
+            "mean": 0.59985
+          },
+          "nbr": {
+            "n": 8744,
+            "mean": 0.49514
+          },
+          "water": {
+            "n": 8744,
+            "mean": 0.00763
+          }
+        }
+      },
+      "cdr": {
+        "baseline_quarters": 19,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 43997,
+            "mean": 0.96083
+          },
+          "within_100m": {
+            "n": 2715,
+            "mean": 0.97135
+          },
+          "within_300m": {
+            "n": 8273,
+            "mean": 0.96575
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 43997,
+            "mean": 0.95968
+          },
+          "within_100m": {
+            "n": 2715,
+            "mean": 0.97025
+          },
+          "within_300m": {
+            "n": 8273,
+            "mean": 0.96444
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 43997,
+            "mean": 0.96177
+          },
+          "within_100m": {
+            "n": 2715,
+            "mean": 0.97224
+          },
+          "within_300m": {
+            "n": 8273,
+            "mean": 0.96683
+          }
+        }
+      },
+      "map": "2002-Q3.geojson"
+    },
+    "2002-Q4": {
+      "catalog_url": "https://planetarycomputer.microsoft.com/api/stac/v1/search?collections=landsat-c2-l2&bbox=-95.50286560141097%2C29.464696263856013%2C-94.91949615085258%2C29.705425842997727&datetime=2002-10-01T00%3A00%3A00Z%2F2002-12-31T23%3A59%3A59Z&limit=100",
+      "eligible_scenes": 21,
+      "scenes": [
+        {
+          "id": "LT05_L2SP_025040_20021123_02_T1",
+          "datetime": "2002-11-23T16:22:45.167031Z",
+          "cloud_cover": 0.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20021123_20200905_02_T1/LT05_L2SP_025040_20021123_20200905_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20021123_20200905_02_T1/LT05_L2SP_025040_20021123_20200905_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20021123_20200905_02_T1/LT05_L2SP_025040_20021123_20200905_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20021123_20200905_02_T1/LT05_L2SP_025040_20021123_20200905_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20021123_20200905_02_T1/LT05_L2SP_025040_20021123_20200905_02_T1_QA_RADSAT.TIF"
+          }
+        },
+        {
+          "id": "LT05_L2SP_025040_20021107_02_T1",
+          "datetime": "2002-11-07T16:23:17.978094Z",
+          "cloud_cover": 0.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20021107_20200905_02_T1/LT05_L2SP_025040_20021107_20200905_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20021107_20200905_02_T1/LT05_L2SP_025040_20021107_20200905_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20021107_20200905_02_T1/LT05_L2SP_025040_20021107_20200905_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20021107_20200905_02_T1/LT05_L2SP_025040_20021107_20200905_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2002/025/040/LT05_L2SP_025040_20021107_20200905_02_T1/LT05_L2SP_025040_20021107_20200905_02_T1_QA_RADSAT.TIF"
+          }
+        },
+        {
+          "id": "LE07_L2SP_025040_20021030_02_T1",
+          "datetime": "2002-10-30T16:38:49.871688Z",
+          "cloud_cover": 11.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20021030_20200916_02_T1/LE07_L2SP_025040_20021030_20200916_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20021030_20200916_02_T1/LE07_L2SP_025040_20021030_20200916_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20021030_20200916_02_T1/LE07_L2SP_025040_20021030_20200916_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20021030_20200916_02_T1/LE07_L2SP_025040_20021030_20200916_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/040/LE07_L2SP_025040_20021030_20200916_02_T1/LE07_L2SP_025040_20021030_20200916_02_T1_QA_RADSAT.TIF"
+          }
+        },
+        {
+          "id": "LE07_L2SP_025039_20021030_02_T1",
+          "datetime": "2002-10-30T16:38:25.967900Z",
+          "cloud_cover": 3.0,
+          "assets": {
+            "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/039/LE07_L2SP_025039_20021030_20200916_02_T1/LE07_L2SP_025039_20021030_20200916_02_T1_SR_B3.TIF",
+            "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/039/LE07_L2SP_025039_20021030_20200916_02_T1/LE07_L2SP_025039_20021030_20200916_02_T1_SR_B4.TIF",
+            "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/039/LE07_L2SP_025039_20021030_20200916_02_T1/LE07_L2SP_025039_20021030_20200916_02_T1_SR_B7.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/039/LE07_L2SP_025039_20021030_20200916_02_T1/LE07_L2SP_025039_20021030_20200916_02_T1_QA_PIXEL.TIF",
+            "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/etm/2002/025/039/LE07_L2SP_025039_20021030_20200916_02_T1/LE07_L2SP_025039_20021030_20200916_02_T1_QA_RADSAT.TIF"
+          }
+        }
+      ],
+      "collected": "2026-12-23",
+      "status": "sampled",
+      "archive": "2002-Q4.npz",
+      "sha256": "de1e420368b77b0fdafd90437f72af6b44672d629356110736de23231d802355",
+      "summary": {
+        "all": {
+          "ndvi": {
+            "n": 52898,
+            "mean": 0.4134
+          },
+          "nbr": {
+            "n": 52898,
+            "mean": 0.42389
+          },
+          "water": {
+            "n": 53474,
+            "mean": 0.12188
+          }
+        },
+        "within_100m": {
+          "ndvi": {
+            "n": 2810,
+            "mean": 0.57486
+          },
+          "nbr": {
+            "n": 2810,
+            "mean": 0.42932
+          },
+          "water": {
+            "n": 2810,
+            "mean": 0.00691
+          }
+        },
+        "within_300m": {
+          "ndvi": {
+            "n": 8737,
+            "mean": 0.54134
+          },
+          "nbr": {
+            "n": 8737,
+            "mean": 0.41364
+          },
+          "water": {
+            "n": 8737,
+            "mean": 0.01506
+          }
+        }
+      },
+      "cdr": {
+        "baseline_quarters": 12,
+        "status": "experimental",
+        "0.6/0.4": {
+          "all": {
+            "n": 10457,
+            "mean": 0.96768
+          },
+          "within_100m": {
+            "n": 507,
+            "mean": 0.97771
+          },
+          "within_300m": {
+            "n": 1608,
+            "mean": 0.97054
+          }
+        },
+        "0.5/0.5": {
+          "all": {
+            "n": 10457,
+            "mean": 0.9681
+          },
+          "within_100m": {
+            "n": 507,
+            "mean": 0.978
+          },
+          "within_300m": {
+            "n": 1608,
+            "mean": 0.97095
+          }
+        },
+        "0.7/0.3": {
+          "all": {
+            "n": 10457,
+            "mean": 0.96716
+          },
+          "within_100m": {
+            "n": 507,
+            "mean": 0.97732
+          },
+          "within_300m": {
+            "n": 1608,
+            "mean": 0.97003
+          }
+        }
+      },
+      "map": "2002-Q4.geojson"
     }
   },
   "config": {

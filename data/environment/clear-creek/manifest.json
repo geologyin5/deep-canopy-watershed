@@ -28,27 +28,27 @@
     "2026": {
       "hydrology": {
         "file": "hydrology/2026.csv",
-        "records": 1293,
-        "sha256": "204b47e4f191141298b8f9d27ca2d787d2b2bf620da0e26b8b22cc48966df514",
+        "records": 1301,
+        "sha256": "362875e433fbea7a6a892d0537d4bea542a847a0af7916289b86bae01a90b226",
         "requests": [
-          "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-08076990&parameter_code=00060&statistic_id=00003&datetime=2026-01-01%2F2026-12-13&limit=1000",
-          "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-08076990&parameter_code=00065&statistic_id=00003&datetime=2026-01-01%2F2026-12-13&limit=1000",
-          "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-08076997&parameter_code=00060&statistic_id=00003&datetime=2026-01-01%2F2026-12-13&limit=1000",
-          "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-08076997&parameter_code=00065&statistic_id=00003&datetime=2026-01-01%2F2026-12-13&limit=1000",
-          "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-08077110&parameter_code=00060&statistic_id=00003&datetime=2026-01-01%2F2026-12-13&limit=1000",
-          "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-08077110&parameter_code=00065&statistic_id=00003&datetime=2026-01-01%2F2026-12-13&limit=1000"
+          "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-08076990&parameter_code=00060&statistic_id=00003&datetime=2026-01-01%2F2026-12-16&limit=1000",
+          "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-08076990&parameter_code=00065&statistic_id=00003&datetime=2026-01-01%2F2026-12-16&limit=1000",
+          "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-08076997&parameter_code=00060&statistic_id=00003&datetime=2026-01-01%2F2026-12-16&limit=1000",
+          "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-08076997&parameter_code=00065&statistic_id=00003&datetime=2026-01-01%2F2026-12-16&limit=1000",
+          "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-08077110&parameter_code=00060&statistic_id=00003&datetime=2026-01-01%2F2026-12-16&limit=1000",
+          "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-08077110&parameter_code=00065&statistic_id=00003&datetime=2026-01-01%2F2026-12-16&limit=1000"
         ]
       },
       "rainfall": {
         "file": "rainfall/2026.csv",
-        "records": 1388,
-        "sha256": "fd665ec02a85ea100ef1ceea2b15fbc115514c02576498cb12aa78473df681b5",
+        "records": 1400,
+        "sha256": "cfb7ad4ee612c424b3c83b250e5fc2cb6f145a0d1e6cbe867300334b7fbf5b65",
         "requests": [
-          "https://archive-api.open-meteo.com/v1/archive?latitude=29.5%2C29.5%2C29.5%2C29.6%2C29.6%2C29.6%2C29.6%2C29.6%2C29.7&longitude=-95.3%2C-95.2%2C-95.1%2C-95.4%2C-95.3%2C-95.2%2C-95.1%2C-95.0%2C-95.1&start_date=2026-01-01&end_date=2026-12-13&daily=precipitation_sum&timezone=America%2FChicago&models=era5&cell_selection=nearest"
+          "https://archive-api.open-meteo.com/v1/archive?latitude=29.5%2C29.5%2C29.5%2C29.6%2C29.6%2C29.6%2C29.6%2C29.6%2C29.7&longitude=-95.3%2C-95.2%2C-95.1%2C-95.4%2C-95.3%2C-95.2%2C-95.1%2C-95.0%2C-95.1&start_date=2026-01-01&end_date=2026-12-16&daily=precipitation_sum&timezone=America%2FChicago&models=era5&cell_selection=nearest"
         ]
       },
-      "through": "2026-12-13",
-      "retrieved_utc": "2026-12-20T04:36:48.126553+00:00"
+      "through": "2026-12-16",
+      "retrieved_utc": "2026-12-23T20:02:05.601170+00:00"
     },
     "2025": {
       "hydrology": {
@@ -73,7 +73,7 @@
         ]
       },
       "through": "2025-12-31",
-      "retrieved_utc": "2026-12-20T04:36:51.810454+00:00"
+      "retrieved_utc": "2026-12-23T20:02:09.220686+00:00"
     },
     "2000": {
       "hydrology": {
@@ -449,6 +449,31 @@
       },
       "through": "2024-12-31",
       "retrieved_utc": "2026-12-21T05:32:35.445954+00:00"
+    },
+    "2009": {
+      "hydrology": {
+        "file": "hydrology/2009.csv",
+        "records": 730,
+        "sha256": "e734cffbb1d84e42af85dfc8c837692bd29452e51f7113a18975cca6869d00d1",
+        "requests": [
+          "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-08076990&parameter_code=00060&statistic_id=00003&datetime=2009-01-01%2F2009-12-31&limit=1000",
+          "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-08076990&parameter_code=00065&statistic_id=00003&datetime=2009-01-01%2F2009-12-31&limit=1000",
+          "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-08076997&parameter_code=00060&statistic_id=00003&datetime=2009-01-01%2F2009-12-31&limit=1000",
+          "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-08076997&parameter_code=00065&statistic_id=00003&datetime=2009-01-01%2F2009-12-31&limit=1000",
+          "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-08077110&parameter_code=00060&statistic_id=00003&datetime=2009-01-01%2F2009-12-31&limit=1000",
+          "https://api.waterdata.usgs.gov/ogcapi/v1/collections/daily/items?f=json&monitoring_location_id=USGS-08077110&parameter_code=00065&statistic_id=00003&datetime=2009-01-01%2F2009-12-31&limit=1000"
+        ]
+      },
+      "rainfall": {
+        "file": "rainfall/2009.csv",
+        "records": 1460,
+        "sha256": "9bb34b566f5f52f3b49da9322ee3a5d2d258536fd4425c8240dd92ef5a434a0c",
+        "requests": [
+          "https://archive-api.open-meteo.com/v1/archive?latitude=29.5%2C29.5%2C29.5%2C29.6%2C29.6%2C29.6%2C29.6%2C29.6%2C29.7&longitude=-95.3%2C-95.2%2C-95.1%2C-95.4%2C-95.3%2C-95.2%2C-95.1%2C-95.0%2C-95.1&start_date=2009-01-01&end_date=2009-12-31&daily=precipitation_sum&timezone=America%2FChicago&models=era5&cell_selection=nearest"
+        ]
+      },
+      "through": "2009-12-31",
+      "retrieved_utc": "2026-12-23T20:02:12.317798+00:00"
     }
   },
   "configuration": {
@@ -535,5 +560,5 @@
     }
   ],
   "scope": "Distinct returned ERA5 grid samples; not watershed-area weighted or gauges. USGS daily mean observations retain provider series, units, approval and qualifier.",
-  "updated_utc": "2026-12-21T05:32:35.445965+00:00"
+  "updated_utc": "2026-12-23T20:02:12.317808+00:00"
 }

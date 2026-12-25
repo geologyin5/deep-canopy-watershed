@@ -1318,6 +1318,48 @@
         "n": 53607
       },
       "retrieved_utc": "2026-12-25T11:08:33.306235+00:00"
+    },
+    "2006": {
+      "year": 2006,
+      "product": "USGS Annual NLCD WCS land-cover 2006",
+      "version": "USGS WCS service release not independently pinned; not Collection 1.0",
+      "source": "https://dmsdata.cr.usgs.gov/geoserver/mrlc_Land-Cover-Native_conus_year_data/wcs?service=WCS&version=1.0.0&coverage=mrlc_Land-Cover-Native_conus_year_data%3ALand-Cover-Native_conus_year_data&BBOX=48120%2C710310%2C104730%2C737160&CRS=EPSG%3A5070&time=2006-01-01T00%3A00%3A00.000Z&format=image%2Fgeotiff&resx=30&resy=30&request=GetCoverage",
+      "source_sha256": "495ee8da0ad909f280ee943bb3a6600741b3555bbbd179ff6be34161442b686b",
+      "archive": "2006.npz",
+      "archive_sha256": "ea5a902d96b6c8c25f38ac02bb8f14805017080d3b31997c50781194df270f50",
+      "native_grid": {
+        "crs": "EPSG:5070",
+        "transform": [
+          29.9999999813747,
+          0.0,
+          48119.9999690448,
+          0.0,
+          -30.00000010523949,
+          737160.0059124122
+        ],
+        "shape": [
+          895,
+          1887
+        ]
+      },
+      "valid_centers": 53607,
+      "grid": {
+        "transform": [
+          120.0,
+          0.0,
+          257520.0,
+          0.0,
+          -120.0,
+          3288000.0
+        ],
+        "shape": [
+          222,
+          472
+        ],
+        "epsg": 32615,
+        "n": 53607
+      },
+      "retrieved_utc": "2026-12-25T11:08:36.432120+00:00"
     }
   }
 }

@@ -280,12 +280,12 @@
           "status": "ready"
         },
         "baseline": {
-          "resolved": 23,
+          "resolved": 24,
           "total": 24,
-          "sampled": 23,
+          "sampled": 24,
           "minimum": 15,
-          "eligible_centers": null,
-          "status": "pending"
+          "eligible_centers": 40230,
+          "status": "ready"
         }
       },
       "historical_periods": [
@@ -311,10 +311,11 @@
         "2009-Q1",
         "2010-Q1",
         "2011-Q1",
-        "2012-Q1"
+        "2012-Q1",
+        "2013-Q1"
       ],
-      "historical_eligible_centers": 45770,
-      "model_centers": 45770
+      "historical_eligible_centers": 45771,
+      "model_centers": 45771
     },
     {
       "id": "drought-2023",
@@ -1947,12 +1948,12 @@
       "fold": "pooled",
       "model": "mean only",
       "train_n": null,
-      "test_n": 45770,
+      "test_n": 45771,
       "status": "evaluated",
-      "rmse": 0.07429035516499609,
-      "mae": 0.056838208301245564,
+      "rmse": 0.07428943106539207,
+      "mae": 0.05683737794946436,
       "skill_vs_training_mean": 0.0,
-      "rmse_change_vs_full": 0.018559024553385046
+      "rmse_change_vs_full": 0.018662982347595267
     },
     {
       "event": "freeze-2021",
@@ -1963,12 +1964,12 @@
       "fold": "pooled",
       "model": "pre-event condition",
       "train_n": null,
-      "test_n": 45770,
+      "test_n": 45771,
       "status": "evaluated",
-      "rmse": 0.06196995328506212,
-      "mae": 0.046420921853787045,
-      "skill_vs_training_mean": 0.3041791015688228,
-      "rmse_change_vs_full": 0.006238622673451079
+      "rmse": 0.06196923308908261,
+      "mae": 0.04641989401497198,
+      "skill_vs_training_mean": 0.304177964125136,
+      "rmse_change_vs_full": 0.006342784371285805
     },
     {
       "event": "freeze-2021",
@@ -1979,11 +1980,11 @@
       "fold": "pooled",
       "model": "full",
       "train_n": null,
-      "test_n": 45770,
+      "test_n": 45771,
       "status": "evaluated",
-      "rmse": 0.05573133061161104,
-      "mae": 0.04134285902692614,
-      "skill_vs_training_mean": 0.43722609050845185,
+      "rmse": 0.0556264487177968,
+      "mae": 0.04126673110353291,
+      "skill_vs_training_mean": 0.43932833975618,
       "rmse_change_vs_full": 0.0
     },
     {
@@ -1995,12 +1996,12 @@
       "fold": "pooled",
       "model": "drop history",
       "train_n": null,
-      "test_n": 45770,
+      "test_n": 45771,
       "status": "evaluated",
-      "rmse": 0.05747125551300255,
-      "mae": 0.04254143125458464,
-      "skill_vs_training_mean": 0.40153810918840893,
-      "rmse_change_vs_full": 0.001739924901391507
+      "rmse": 0.057470756155638236,
+      "mae": 0.042540980434455034,
+      "skill_vs_training_mean": 0.4015336204136766,
+      "rmse_change_vs_full": 0.0018443074378414331
     },
     {
       "event": "freeze-2021",
@@ -2011,12 +2012,12 @@
       "fold": "pooled",
       "model": "mean only",
       "train_n": null,
-      "test_n": 45770,
+      "test_n": 45771,
       "status": "evaluated",
-      "rmse": 0.07283966054819013,
-      "mae": 0.054966096313756145,
+      "rmse": 0.07283889972827509,
+      "mae": 0.054965302612531505,
       "skill_vs_training_mean": 0.0,
-      "rmse_change_vs_full": 0.01612123482619325
+      "rmse_change_vs_full": 0.016222782401346773
     },
     {
       "event": "freeze-2021",
@@ -2027,12 +2028,12 @@
       "fold": "pooled",
       "model": "pre-event condition",
       "train_n": null,
-      "test_n": 45770,
+      "test_n": 45771,
       "status": "evaluated",
-      "rmse": 0.0603828840643908,
-      "mae": 0.04507132680065921,
-      "skill_vs_training_mean": 0.3127861900120482,
-      "rmse_change_vs_full": 0.003664458342393921
+      "rmse": 0.060382213528487626,
+      "mae": 0.04507035277251899,
+      "skill_vs_training_mean": 0.312787096596415,
+      "rmse_change_vs_full": 0.0037660962015593075
     },
     {
       "event": "freeze-2021",
@@ -2043,11 +2044,11 @@
       "fold": "pooled",
       "model": "full",
       "train_n": null,
-      "test_n": 45770,
+      "test_n": 45771,
       "status": "evaluated",
-      "rmse": 0.05671842572199688,
-      "mae": 0.0422184041256165,
-      "skill_vs_training_mean": 0.3936651792791126,
+      "rmse": 0.05661611732692832,
+      "mae": 0.04214451483014004,
+      "skill_vs_training_mean": 0.3958379924821911,
       "rmse_change_vs_full": 0.0
     },
     {
@@ -2059,12 +2060,12 @@
       "fold": "pooled",
       "model": "drop history",
       "train_n": null,
-      "test_n": 45770,
+      "test_n": 45771,
       "status": "evaluated",
-      "rmse": 0.05834185525628111,
-      "mae": 0.04321616585184019,
-      "skill_vs_training_mean": 0.3584586635559036,
-      "rmse_change_vs_full": 0.0016234295342842306
+      "rmse": 0.058341375284056855,
+      "mae": 0.043215683141297735,
+      "skill_vs_training_mean": 0.358455817338706,
+      "rmse_change_vs_full": 0.001725257957128537
     },
     {
       "event": "freeze-2021",
@@ -2075,12 +2076,12 @@
       "fold": "pooled",
       "model": "mean only",
       "train_n": null,
-      "test_n": 45770,
+      "test_n": 45771,
       "status": "evaluated",
-      "rmse": 0.05883153034909598,
-      "mae": 0.043773596020208284,
+      "rmse": 0.05883086970737115,
+      "mae": 0.04377274964515801,
       "skill_vs_training_mean": 0.0,
-      "rmse_change_vs_full": 0.0029830646722337623
+      "rmse_change_vs_full": 0.003005396190366799
     },
     {
       "event": "freeze-2021",
@@ -2091,12 +2092,12 @@
       "fold": "pooled",
       "model": "pre-event condition",
       "train_n": null,
-      "test_n": 45770,
+      "test_n": 45771,
       "status": "evaluated",
-      "rmse": 0.05574407874904153,
-      "mae": 0.040021194077725586,
-      "skill_vs_training_mean": 0.10220497626559966,
-      "rmse_change_vs_full": -0.00010438692782068631
+      "rmse": 0.05574349602419302,
+      "mae": 0.040020541270372745,
+      "skill_vs_training_mean": 0.10220358321626677,
+      "rmse_change_vs_full": -8.197749281133038e-05
     },
     {
       "event": "freeze-2021",
@@ -2107,11 +2108,11 @@
       "fold": "pooled",
       "model": "full",
       "train_n": null,
-      "test_n": 45770,
+      "test_n": 45771,
       "status": "evaluated",
-      "rmse": 0.05584846567686222,
-      "mae": 0.03993317181410954,
-      "skill_vs_training_mean": 0.09883938784276336,
+      "rmse": 0.05582547351700435,
+      "mae": 0.03991365239225681,
+      "skill_vs_training_mean": 0.09956100703411108,
       "rmse_change_vs_full": 0.0
     },
     {
@@ -2123,12 +2124,12 @@
       "fold": "pooled",
       "model": "drop history",
       "train_n": null,
-      "test_n": 45770,
+      "test_n": 45771,
       "status": "evaluated",
-      "rmse": 0.055947163164915985,
-      "mae": 0.04003928675447482,
-      "skill_vs_training_mean": 0.09565144422654281,
-      "rmse_change_vs_full": 9.869748805376583e-05
+      "rmse": 0.0559465537987951,
+      "mae": 0.04003847130855944,
+      "skill_vs_training_mean": 0.09565083366224869,
+      "rmse_change_vs_full": 0.00012108028179075303
     },
     {
       "event": "freeze-2021",
@@ -2139,12 +2140,12 @@
       "fold": "pooled",
       "model": "mean only",
       "train_n": null,
-      "test_n": 45770,
+      "test_n": 45771,
       "status": "evaluated",
-      "rmse": 0.05867697992044708,
-      "mae": 0.0436646268932771,
+      "rmse": 0.0586763588913436,
+      "mae": 0.043663868519363255,
       "skill_vs_training_mean": 0.0,
-      "rmse_change_vs_full": 0.0021244987391583064
+      "rmse_change_vs_full": 0.002143242495880847
     },
     {
       "event": "freeze-2021",
@@ -2155,12 +2156,12 @@
       "fold": "pooled",
       "model": "pre-event condition",
       "train_n": null,
-      "test_n": 45770,
+      "test_n": 45771,
       "status": "evaluated",
-      "rmse": 0.05589141560619607,
-      "mae": 0.04006263429034231,
-      "skill_vs_training_mean": 0.09269205604585495,
-      "rmse_change_vs_full": -0.000661065575092698
+      "rmse": 0.05589077193296772,
+      "mae": 0.040061844504948395,
+      "skill_vs_training_mean": 0.09269374843288125,
+      "rmse_change_vs_full": -0.0006423444624950314
     },
     {
       "event": "freeze-2021",
@@ -2171,11 +2172,11 @@
       "fold": "pooled",
       "model": "full",
       "train_n": null,
-      "test_n": 45770,
+      "test_n": 45771,
       "status": "evaluated",
-      "rmse": 0.05655248118128877,
-      "mae": 0.04056555239660745,
-      "skill_vs_training_mean": 0.07110243973369468,
+      "rmse": 0.056533116395462754,
+      "mae": 0.040551146922136974,
+      "skill_vs_training_mean": 0.07171883032581405,
       "rmse_change_vs_full": 0.0
     },
     {
@@ -2187,12 +2188,12 @@
       "fold": "pooled",
       "model": "drop history",
       "train_n": null,
-      "test_n": 45770,
+      "test_n": 45771,
       "status": "evaluated",
-      "rmse": 0.056656099716287975,
-      "mae": 0.04065737897628685,
-      "skill_vs_training_mean": 0.06769536791254638,
-      "rmse_change_vs_full": 0.00010361853499920443
+      "rmse": 0.0566551914489656,
+      "mae": 0.040656302097137005,
+      "skill_vs_training_mean": 0.06770552521552586,
+      "rmse_change_vs_full": 0.00012207505350284725
     },
     {
       "event": "drought-2023",

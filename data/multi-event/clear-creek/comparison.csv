@@ -1154,27 +1154,27 @@ freeze-2021,event-specific,agriculture,CDR baseline,following,5644,125,explorato
 freeze-2021,event-specific,agriculture,CDR baseline,event minus pre,5644,125,exploratory_interval,-0.09751829008656276,-0.10753995902336388,-0.08733003317429691
 freeze-2021,event-specific,agriculture,CDR baseline,following minus event,5644,125,exploratory_interval,0.08830993378722644,0.06994098724441455,0.10216858500475952
 freeze-2021,event-specific,agriculture,CDR baseline,following minus pre,5644,125,exploratory_interval,-0.009208356299336319,-0.027432652203837733,0.004608664657021683
-freeze-2021,history eligible,all cover,historical mean,level,45771,153,exploratory_interval,0.3304405008837598,0.32484713426387474,0.33659037759929117
-freeze-2021,history eligible,all cover,historical SD,level,45771,153,exploratory_interval,0.07809298698929568,0.07613326875095544,0.08015990247351222
-freeze-2021,history eligible,all cover,event minus historical mean,level,45771,153,exploratory_interval,-0.05657542247031223,-0.06107488272428918,-0.05220614561970091
-freeze-2021,history eligible,forest,historical mean,level,941,100,exploratory_interval,0.4747366175831441,0.46383918825641995,0.48588069389647986
-freeze-2021,history eligible,forest,historical SD,level,941,100,exploratory_interval,0.08408657619363444,0.07655282001330685,0.09047677159361817
-freeze-2021,history eligible,forest,event minus historical mean,level,941,100,exploratory_interval,-0.025864256334102116,-0.035901114013922354,-0.0134810849323784
-freeze-2021,history eligible,woody_wetland,historical mean,level,1837,109,exploratory_interval,0.4230327921421163,0.41076039736173675,0.43497706567957134
-freeze-2021,history eligible,woody_wetland,historical SD,level,1837,109,exploratory_interval,0.08488522049203864,0.07970325040234236,0.08994972102598929
-freeze-2021,history eligible,woody_wetland,event minus historical mean,level,1837,109,exploratory_interval,-0.028790509913301236,-0.03791776083448686,-0.018118321306619407
-freeze-2021,history eligible,herbaceous_wetland,historical mean,level,786,79,exploratory_interval,0.35948759779978645,0.34699693948745747,0.3734748624132648
-freeze-2021,history eligible,herbaceous_wetland,historical SD,level,786,79,exploratory_interval,0.08508107779931476,0.080248210486402,0.08986768476230471
-freeze-2021,history eligible,herbaceous_wetland,event minus historical mean,level,786,79,exploratory_interval,-0.06532308834654685,-0.08354265705308182,-0.048451230323477264
-freeze-2021,history eligible,grassland,historical mean,level,11,11,insufficient_blocks_or_centers,0.36205885762518103,,
-freeze-2021,history eligible,grassland,historical SD,level,11,11,insufficient_blocks_or_centers,0.08582771874286911,,
-freeze-2021,history eligible,grassland,event minus historical mean,level,11,11,insufficient_blocks_or_centers,-0.09933658621527931,,
-freeze-2021,history eligible,shrub,historical mean,level,12,6,insufficient_blocks_or_centers,0.3935755838950475,,
-freeze-2021,history eligible,shrub,historical SD,level,12,6,insufficient_blocks_or_centers,0.08832277202357848,,
-freeze-2021,history eligible,shrub,event minus historical mean,level,12,6,insufficient_blocks_or_centers,0.013776266326506933,,
-freeze-2021,history eligible,agriculture,historical mean,level,5696,125,exploratory_interval,0.35382888558336395,0.34685986730245444,0.3613473183596475
-freeze-2021,history eligible,agriculture,historical SD,level,5696,125,exploratory_interval,0.0784222937203431,0.07555729528921848,0.08124651160134126
-freeze-2021,history eligible,agriculture,event minus historical mean,level,5696,125,exploratory_interval,-0.03680877922380113,-0.043703654367052196,-0.030130441949764566
+freeze-2021,history eligible,all cover,historical mean,level,45773,153,exploratory_interval,0.3317091914274921,0.3260848797213532,0.33795580550234366
+freeze-2021,history eligible,all cover,historical SD,level,45773,153,exploratory_interval,0.07884599932747179,0.07686064122234944,0.08093947266339808
+freeze-2021,history eligible,all cover,event minus historical mean,level,45773,153,exploratory_interval,-0.05784989117649488,-0.06233182351526019,-0.05351190239567675
+freeze-2021,history eligible,forest,historical mean,level,941,100,exploratory_interval,0.4783176908964305,0.4675531911728725,0.4893897416487913
+freeze-2021,history eligible,forest,historical SD,level,941,100,exploratory_interval,0.08528097962028289,0.07804214398145026,0.09131117187233187
+freeze-2021,history eligible,forest,event minus historical mean,level,941,100,exploratory_interval,-0.02944532964738852,-0.03913212019727651,-0.017148919118979377
+freeze-2021,history eligible,woody_wetland,historical mean,level,1837,109,exploratory_interval,0.4267299645172232,0.414493812743727,0.43856915810176933
+freeze-2021,history eligible,woody_wetland,historical SD,level,1837,109,exploratory_interval,0.08628946404841262,0.08129879494957179,0.09123585017296376
+freeze-2021,history eligible,woody_wetland,event minus historical mean,level,1837,109,exploratory_interval,-0.03248768228840815,-0.04148303471167722,-0.02196840501260489
+freeze-2021,history eligible,herbaceous_wetland,historical mean,level,786,79,exploratory_interval,0.36121639461462735,0.34857989659679883,0.3753808064594427
+freeze-2021,history eligible,herbaceous_wetland,historical SD,level,786,79,exploratory_interval,0.08629277721284379,0.08161216537745315,0.09100703271077794
+freeze-2021,history eligible,herbaceous_wetland,event minus historical mean,level,786,79,exploratory_interval,-0.06705188508555483,-0.08535483454904282,-0.050248364079670864
+freeze-2021,history eligible,grassland,historical mean,level,11,11,insufficient_blocks_or_centers,0.36134168912063946,,
+freeze-2021,history eligible,grassland,historical SD,level,11,11,insufficient_blocks_or_centers,0.08647518808191473,,
+freeze-2021,history eligible,grassland,event minus historical mean,level,11,11,insufficient_blocks_or_centers,-0.09861941771073775,,
+freeze-2021,history eligible,shrub,historical mean,level,12,6,insufficient_blocks_or_centers,0.39704104016224545,,
+freeze-2021,history eligible,shrub,historical SD,level,12,6,insufficient_blocks_or_centers,0.09256410971283913,,
+freeze-2021,history eligible,shrub,event minus historical mean,level,12,6,insufficient_blocks_or_centers,0.010310810059309006,,
+freeze-2021,history eligible,agriculture,historical mean,level,5697,125,exploratory_interval,0.3564349329414568,0.3495950357878977,0.3638748922717522
+freeze-2021,history eligible,agriculture,historical SD,level,5697,125,exploratory_interval,0.08017263229336731,0.0773322800203201,0.08289321639719
+freeze-2021,history eligible,agriculture,event minus historical mean,level,5697,125,exploratory_interval,-0.03942840419381423,-0.04621229151555912,-0.03292377852683696
 drought-2023,event-specific,all cover,NDVI,pre,45635,153,exploratory_interval,0.5321613211383087,0.5182997858574849,0.5443729244290788
 drought-2023,event-specific,all cover,NDVI,event,45635,153,exploratory_interval,0.4550349741825139,0.4421521893959037,0.46702924650945593
 drought-2023,event-specific,all cover,NDVI,following,45635,153,exploratory_interval,0.5492772034647351,0.5351592753587607,0.5613334114003733

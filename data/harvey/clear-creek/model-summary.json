@@ -1,6 +1,6 @@
 {
-  "eligible_centers": 40489,
-  "mapped_flood_eligible": 4247,
+  "eligible_centers": 40511,
+  "mapped_flood_eligible": 4256,
   "primary": [
     {
       "population": "all matched centers",
@@ -10,12 +10,12 @@
       "fold": "pooled",
       "model": "mean only",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.08136478245406846,
-      "mae": 0.05356793570331976,
+      "rmse": 0.08143157444338131,
+      "mae": 0.05359799063848355,
       "skill_vs_training_mean": 0.0,
-      "rmse_change_vs_full": 0.005268166821355877
+      "rmse_change_vs_full": 0.005898880415618188
     },
     {
       "population": "all matched centers",
@@ -25,12 +25,12 @@
       "fold": "pooled",
       "model": "2016 condition",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.07928789059656255,
-      "mae": 0.053742140135409115,
-      "skill_vs_training_mean": 0.0503998106146748,
-      "rmse_change_vs_full": 0.003191274963849966
+      "rmse": 0.0793511321736968,
+      "mae": 0.053778120125852744,
+      "skill_vs_training_mean": 0.05044397953275215,
+      "rmse_change_vs_full": 0.0038184381459336753
     },
     {
       "population": "all matched centers",
@@ -40,11 +40,11 @@
       "fold": "pooled",
       "model": "full",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.07609661563271258,
-      "mae": 0.051736122143829985,
-      "skill_vs_training_mean": 0.12530277433401138,
+      "rmse": 0.07553269402776312,
+      "mae": 0.05101907158845128,
+      "skill_vs_training_mean": 0.13963192614119257,
       "rmse_change_vs_full": 0.0
     },
     {
@@ -55,12 +55,12 @@
       "fold": "pooled",
       "model": "drop terrain",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.07562665315797999,
-      "mae": 0.05129117521357505,
-      "skill_vs_training_mean": 0.13607343733431965,
-      "rmse_change_vs_full": -0.0004699624747325909
+      "rmse": 0.07521857535030949,
+      "mae": 0.050707597075122325,
+      "skill_vs_training_mean": 0.1467730912512618,
+      "rmse_change_vs_full": -0.000314118677453637
     },
     {
       "population": "all matched centers",
@@ -70,12 +70,12 @@
       "fold": "pooled",
       "model": "drop proximity",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.07634264066285174,
-      "mae": 0.05195757427314481,
-      "skill_vs_training_mean": 0.11963773173688341,
-      "rmse_change_vs_full": 0.000246025030139152
+      "rmse": 0.07576198599926054,
+      "mae": 0.051245129130689855,
+      "skill_vs_training_mean": 0.13440041876321784,
+      "rmse_change_vs_full": 0.00022929197149741676
     },
     {
       "population": "all matched centers",
@@ -85,12 +85,12 @@
       "fold": "pooled",
       "model": "drop history",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.07973917866421674,
-      "mae": 0.054368100899905,
-      "skill_vs_training_mean": 0.03955924429255753,
-      "rmse_change_vs_full": 0.003642563031504162
+      "rmse": 0.07981276677959986,
+      "mae": 0.054413935691181914,
+      "skill_vs_training_mean": 0.03936353297308648,
+      "rmse_change_vs_full": 0.0042800727518367415
     },
     {
       "population": "all matched centers",
@@ -100,12 +100,12 @@
       "fold": "pooled",
       "model": "drop land cover",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.07609460199612299,
-      "mae": 0.0518545679893292,
-      "skill_vs_training_mean": 0.12534906546062952,
-      "rmse_change_vs_full": -2.0136365895956354e-06
+      "rmse": 0.07566068829286662,
+      "mae": 0.0512775709262417,
+      "skill_vs_training_mean": 0.13671357443225507,
+      "rmse_change_vs_full": 0.00012799426510350098
     },
     {
       "population": "all matched centers",
@@ -115,12 +115,12 @@
       "fold": "pooled",
       "model": "drop mapped extent",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.0763206463257654,
-      "mae": 0.051896261249939894,
-      "skill_vs_training_mean": 0.1201449239187995,
-      "rmse_change_vs_full": 0.00022403069305282353
+      "rmse": 0.07573136322388759,
+      "mae": 0.051141416731316655,
+      "skill_vs_training_mean": 0.1351000230344318,
+      "rmse_change_vs_full": 0.00019866919612446243
     }
   ],
   "pooled": [
@@ -132,12 +132,12 @@
       "fold": "pooled",
       "model": "mean only",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.08136478245406846,
-      "mae": 0.05356793570331976,
+      "rmse": 0.08143157444338131,
+      "mae": 0.05359799063848355,
       "skill_vs_training_mean": 0.0,
-      "rmse_change_vs_full": 0.005268166821355877
+      "rmse_change_vs_full": 0.005898880415618188
     },
     {
       "population": "all matched centers",
@@ -147,12 +147,12 @@
       "fold": "pooled",
       "model": "2016 condition",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.07928789059656255,
-      "mae": 0.053742140135409115,
-      "skill_vs_training_mean": 0.0503998106146748,
-      "rmse_change_vs_full": 0.003191274963849966
+      "rmse": 0.0793511321736968,
+      "mae": 0.053778120125852744,
+      "skill_vs_training_mean": 0.05044397953275215,
+      "rmse_change_vs_full": 0.0038184381459336753
     },
     {
       "population": "all matched centers",
@@ -162,11 +162,11 @@
       "fold": "pooled",
       "model": "full",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.07609661563271258,
-      "mae": 0.051736122143829985,
-      "skill_vs_training_mean": 0.12530277433401138,
+      "rmse": 0.07553269402776312,
+      "mae": 0.05101907158845128,
+      "skill_vs_training_mean": 0.13963192614119257,
       "rmse_change_vs_full": 0.0
     },
     {
@@ -177,12 +177,12 @@
       "fold": "pooled",
       "model": "drop terrain",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.07562665315797999,
-      "mae": 0.05129117521357505,
-      "skill_vs_training_mean": 0.13607343733431965,
-      "rmse_change_vs_full": -0.0004699624747325909
+      "rmse": 0.07521857535030949,
+      "mae": 0.050707597075122325,
+      "skill_vs_training_mean": 0.1467730912512618,
+      "rmse_change_vs_full": -0.000314118677453637
     },
     {
       "population": "all matched centers",
@@ -192,12 +192,12 @@
       "fold": "pooled",
       "model": "drop proximity",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.07634264066285174,
-      "mae": 0.05195757427314481,
-      "skill_vs_training_mean": 0.11963773173688341,
-      "rmse_change_vs_full": 0.000246025030139152
+      "rmse": 0.07576198599926054,
+      "mae": 0.051245129130689855,
+      "skill_vs_training_mean": 0.13440041876321784,
+      "rmse_change_vs_full": 0.00022929197149741676
     },
     {
       "population": "all matched centers",
@@ -207,12 +207,12 @@
       "fold": "pooled",
       "model": "drop history",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.07973917866421674,
-      "mae": 0.054368100899905,
-      "skill_vs_training_mean": 0.03955924429255753,
-      "rmse_change_vs_full": 0.003642563031504162
+      "rmse": 0.07981276677959986,
+      "mae": 0.054413935691181914,
+      "skill_vs_training_mean": 0.03936353297308648,
+      "rmse_change_vs_full": 0.0042800727518367415
     },
     {
       "population": "all matched centers",
@@ -222,12 +222,12 @@
       "fold": "pooled",
       "model": "drop land cover",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.07609460199612299,
-      "mae": 0.0518545679893292,
-      "skill_vs_training_mean": 0.12534906546062952,
-      "rmse_change_vs_full": -2.0136365895956354e-06
+      "rmse": 0.07566068829286662,
+      "mae": 0.0512775709262417,
+      "skill_vs_training_mean": 0.13671357443225507,
+      "rmse_change_vs_full": 0.00012799426510350098
     },
     {
       "population": "all matched centers",
@@ -237,12 +237,12 @@
       "fold": "pooled",
       "model": "drop mapped extent",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.0763206463257654,
-      "mae": 0.051896261249939894,
-      "skill_vs_training_mean": 0.1201449239187995,
-      "rmse_change_vs_full": 0.00022403069305282353
+      "rmse": 0.07573136322388759,
+      "mae": 0.051141416731316655,
+      "skill_vs_training_mean": 0.1351000230344318,
+      "rmse_change_vs_full": 0.00019866919612446243
     },
     {
       "population": "all matched centers",
@@ -252,12 +252,12 @@
       "fold": "pooled",
       "model": "mean only",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.08123601500913522,
-      "mae": 0.05350483628821406,
+      "rmse": 0.08130280500234098,
+      "mae": 0.05353558287773032,
       "skill_vs_training_mean": 0.0,
-      "rmse_change_vs_full": 0.00440410555234981
+      "rmse_change_vs_full": 0.005040070311738629
     },
     {
       "population": "all matched centers",
@@ -267,12 +267,12 @@
       "fold": "pooled",
       "model": "2016 condition",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.07899778231165373,
-      "mae": 0.05339131188437102,
-      "skill_vs_training_mean": 0.05434531852548763,
-      "rmse_change_vs_full": 0.002165872854868328
+      "rmse": 0.07905790788965211,
+      "mae": 0.053424003485977915,
+      "skill_vs_training_mean": 0.05446071778836459,
+      "rmse_change_vs_full": 0.002795173199049761
     },
     {
       "population": "all matched centers",
@@ -282,11 +282,11 @@
       "fold": "pooled",
       "model": "full",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.0768319094567854,
-      "mae": 0.05235178389257789,
-      "skill_vs_training_mean": 0.10548828883013173,
+      "rmse": 0.07626273469060235,
+      "mae": 0.05165487146277198,
+      "skill_vs_training_mean": 0.12013976493037926,
       "rmse_change_vs_full": 0.0
     },
     {
@@ -297,12 +297,12 @@
       "fold": "pooled",
       "model": "drop terrain",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.07608350770449439,
-      "mae": 0.051628847876841556,
-      "skill_vs_training_mean": 0.12282987615577612,
-      "rmse_change_vs_full": -0.0007484017522910169
+      "rmse": 0.07549643406602484,
+      "mae": 0.050884574136896024,
+      "skill_vs_training_mean": 0.13773289283137957,
+      "rmse_change_vs_full": -0.0007663006245775122
     },
     {
       "population": "all matched centers",
@@ -312,12 +312,12 @@
       "fold": "pooled",
       "model": "drop proximity",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.07723449031729919,
-      "mae": 0.05272390108488393,
-      "skill_vs_training_mean": 0.09608967435303017,
-      "rmse_change_vs_full": 0.00040258086051378483
+      "rmse": 0.07668618811075763,
+      "mae": 0.052075933143060284,
+      "skill_vs_training_mean": 0.11034168430140989,
+      "rmse_change_vs_full": 0.00042345342015527587
     },
     {
       "population": "all matched centers",
@@ -327,12 +327,12 @@
       "fold": "pooled",
       "model": "drop history",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.08018389318292748,
-      "mae": 0.054740882302797576,
-      "skill_vs_training_mean": 0.025735102583806402,
-      "rmse_change_vs_full": 0.00335198372614208
+      "rmse": 0.08024933911376139,
+      "mae": 0.05477852590567563,
+      "skill_vs_training_mean": 0.025746733952076717,
+      "rmse_change_vs_full": 0.00398660442315904
     },
     {
       "population": "all matched centers",
@@ -342,12 +342,12 @@
       "fold": "pooled",
       "model": "drop land cover",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.07684952984351784,
-      "mae": 0.05239415051694715,
-      "skill_vs_training_mean": 0.10507795281840127,
-      "rmse_change_vs_full": 1.7620386732433713e-05
+      "rmse": 0.0764360270694275,
+      "mae": 0.051866660394018445,
+      "skill_vs_training_mean": 0.11613659597409065,
+      "rmse_change_vs_full": 0.00017329237882514337
     },
     {
       "population": "all matched centers",
@@ -357,12 +357,12 @@
       "fold": "pooled",
       "model": "drop mapped extent",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.07715700225611702,
-      "mae": 0.052690062821263955,
-      "skill_vs_training_mean": 0.0979025204589884,
-      "rmse_change_vs_full": 0.00032509279933161384
+      "rmse": 0.07661913024901525,
+      "mae": 0.052034805587912,
+      "skill_vs_training_mean": 0.11189691873730212,
+      "rmse_change_vs_full": 0.0003563955584128947
     },
     {
       "population": "all matched centers",
@@ -372,12 +372,12 @@
       "fold": "pooled",
       "model": "mean only",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.09544297089894138,
-      "mae": 0.06525329837429798,
+      "rmse": 0.0954720309071443,
+      "mae": 0.06527088354966164,
       "skill_vs_training_mean": 0.0,
-      "rmse_change_vs_full": -0.000351412613228963
+      "rmse_change_vs_full": -0.000353912834082315
     },
     {
       "population": "all matched centers",
@@ -387,12 +387,12 @@
       "fold": "pooled",
       "model": "2016 condition",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.0953525615578563,
-      "mae": 0.06580558551344849,
-      "skill_vs_training_mean": 0.0018936233782823608,
-      "rmse_change_vs_full": -0.0004418219543140395
+      "rmse": 0.09538005713659022,
+      "mae": 0.06582466083440174,
+      "skill_vs_training_mean": 0.0019257884813875803,
+      "rmse_change_vs_full": -0.00044588660463640295
     },
     {
       "population": "all matched centers",
@@ -402,11 +402,11 @@
       "fold": "pooled",
       "model": "full",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.09579438351217034,
-      "mae": 0.06618241669690633,
-      "skill_vs_training_mean": -0.0073773803363332835,
+      "rmse": 0.09582594374122662,
+      "mae": 0.0662316249685115,
+      "skill_vs_training_mean": -0.007427700122707437,
       "rmse_change_vs_full": 0.0
     },
     {
@@ -417,12 +417,12 @@
       "fold": "pooled",
       "model": "drop terrain",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.09531985617734542,
-      "mae": 0.0660642964945127,
-      "skill_vs_training_mean": 0.0025781954557779763,
-      "rmse_change_vs_full": -0.00047452733482492016
+      "rmse": 0.09525124232437915,
+      "mae": 0.06603558633636653,
+      "skill_vs_training_mean": 0.0046198511307025125,
+      "rmse_change_vs_full": -0.0005747014168474701
     },
     {
       "population": "all matched centers",
@@ -432,12 +432,12 @@
       "fold": "pooled",
       "model": "drop proximity",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.09577606220144508,
-      "mae": 0.0660164048090788,
-      "skill_vs_training_mean": -0.006992081984495746,
-      "rmse_change_vs_full": -1.832131072526666e-05
+      "rmse": 0.09579280116112238,
+      "mae": 0.06605304622084034,
+      "skill_vs_training_mean": -0.0067309581342243074,
+      "rmse_change_vs_full": -3.3142580104242314e-05
     },
     {
       "population": "all matched centers",
@@ -447,12 +447,12 @@
       "fold": "pooled",
       "model": "drop history",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.09578883789505983,
-      "mae": 0.06619756446428533,
-      "skill_vs_training_mean": -0.007260747871508322,
-      "rmse_change_vs_full": -5.5456171105111585e-06
+      "rmse": 0.09580571330746326,
+      "mae": 0.06621256478875434,
+      "skill_vs_training_mean": -0.007002375889779255,
+      "rmse_change_vs_full": -2.023043376335465e-05
     },
     {
       "population": "all matched centers",
@@ -462,12 +462,12 @@
       "fold": "pooled",
       "model": "drop land cover",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.09555997200554013,
-      "mae": 0.06602429500893243,
-      "skill_vs_training_mean": -0.002453251818002933,
-      "rmse_change_vs_full": -0.00023441150663021382
+      "rmse": 0.09559671238221568,
+      "mae": 0.06605910836549998,
+      "skill_vs_training_mean": -0.0026136008132653377,
+      "rmse_change_vs_full": -0.00022923135901094238
     },
     {
       "population": "all matched centers",
@@ -477,12 +477,12 @@
       "fold": "pooled",
       "model": "drop mapped extent",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.09639564808968606,
-      "mae": 0.06672114436378582,
-      "skill_vs_training_mean": -0.02006290921540521,
-      "rmse_change_vs_full": 0.0006012645775157199
+      "rmse": 0.09644458756320246,
+      "mae": 0.0667964149530081,
+      "skill_vs_training_mean": -0.02047741684979454,
+      "rmse_change_vs_full": 0.0006186438219758367
     },
     {
       "population": "all matched centers",
@@ -492,12 +492,12 @@
       "fold": "pooled",
       "model": "mean only",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.09447435535975596,
-      "mae": 0.06415017360333428,
+      "rmse": 0.0945121839527755,
+      "mae": 0.06417580709076279,
       "skill_vs_training_mean": 0.0,
-      "rmse_change_vs_full": -0.00013065283403734806
+      "rmse_change_vs_full": -8.49941212917732e-05
     },
     {
       "population": "all matched centers",
@@ -507,12 +507,12 @@
       "fold": "pooled",
       "model": "2016 condition",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.09442766186446978,
-      "mae": 0.06484774622519444,
-      "skill_vs_training_mean": 0.0009882460926204928,
-      "rmse_change_vs_full": -0.00017734632932352168
+      "rmse": 0.09446538076362576,
+      "mae": 0.0648761992367487,
+      "skill_vs_training_mean": 0.0009901707597059772,
+      "rmse_change_vs_full": -0.00013179731044150877
     },
     {
       "population": "all matched centers",
@@ -522,11 +522,11 @@
       "fold": "pooled",
       "model": "full",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.0946050081937933,
-      "mae": 0.06483764699902267,
-      "skill_vs_training_mean": -0.002767802466160152,
+      "rmse": 0.09459717807406727,
+      "mae": 0.0648358613134685,
+      "skill_vs_training_mean": -0.0017993942163596621,
       "rmse_change_vs_full": 0.0
     },
     {
@@ -537,12 +537,12 @@
       "fold": "pooled",
       "model": "drop terrain",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.09425251716812327,
-      "mae": 0.06478144023269886,
-      "skill_vs_training_mean": 0.004690748895557428,
-      "rmse_change_vs_full": -0.000352491025670032
+      "rmse": 0.09417175434498844,
+      "mae": 0.06475389481671458,
+      "skill_vs_training_mean": 0.007190956462043152,
+      "rmse_change_vs_full": -0.0004254237290788332
     },
     {
       "population": "all matched centers",
@@ -552,12 +552,12 @@
       "fold": "pooled",
       "model": "drop proximity",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.09467782255507859,
-      "mae": 0.0648291160589597,
-      "skill_vs_training_mean": -0.004311991244641877,
-      "rmse_change_vs_full": 7.281436128528385e-05
+      "rmse": 0.09466234063347699,
+      "mae": 0.06481918972938278,
+      "skill_vs_training_mean": -0.0031800336313474453,
+      "rmse_change_vs_full": 6.516255940972049e-05
     },
     {
       "population": "all matched centers",
@@ -567,12 +567,12 @@
       "fold": "pooled",
       "model": "drop history",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.094570729857922,
-      "mae": 0.0648016702781896,
-      "skill_vs_training_mean": -0.0020412662087596622,
-      "rmse_change_vs_full": -3.427833587130169e-05
+      "rmse": 0.09459524885556936,
+      "mae": 0.06482199933412268,
+      "skill_vs_training_mean": -0.0017585331620622036,
+      "rmse_change_vs_full": -1.9292184979119442e-06
     },
     {
       "population": "all matched centers",
@@ -582,12 +582,12 @@
       "fold": "pooled",
       "model": "drop land cover",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.09430072501476938,
-      "mae": 0.06468702704079864,
-      "skill_vs_training_mean": 0.003672336063327064,
-      "rmse_change_vs_full": -0.0003042831790239231
+      "rmse": 0.09428615448116631,
+      "mae": 0.06466784476287485,
+      "skill_vs_training_mean": 0.004777356381819642,
+      "rmse_change_vs_full": -0.00031102359290095805
     },
     {
       "population": "all matched centers",
@@ -597,12 +597,12 @@
       "fold": "pooled",
       "model": "drop mapped extent",
       "train_n": null,
-      "test_n": 40489,
+      "test_n": 40511,
       "status": "evaluated",
-      "rmse": 0.09466664716203403,
-      "mae": 0.06476195666716658,
-      "skill_vs_training_mean": -0.004074915263271972,
-      "rmse_change_vs_full": 6.163896824072645e-05
+      "rmse": 0.09467045038545814,
+      "mae": 0.06477644616658636,
+      "skill_vs_training_mean": -0.003351926481194978,
+      "rmse_change_vs_full": 7.327231139087065e-05
     },
     {
       "population": "inside mapped flood extent",
@@ -612,7 +612,7 @@
       "fold": "pooled",
       "model": "all",
       "train_n": null,
-      "test_n": 4247,
+      "test_n": 4256,
       "status": "incomplete_folds",
       "rmse": null,
       "mae": null,
@@ -627,7 +627,7 @@
       "fold": "pooled",
       "model": "all",
       "train_n": null,
-      "test_n": 4228,
+      "test_n": 4237,
       "status": "incomplete_folds",
       "rmse": null,
       "mae": null,
@@ -642,7 +642,7 @@
       "fold": "pooled",
       "model": "all",
       "train_n": null,
-      "test_n": 4247,
+      "test_n": 4256,
       "status": "incomplete_folds",
       "rmse": null,
       "mae": null,
@@ -657,7 +657,7 @@
       "fold": "pooled",
       "model": "all",
       "train_n": null,
-      "test_n": 4228,
+      "test_n": 4237,
       "status": "incomplete_folds",
       "rmse": null,
       "mae": null,
@@ -686,26 +686,26 @@
         2006,
         2007,
         2008,
+        2009,
+        2011,
         2016,
         2017,
-        2018
+        2018,
+        2021
       ],
       "missing_baseline_years": [
-        2009,
         2010,
-        2011,
         2012,
         2013,
         2014,
         2015,
         2019,
         2020,
-        2021,
         2022
       ],
-      "baseline_mean_mm": 392.93958333333336,
-      "anomaly_mm": -242.63958333333338,
-      "percent_of_available_mean": 38.25015508109282
+      "baseline_mean_mm": 379.065,
+      "anomaly_mm": -228.76500000000001,
+      "percent_of_available_mean": 39.65019191959162
     },
     {
       "window": "April–September",
@@ -727,26 +727,26 @@
         2006,
         2007,
         2008,
+        2009,
+        2011,
         2016,
         2017,
-        2018
+        2018,
+        2021
       ],
       "missing_baseline_years": [
-        2009,
         2010,
-        2011,
         2012,
         2013,
         2014,
         2015,
         2019,
         2020,
-        2021,
         2022
       ],
-      "baseline_mean_mm": 679.0833333333333,
-      "anomaly_mm": -246.7833333333333,
-      "percent_of_available_mean": 63.65934470487176
+      "baseline_mean_mm": 667.5016666666666,
+      "anomaly_mm": -235.2016666666666,
+      "percent_of_available_mean": 64.7638832362466
     }
   ],
   "hydrology": [
@@ -763,11 +763,14 @@
       "comparator_years": [
         2007,
         2008,
+        2009,
+        2011,
         2016,
         2017,
-        2018
+        2018,
+        2021
       ],
-      "comparator_median_of_yearly_medians": 21.2
+      "comparator_median_of_yearly_medians": 17.7
     },
     {
       "window": "Q3",
@@ -781,11 +784,14 @@
       "minimum": 31.17,
       "comparator_years": [
         2008,
+        2009,
+        2011,
         2016,
         2017,
-        2018
+        2018,
+        2021
       ],
-      "comparator_median_of_yearly_medians": 31.415
+      "comparator_median_of_yearly_medians": 31.33
     },
     {
       "window": "Q3",
@@ -826,10 +832,13 @@
       "comparator_years": [
         2007,
         2008,
+        2009,
+        2011,
         2016,
-        2017
+        2017,
+        2021
       ],
-      "comparator_median_of_yearly_medians": 24.55
+      "comparator_median_of_yearly_medians": 20.0
     },
     {
       "window": "April–September",
@@ -843,10 +852,13 @@
       "minimum": 31.17,
       "comparator_years": [
         2008,
+        2009,
+        2011,
         2016,
-        2017
+        2017,
+        2021
       ],
-      "comparator_median_of_yearly_medians": 31.42
+      "comparator_median_of_yearly_medians": 30.82
     },
     {
       "window": "April–September",

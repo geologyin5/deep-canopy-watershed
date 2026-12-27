@@ -134,69 +134,69 @@ relative_stream_elevation_m,10 to <inf,mapped flood extent,2018 minus 2016,0,0,n
 relative_stream_elevation_m,10 to <inf,outside or unknown,2017 minus 2016,84,7,insufficient_blocks_or_centers,0.005593314855581238,,
 relative_stream_elevation_m,10 to <inf,outside or unknown,2018 minus 2017,84,7,insufficient_blocks_or_centers,0.05219668513607411,,
 relative_stream_elevation_m,10 to <inf,outside or unknown,2018 minus 2016,84,7,insufficient_blocks_or_centers,0.0577900003464449,,
-historical variability,all cover,all,historical_sd,40501,152,exploratory_interval,0.09299644667825899,0.0899466260155753,0.09635947211552823
-historical variability,all cover,all,event_minus_historical_mean,40501,152,exploratory_interval,0.0019475604668000236,-0.004074879117403178,0.0075826295266815495
-historical variability,all cover,all,historical_absolute_change_exceedance_fraction,37750,152,exploratory_interval,0.5455985178177231,0.5355939170606885,0.5563827366764102
-historical variability,all cover,mapped flood extent,historical_sd,4250,58,exploratory_interval,0.09009174939003937,0.08472913002825211,0.095290230267638
-historical variability,all cover,mapped flood extent,event_minus_historical_mean,4250,58,exploratory_interval,-0.014468415774843271,-0.02421807236102094,-0.00412206532297243
-historical variability,all cover,mapped flood extent,historical_absolute_change_exceedance_fraction,3769,58,exploratory_interval,0.5332682661815058,0.5175312369246298,0.5495060652427888
-historical variability,all cover,outside or unknown,historical_sd,36251,152,exploratory_interval,0.0933369880005655,0.09004338871052557,0.09682679994919369
-historical variability,all cover,outside or unknown,event_minus_historical_mean,36251,152,exploratory_interval,0.003872139072272535,-0.0026260269641444726,0.01017679139502913
-historical variability,all cover,outside or unknown,historical_absolute_change_exceedance_fraction,33981,152,exploratory_interval,0.5469661267290825,0.5349810103630592,0.5589972672235671
-historical variability,forest,all,historical_sd,855,96,exploratory_interval,0.06351834773276634,0.06038263511668702,0.0668592060744121
-historical variability,forest,all,event_minus_historical_mean,855,96,exploratory_interval,0.03540147644037392,0.02514576604976684,0.04301213618719293
-historical variability,forest,all,historical_absolute_change_exceedance_fraction,751,92,exploratory_interval,0.5816958341259272,0.5469909526146846,0.6131221143918223
-historical variability,forest,mapped flood extent,historical_sd,50,15,exploratory_interval,0.0768627256155014,0.06431119846564795,0.08582358717059789
-historical variability,forest,mapped flood extent,event_minus_historical_mean,50,15,exploratory_interval,0.025003870129585267,-0.002185542705824704,0.05306797875248691
-historical variability,forest,mapped flood extent,historical_absolute_change_exceedance_fraction,32,14,exploratory_interval,0.5592633928571428,0.4654656862745098,0.7125022108843537
-historical variability,forest,outside or unknown,historical_sd,805,96,exploratory_interval,0.0626895043860126,0.06000333242511685,0.06572511350479021
-historical variability,forest,outside or unknown,event_minus_historical_mean,805,96,exploratory_interval,0.03604729049694464,0.026572045217513867,0.0436963498820872
-historical variability,forest,outside or unknown,historical_absolute_change_exceedance_fraction,719,91,exploratory_interval,0.5826942181601431,0.5449847592545444,0.6153908611141825
-historical variability,woody_wetland,all,historical_sd,1605,111,exploratory_interval,0.06405888764170285,0.05960037096599814,0.06852556947840438
-historical variability,woody_wetland,all,event_minus_historical_mean,1605,111,exploratory_interval,0.023248532739383782,0.014613693801718423,0.031213724900963656
-historical variability,woody_wetland,all,historical_absolute_change_exceedance_fraction,1439,109,exploratory_interval,0.5597984711605283,0.5230866589678543,0.591516424586582
-historical variability,woody_wetland,mapped flood extent,historical_sd,174,31,exploratory_interval,0.06991231103224316,0.06453300852924354,0.07531300298345726
-historical variability,woody_wetland,mapped flood extent,event_minus_historical_mean,174,31,exploratory_interval,-0.024470483263333637,-0.0425511984140276,-0.005266118717433797
-historical variability,woody_wetland,mapped flood extent,historical_absolute_change_exceedance_fraction,138,31,exploratory_interval,0.4508971704623878,0.3676562656322477,0.5351852472046584
-historical variability,woody_wetland,outside or unknown,historical_sd,1431,108,exploratory_interval,0.06334715062566232,0.05823863919277857,0.06843818225551596
-historical variability,woody_wetland,outside or unknown,event_minus_historical_mean,1431,108,exploratory_interval,0.02905084495774355,0.020931651896834654,0.03695796798452805
-historical variability,woody_wetland,outside or unknown,historical_absolute_change_exceedance_fraction,1301,106,exploratory_interval,0.5713498773836976,0.5340617319860275,0.604366854665574
-historical variability,herbaceous_wetland,all,historical_sd,674,75,exploratory_interval,0.10444702924635449,0.09550090670377874,0.11594585012225307
-historical variability,herbaceous_wetland,all,event_minus_historical_mean,674,75,exploratory_interval,-0.016560028718911577,-0.03787479861306043,0.003420938520505417
-historical variability,herbaceous_wetland,all,historical_absolute_change_exceedance_fraction,637,72,exploratory_interval,0.5371383718322493,0.470315519619765,0.5942111304284908
-historical variability,herbaceous_wetland,mapped flood extent,historical_sd,147,22,exploratory_interval,0.07876534226546887,0.07209063091228617,0.08466553436094759
-historical variability,herbaceous_wetland,mapped flood extent,event_minus_historical_mean,147,22,exploratory_interval,-0.02023614932890652,-0.059302048662358574,0.012893367914207995
-historical variability,herbaceous_wetland,mapped flood extent,historical_absolute_change_exceedance_fraction,134,21,exploratory_interval,0.5324804548685146,0.42475862817089455,0.6217442778100855
-historical variability,herbaceous_wetland,outside or unknown,historical_sd,527,69,exploratory_interval,0.11161061176284441,0.10112907264238077,0.1247456688779438
-historical variability,herbaceous_wetland,outside or unknown,event_minus_historical_mean,527,69,exploratory_interval,-0.015534621262233669,-0.040371329617541585,0.007066251338264706
-historical variability,herbaceous_wetland,outside or unknown,historical_absolute_change_exceedance_fraction,503,66,exploratory_interval,0.538379248319606,0.4666679089049001,0.6046837266156463
-historical variability,grassland,all,historical_sd,6,6,insufficient_blocks_or_centers,0.08736292459070683,,
-historical variability,grassland,all,event_minus_historical_mean,6,6,insufficient_blocks_or_centers,-0.024922748406728108,,
-historical variability,grassland,all,historical_absolute_change_exceedance_fraction,5,5,insufficient_blocks_or_centers,0.255,,
-historical variability,grassland,mapped flood extent,historical_sd,3,3,insufficient_blocks_or_centers,0.05081264674663544,,
-historical variability,grassland,mapped flood extent,event_minus_historical_mean,3,3,insufficient_blocks_or_centers,0.0027137398719787598,,
-historical variability,grassland,mapped flood extent,historical_absolute_change_exceedance_fraction,3,3,insufficient_blocks_or_centers,0.24444444444444446,,
-historical variability,grassland,outside or unknown,historical_sd,3,3,insufficient_blocks_or_centers,0.12391320243477821,,
-historical variability,grassland,outside or unknown,event_minus_historical_mean,3,3,insufficient_blocks_or_centers,-0.052559236685434975,,
-historical variability,grassland,outside or unknown,historical_absolute_change_exceedance_fraction,2,2,insufficient_blocks_or_centers,0.2708333333333333,,
-historical variability,shrub,all,historical_sd,6,4,insufficient_blocks_or_centers,0.1158274586002032,,
-historical variability,shrub,all,event_minus_historical_mean,6,4,insufficient_blocks_or_centers,0.06524732708930969,,
-historical variability,shrub,all,historical_absolute_change_exceedance_fraction,3,3,insufficient_blocks_or_centers,0.6547619047619048,,
-historical variability,shrub,mapped flood extent,historical_sd,2,2,insufficient_blocks_or_centers,0.1162966787815094,,
-historical variability,shrub,mapped flood extent,event_minus_historical_mean,2,2,insufficient_blocks_or_centers,0.055990636348724365,,
-historical variability,shrub,mapped flood extent,historical_absolute_change_exceedance_fraction,1,1,insufficient_blocks_or_centers,0.7142857142857143,,
-historical variability,shrub,outside or unknown,historical_sd,4,3,insufficient_blocks_or_centers,0.1155928485095501,,
-historical variability,shrub,outside or unknown,event_minus_historical_mean,4,3,insufficient_blocks_or_centers,0.06987567245960236,,
-historical variability,shrub,outside or unknown,historical_absolute_change_exceedance_fraction,2,2,insufficient_blocks_or_centers,0.625,,
-historical variability,agriculture,all,historical_sd,5657,128,exploratory_interval,0.09394093835915707,0.09074126334971892,0.09706455361045295
-historical variability,agriculture,all,event_minus_historical_mean,5657,128,exploratory_interval,0.03941357624136729,0.02964678530254875,0.04879370705271728
-historical variability,agriculture,all,historical_absolute_change_exceedance_fraction,5100,128,exploratory_interval,0.5994402427637722,0.575398264435502,0.62057744580818
-historical variability,agriculture,mapped flood extent,historical_sd,469,37,exploratory_interval,0.10035350269028373,0.09442090101010586,0.10520011243334186
-historical variability,agriculture,mapped flood extent,event_minus_historical_mean,469,37,exploratory_interval,0.012564782903138508,-0.00394155515835115,0.024521458287820354
-historical variability,agriculture,mapped flood extent,historical_absolute_change_exceedance_fraction,374,35,exploratory_interval,0.5518079959256429,0.5033607450738916,0.5966456130192301
-historical variability,agriculture,outside or unknown,historical_sd,5188,125,exploratory_interval,0.09336123661064158,0.09037592810339397,0.09690579212876896
-historical variability,agriculture,outside or unknown,event_minus_historical_mean,5188,125,exploratory_interval,0.0418407319999697,0.030613540278416587,0.05055064063974786
-historical variability,agriculture,outside or unknown,historical_absolute_change_exceedance_fraction,4726,125,exploratory_interval,0.6032097011466456,0.5792983290685391,0.6261891359534042
+historical variability,all cover,all,historical_sd,40513,152,exploratory_interval,0.10096542011714994,0.09720421314283913,0.10459836475526187
+historical variability,all cover,all,event_minus_historical_mean,40513,152,exploratory_interval,0.019361867389320074,0.014082434183858936,0.02440152760713449
+historical variability,all cover,all,historical_absolute_change_exceedance_fraction,40508,152,exploratory_interval,0.5630523373063165,0.552226499918664,0.5745872143490194
+historical variability,all cover,mapped flood extent,historical_sd,4257,58,exploratory_interval,0.09888641884043334,0.09250624068177081,0.10480548388976677
+historical variability,all cover,mapped flood extent,event_minus_historical_mean,4257,58,exploratory_interval,0.0021756938659748563,-0.007943756853174017,0.012627122308692377
+historical variability,all cover,mapped flood extent,historical_absolute_change_exceedance_fraction,4254,58,exploratory_interval,0.543248496111025,0.5281805987650787,0.5576617883555638
+historical variability,all cover,outside or unknown,historical_sd,36256,152,exploratory_interval,0.10120952615297801,0.09714104040326976,0.10549294256479966
+historical variability,all cover,outside or unknown,event_minus_historical_mean,36256,152,exploratory_interval,0.021379782787843922,0.015977209954518456,0.026409437607126343
+historical variability,all cover,outside or unknown,historical_absolute_change_exceedance_fraction,36254,152,exploratory_interval,0.5653760958004075,0.552635252938471,0.5784751815142419
+historical variability,forest,all,historical_sd,855,96,exploratory_interval,0.05648448579666907,0.054545632298331044,0.058449510222985175
+historical variability,forest,all,event_minus_historical_mean,855,96,exploratory_interval,0.03048518509195562,0.02028369485188271,0.03783361765361099
+historical variability,forest,all,historical_absolute_change_exceedance_fraction,855,96,exploratory_interval,0.6115270514739664,0.5760760884611825,0.6408457675964729
+historical variability,forest,mapped flood extent,historical_sd,50,15,exploratory_interval,0.07090321324765682,0.06342947505291176,0.0777401152204684
+historical variability,forest,mapped flood extent,event_minus_historical_mean,50,15,exploratory_interval,0.023230454325675963,0.0022813079213934314,0.051539438222489665
+historical variability,forest,mapped flood extent,historical_absolute_change_exceedance_fraction,50,15,exploratory_interval,0.5620029854203767,0.4874456621694916,0.6720797702699878
+historical variability,forest,outside or unknown,historical_sd,805,96,exploratory_interval,0.05558891266306735,0.053726111715382274,0.057471552274589395
+historical variability,forest,outside or unknown,event_minus_historical_mean,805,96,exploratory_interval,0.030935789487376717,0.021521586645255355,0.03837241168740051
+historical variability,forest,outside or unknown,historical_absolute_change_exceedance_fraction,805,96,exploratory_interval,0.6146030804213944,0.5751734435768621,0.6465896710887312
+historical variability,woody_wetland,all,historical_sd,1605,111,exploratory_interval,0.06496204788393321,0.060551373639258055,0.06949954668765276
+historical variability,woody_wetland,all,event_minus_historical_mean,1605,111,exploratory_interval,0.022130459547042847,0.014295286414712493,0.029631804785747083
+historical variability,woody_wetland,all,historical_absolute_change_exceedance_fraction,1605,111,exploratory_interval,0.5864296766267,0.5517743198282434,0.6140961312523486
+historical variability,woody_wetland,mapped flood extent,historical_sd,174,31,exploratory_interval,0.07047121749184597,0.06577229759088893,0.07602161894061865
+historical variability,woody_wetland,mapped flood extent,event_minus_historical_mean,174,31,exploratory_interval,-0.023684599961357557,-0.04084909163388313,-0.0052449788267061705
+historical variability,woody_wetland,mapped flood extent,historical_absolute_change_exceedance_fraction,174,31,exploratory_interval,0.4431131827920275,0.371300949127058,0.5181571657409882
+historical variability,woody_wetland,outside or unknown,historical_sd,1431,108,exploratory_interval,0.06429216981840084,0.05956839197360303,0.06920298173362248
+historical variability,woody_wetland,outside or unknown,event_minus_historical_mean,1431,108,exploratory_interval,0.027701263428567425,0.020113024019160944,0.03498758386077631
+historical variability,woody_wetland,outside or unknown,historical_absolute_change_exceedance_fraction,1431,108,exploratory_interval,0.6038560008246266,0.5715697525716208,0.6311273193418189
+historical variability,herbaceous_wetland,all,historical_sd,677,75,exploratory_interval,0.11861227153411116,0.11022124483888127,0.12914894328417525
+historical variability,herbaceous_wetland,all,event_minus_historical_mean,677,75,exploratory_interval,-0.013179136299840457,-0.03516689095057563,0.00714835622827103
+historical variability,herbaceous_wetland,all,historical_absolute_change_exceedance_fraction,677,75,exploratory_interval,0.5284686976533493,0.4729663301301932,0.578073744475038
+historical variability,herbaceous_wetland,mapped flood extent,historical_sd,150,22,exploratory_interval,0.08732259526848793,0.07944018862782089,0.0948935399634789
+historical variability,herbaceous_wetland,mapped flood extent,event_minus_historical_mean,150,22,exploratory_interval,-0.015859443147977194,-0.0550284463901222,0.020521863137094074
+historical variability,herbaceous_wetland,mapped flood extent,historical_absolute_change_exceedance_fraction,150,22,exploratory_interval,0.5029866354511663,0.39164809906395387,0.6051105993583934
+historical variability,herbaceous_wetland,outside or unknown,historical_sd,527,69,exploratory_interval,0.1275182514958635,0.11692837603924902,0.13827374709969922
+historical variability,herbaceous_wetland,outside or unknown,event_minus_historical_mean,527,69,exploratory_interval,-0.01241624061251501,-0.03831368142704894,0.012057136541987475
+historical variability,herbaceous_wetland,outside or unknown,historical_absolute_change_exceedance_fraction,527,69,exploratory_interval,0.5357216565344259,0.4668512240233873,0.5927751427623407
+historical variability,grassland,all,historical_sd,6,6,insufficient_blocks_or_centers,0.08329922830065091,,
+historical variability,grassland,all,event_minus_historical_mean,6,6,insufficient_blocks_or_centers,-0.019792770346005756,,
+historical variability,grassland,all,historical_absolute_change_exceedance_fraction,6,6,insufficient_blocks_or_centers,0.2131297446514838,,
+historical variability,grassland,mapped flood extent,historical_sd,3,3,insufficient_blocks_or_centers,0.05019540463884672,,
+historical variability,grassland,mapped flood extent,event_minus_historical_mean,3,3,insufficient_blocks_or_centers,-0.002384523550669352,,
+historical variability,grassland,mapped flood extent,historical_absolute_change_exceedance_fraction,3,3,insufficient_blocks_or_centers,0.32705314009661834,,
+historical variability,grassland,outside or unknown,historical_sd,3,3,insufficient_blocks_or_centers,0.11640305196245511,,
+historical variability,grassland,outside or unknown,event_minus_historical_mean,3,3,insufficient_blocks_or_centers,-0.03720101714134216,,
+historical variability,grassland,outside or unknown,historical_absolute_change_exceedance_fraction,3,3,insufficient_blocks_or_centers,0.0992063492063492,,
+historical variability,shrub,all,historical_sd,6,4,insufficient_blocks_or_centers,0.08524697460234165,,
+historical variability,shrub,all,event_minus_historical_mean,6,4,insufficient_blocks_or_centers,0.05007842183113098,,
+historical variability,shrub,all,historical_absolute_change_exceedance_fraction,6,4,insufficient_blocks_or_centers,0.6269657275092058,,
+historical variability,shrub,mapped flood extent,historical_sd,2,2,insufficient_blocks_or_centers,0.08500926196575165,,
+historical variability,shrub,mapped flood extent,event_minus_historical_mean,2,2,insufficient_blocks_or_centers,0.03938129544258118,,
+historical variability,shrub,mapped flood extent,historical_absolute_change_exceedance_fraction,2,2,insufficient_blocks_or_centers,0.575098814229249,,
+historical variability,shrub,outside or unknown,historical_sd,4,3,insufficient_blocks_or_centers,0.08536583092063665,,
+historical variability,shrub,outside or unknown,event_minus_historical_mean,4,3,insufficient_blocks_or_centers,0.055426985025405884,,
+historical variability,shrub,outside or unknown,historical_absolute_change_exceedance_fraction,4,3,insufficient_blocks_or_centers,0.6528991841491841,,
+historical variability,agriculture,all,historical_sd,5658,128,exploratory_interval,0.11199833560944362,0.10829732699885168,0.11562307508327417
+historical variability,agriculture,all,event_minus_historical_mean,5658,128,exploratory_interval,0.053382953608486924,0.04482008896032184,0.06216378172077835
+historical variability,agriculture,all,historical_absolute_change_exceedance_fraction,5657,128,exploratory_interval,0.6317610014628378,0.6104368514885602,0.6523212956736198
+historical variability,agriculture,mapped flood extent,historical_sd,469,37,exploratory_interval,0.11014488971690888,0.10562377313254637,0.11539672568908826
+historical variability,agriculture,mapped flood extent,event_minus_historical_mean,469,37,exploratory_interval,0.018814801089545048,0.004229349056069199,0.030761268212590252
+historical variability,agriculture,mapped flood extent,historical_absolute_change_exceedance_fraction,469,37,exploratory_interval,0.5660387137037883,0.5169786847947374,0.6038902280479678
+historical variability,agriculture,outside or unknown,historical_sd,5189,125,exploratory_interval,0.1121658565428795,0.10800694287537817,0.11647613117285105
+historical variability,agriculture,outside or unknown,event_minus_historical_mean,5189,125,exploratory_interval,0.05650734434492626,0.04625710484345303,0.06433336302999108
+historical variability,agriculture,outside or unknown,historical_absolute_change_exceedance_fraction,5188,125,exploratory_interval,0.6377023570833067,0.6154335999870246,0.6586180353705445
 trajectory,all cover,all,2016-Q3,38369,152,exploratory_interval,0.48916400879335364,0.4775981818985606,0.5004770962878162
 trajectory,all cover,all,2017-Q3,38369,152,exploratory_interval,0.5129460908526715,0.5022244977957594,0.5235779558503701
 trajectory,all cover,all,2018-Q3,38369,152,exploratory_interval,0.5132883538473892,0.5014025630362229,0.5246088953913188
@@ -419,3 +419,165 @@ CDR ref_1990_1994,agriculture,mapped flood extent,2018-Q3,344,34,exploratory_int
 CDR ref_1990_1994,agriculture,outside or unknown,2016-Q3,4564,122,exploratory_interval,0.9551474019651103,0.9455273161093337,0.9631223552369494
 CDR ref_1990_1994,agriculture,outside or unknown,2017-Q3,4564,122,exploratory_interval,0.9556570906887872,0.9415904406780385,0.9667886812424151
 CDR ref_1990_1994,agriculture,outside or unknown,2018-Q3,4564,122,exploratory_interval,0.9305841409675247,0.9056770127397927,0.9530520286664022
+CDR ref_1990_1999,forest,all,2016-Q3,853,95,exploratory_interval,0.9883451589567689,0.9823769406577065,0.9924497671896848
+CDR ref_1990_1999,forest,all,2017-Q3,853,95,exploratory_interval,0.9856288690415115,0.9750585719184411,0.9930554257789257
+CDR ref_1990_1999,forest,all,2018-Q3,853,95,exploratory_interval,0.9625448978964927,0.9432143038122597,0.9782239849256483
+CDR ref_1990_1999,forest,mapped flood extent,2016-Q3,50,15,exploratory_interval,0.9854939128832018,0.9695433268372797,0.9990510270529475
+CDR ref_1990_1999,forest,mapped flood extent,2017-Q3,50,15,exploratory_interval,0.9724511436357655,0.9433938382105632,0.9965917005840019
+CDR ref_1990_1999,forest,mapped flood extent,2018-Q3,50,15,exploratory_interval,0.9886344123115335,0.9801187961770633,0.9958592914524322
+CDR ref_1990_1999,forest,outside or unknown,2016-Q3,803,95,exploratory_interval,0.9885226960721841,0.9821750942399957,0.9931342167048938
+CDR ref_1990_1999,forest,outside or unknown,2017-Q3,803,95,exploratory_interval,0.9864493998886934,0.9747978051584962,0.9934413475716319
+CDR ref_1990_1999,forest,outside or unknown,2018-Q3,803,95,exploratory_interval,0.9609203951309234,0.9395915320705615,0.9767095240834152
+CDR ref_1990_1999,woody_wetland,all,2016-Q3,1604,110,exploratory_interval,0.9762812872591292,0.9689173339567109,0.9820365638353085
+CDR ref_1990_1999,woody_wetland,all,2017-Q3,1604,110,exploratory_interval,0.972935455863087,0.9628471593050124,0.9801000550963009
+CDR ref_1990_1999,woody_wetland,all,2018-Q3,1604,110,exploratory_interval,0.9664914992880473,0.9576188113825608,0.9738378309910664
+CDR ref_1990_1999,woody_wetland,mapped flood extent,2016-Q3,174,31,exploratory_interval,0.9673188175659652,0.9494631307648804,0.9803130947766615
+CDR ref_1990_1999,woody_wetland,mapped flood extent,2017-Q3,174,31,exploratory_interval,0.9186672593721096,0.892945688238342,0.9418400475397111
+CDR ref_1990_1999,woody_wetland,mapped flood extent,2018-Q3,174,31,exploratory_interval,0.9632503374457592,0.9390095386824377,0.9812012484755829
+CDR ref_1990_1999,woody_wetland,outside or unknown,2016-Q3,1430,107,exploratory_interval,0.9773718255294862,0.9690658740914176,0.9836589630945413
+CDR ref_1990_1999,woody_wetland,outside or unknown,2017-Q3,1430,107,exploratory_interval,0.9795387189326187,0.969825600180944,0.9857159443749279
+CDR ref_1990_1999,woody_wetland,outside or unknown,2018-Q3,1430,107,exploratory_interval,0.9668858784213047,0.9573714953242155,0.9743409111133657
+CDR ref_1990_1999,herbaceous_wetland,all,2016-Q3,667,75,exploratory_interval,0.8740174963632549,0.8270715585495908,0.9119561632481756
+CDR ref_1990_1999,herbaceous_wetland,all,2017-Q3,667,75,exploratory_interval,0.8871607210893457,0.8492047238926957,0.9161410707911105
+CDR ref_1990_1999,herbaceous_wetland,all,2018-Q3,667,75,exploratory_interval,0.884964031171111,0.8448467408895248,0.9206031158983111
+CDR ref_1990_1999,herbaceous_wetland,mapped flood extent,2016-Q3,145,22,exploratory_interval,0.9576572811628539,0.9379730066498795,0.9769917106709299
+CDR ref_1990_1999,herbaceous_wetland,mapped flood extent,2017-Q3,145,22,exploratory_interval,0.9117358250216537,0.8720639113037891,0.9474994204159463
+CDR ref_1990_1999,herbaceous_wetland,mapped flood extent,2018-Q3,145,22,exploratory_interval,0.9672008546949561,0.9446176135080332,0.9863488369163743
+CDR ref_1990_1999,herbaceous_wetland,outside or unknown,2016-Q3,522,69,exploratory_interval,0.8507842228078107,0.7969675724898431,0.8943845519150371
+CDR ref_1990_1999,herbaceous_wetland,outside or unknown,2017-Q3,522,69,exploratory_interval,0.8803343033303714,0.8345176643414559,0.9148129213798587
+CDR ref_1990_1999,herbaceous_wetland,outside or unknown,2018-Q3,522,69,exploratory_interval,0.8621204690811541,0.8144749894916139,0.9040045758688
+CDR ref_1990_1999,grassland,all,2016-Q3,5,5,insufficient_blocks_or_centers,1.0,,
+CDR ref_1990_1999,grassland,all,2017-Q3,5,5,insufficient_blocks_or_centers,0.9060047322428832,,
+CDR ref_1990_1999,grassland,all,2018-Q3,5,5,insufficient_blocks_or_centers,1.0,,
+CDR ref_1990_1999,grassland,mapped flood extent,2016-Q3,3,3,insufficient_blocks_or_centers,1.0,,
+CDR ref_1990_1999,grassland,mapped flood extent,2017-Q3,3,3,insufficient_blocks_or_centers,0.9792476509697202,,
+CDR ref_1990_1999,grassland,mapped flood extent,2018-Q3,3,3,insufficient_blocks_or_centers,1.0,,
+CDR ref_1990_1999,grassland,outside or unknown,2016-Q3,2,2,insufficient_blocks_or_centers,1.0,,
+CDR ref_1990_1999,grassland,outside or unknown,2017-Q3,2,2,insufficient_blocks_or_centers,0.7961403541526282,,
+CDR ref_1990_1999,grassland,outside or unknown,2018-Q3,2,2,insufficient_blocks_or_centers,1.0,,
+CDR ref_1990_1999,shrub,all,2016-Q3,6,4,insufficient_blocks_or_centers,1.0,,
+CDR ref_1990_1999,shrub,all,2017-Q3,6,4,insufficient_blocks_or_centers,1.0,,
+CDR ref_1990_1999,shrub,all,2018-Q3,6,4,insufficient_blocks_or_centers,0.9943223528871054,,
+CDR ref_1990_1999,shrub,mapped flood extent,2016-Q3,2,2,insufficient_blocks_or_centers,1.0,,
+CDR ref_1990_1999,shrub,mapped flood extent,2017-Q3,2,2,insufficient_blocks_or_centers,1.0,,
+CDR ref_1990_1999,shrub,mapped flood extent,2018-Q3,2,2,insufficient_blocks_or_centers,1.0,,
+CDR ref_1990_1999,shrub,outside or unknown,2016-Q3,4,3,insufficient_blocks_or_centers,1.0,,
+CDR ref_1990_1999,shrub,outside or unknown,2017-Q3,4,3,insufficient_blocks_or_centers,1.0,,
+CDR ref_1990_1999,shrub,outside or unknown,2018-Q3,4,3,insufficient_blocks_or_centers,0.9914835293306582,,
+CDR ref_1990_1999,agriculture,all,2016-Q3,5637,127,exploratory_interval,0.9626753253422283,0.9541300205844989,0.9696791739191798
+CDR ref_1990_1999,agriculture,all,2017-Q3,5637,127,exploratory_interval,0.9620086991088834,0.9514979758124302,0.9703678319713851
+CDR ref_1990_1999,agriculture,all,2018-Q3,5637,127,exploratory_interval,0.9430386321564451,0.9216501818146838,0.9607994873520055
+CDR ref_1990_1999,agriculture,mapped flood extent,2016-Q3,467,36,exploratory_interval,0.9650524470845211,0.9435128768759906,0.9779797821201172
+CDR ref_1990_1999,agriculture,mapped flood extent,2017-Q3,467,36,exploratory_interval,0.9417388167869722,0.920497814626029,0.958408847952711
+CDR ref_1990_1999,agriculture,mapped flood extent,2018-Q3,467,36,exploratory_interval,0.9598632247674644,0.9381582725681333,0.9785116288975184
+CDR ref_1990_1999,agriculture,outside or unknown,2016-Q3,5170,124,exploratory_interval,0.9624606027399748,0.954050209860644,0.9699827474735574
+CDR ref_1990_1999,agriculture,outside or unknown,2017-Q3,5170,124,exploratory_interval,0.963839653662913,0.9531669267199664,0.9726478667791012
+CDR ref_1990_1999,agriculture,outside or unknown,2018-Q3,5170,124,exploratory_interval,0.9415188865569586,0.9181631612422706,0.9622549562819117
+CDR ref_1990_2004,forest,all,2016-Q3,853,95,exploratory_interval,0.987073761217863,0.9806218808098721,0.9916378462726412
+CDR ref_1990_2004,forest,all,2017-Q3,853,95,exploratory_interval,0.984970518005227,0.9744672465363283,0.9920795100249086
+CDR ref_1990_2004,forest,all,2018-Q3,853,95,exploratory_interval,0.9596582066000527,0.9410776273743137,0.9752327279973715
+CDR ref_1990_2004,forest,mapped flood extent,2016-Q3,50,15,exploratory_interval,0.9914242684119451,0.9803246076735965,0.9993244805042621
+CDR ref_1990_2004,forest,mapped flood extent,2017-Q3,50,15,exploratory_interval,0.9779134623082437,0.9540783463175527,0.9951972485369062
+CDR ref_1990_2004,forest,mapped flood extent,2018-Q3,50,15,exploratory_interval,0.9889568648768774,0.982208648154394,0.9954822310675694
+CDR ref_1990_2004,forest,outside or unknown,2016-Q3,803,95,exploratory_interval,0.9868028703589538,0.9799960850573471,0.9912970283737318
+CDR ref_1990_2004,forest,outside or unknown,2017-Q3,803,95,exploratory_interval,0.9854099361681772,0.974059882230075,0.9927230669979394
+CDR ref_1990_2004,forest,outside or unknown,2018-Q3,803,95,exploratory_interval,0.9578338816762155,0.934772726128281,0.9737010001076387
+CDR ref_1990_2004,woody_wetland,all,2016-Q3,1604,110,exploratory_interval,0.9745240010125547,0.9661204430448532,0.9804043697590955
+CDR ref_1990_2004,woody_wetland,all,2017-Q3,1604,110,exploratory_interval,0.9720525675003427,0.9625204719461665,0.9791981771985847
+CDR ref_1990_2004,woody_wetland,all,2018-Q3,1604,110,exploratory_interval,0.9636868986182217,0.9547563085657969,0.9711961665340971
+CDR ref_1990_2004,woody_wetland,mapped flood extent,2016-Q3,174,31,exploratory_interval,0.9683788120992898,0.950974957258377,0.9800045228973552
+CDR ref_1990_2004,woody_wetland,mapped flood extent,2017-Q3,174,31,exploratory_interval,0.9190879152003854,0.8937352468967988,0.9402899782740085
+CDR ref_1990_2004,woody_wetland,mapped flood extent,2018-Q3,174,31,exploratory_interval,0.9636367894104384,0.9415752197746118,0.9808178913332024
+CDR ref_1990_2004,woody_wetland,outside or unknown,2016-Q3,1430,107,exploratory_interval,0.9752717372859169,0.9676149332171687,0.9816344694481827
+CDR ref_1990_2004,woody_wetland,outside or unknown,2017-Q3,1430,107,exploratory_interval,0.9784972175004774,0.9673944106604474,0.9856023394980732
+CDR ref_1990_2004,woody_wetland,outside or unknown,2018-Q3,1430,107,exploratory_interval,0.9636929958225254,0.9541294388997169,0.9715247202085566
+CDR ref_1990_2004,herbaceous_wetland,all,2016-Q3,673,75,exploratory_interval,0.8708039950082712,0.827258395809,0.9072555368099374
+CDR ref_1990_2004,herbaceous_wetland,all,2017-Q3,673,75,exploratory_interval,0.8852551156839457,0.8479821903115236,0.9154345097416383
+CDR ref_1990_2004,herbaceous_wetland,all,2018-Q3,673,75,exploratory_interval,0.8829112063259692,0.8417132666657695,0.9183198067796383
+CDR ref_1990_2004,herbaceous_wetland,mapped flood extent,2016-Q3,147,22,exploratory_interval,0.9552510969599258,0.9364948213595093,0.9735973040476062
+CDR ref_1990_2004,herbaceous_wetland,mapped flood extent,2017-Q3,147,22,exploratory_interval,0.9102767272241965,0.8702832727591759,0.9448607230361242
+CDR ref_1990_2004,herbaceous_wetland,mapped flood extent,2018-Q3,147,22,exploratory_interval,0.9654653556860134,0.941666233608969,0.9871265477313981
+CDR ref_1990_2004,herbaceous_wetland,outside or unknown,2016-Q3,526,69,exploratory_interval,0.8472037592917442,0.7956528307070436,0.8918166827829627
+CDR ref_1990_2004,herbaceous_wetland,outside or unknown,2017-Q3,526,69,exploratory_interval,0.8782623839417084,0.8382761144276907,0.9190486884405153
+CDR ref_1990_2004,herbaceous_wetland,outside or unknown,2018-Q3,526,69,exploratory_interval,0.8598399896797213,0.8089083081303359,0.9031400323942488
+CDR ref_1990_2004,grassland,all,2016-Q3,5,5,insufficient_blocks_or_centers,1.0,,
+CDR ref_1990_2004,grassland,all,2017-Q3,5,5,insufficient_blocks_or_centers,0.8977563232028108,,
+CDR ref_1990_2004,grassland,all,2018-Q3,5,5,insufficient_blocks_or_centers,1.0,,
+CDR ref_1990_2004,grassland,mapped flood extent,2016-Q3,3,3,insufficient_blocks_or_centers,1.0,,
+CDR ref_1990_2004,grassland,mapped flood extent,2017-Q3,3,3,insufficient_blocks_or_centers,0.9705741957393386,,
+CDR ref_1990_2004,grassland,mapped flood extent,2018-Q3,3,3,insufficient_blocks_or_centers,1.0,,
+CDR ref_1990_2004,grassland,outside or unknown,2016-Q3,2,2,insufficient_blocks_or_centers,1.0,,
+CDR ref_1990_2004,grassland,outside or unknown,2017-Q3,2,2,insufficient_blocks_or_centers,0.7885295143980193,,
+CDR ref_1990_2004,grassland,outside or unknown,2018-Q3,2,2,insufficient_blocks_or_centers,1.0,,
+CDR ref_1990_2004,shrub,all,2016-Q3,6,4,insufficient_blocks_or_centers,1.0,,
+CDR ref_1990_2004,shrub,all,2017-Q3,6,4,insufficient_blocks_or_centers,1.0,,
+CDR ref_1990_2004,shrub,all,2018-Q3,6,4,insufficient_blocks_or_centers,0.9927010939833528,,
+CDR ref_1990_2004,shrub,mapped flood extent,2016-Q3,2,2,insufficient_blocks_or_centers,1.0,,
+CDR ref_1990_2004,shrub,mapped flood extent,2017-Q3,2,2,insufficient_blocks_or_centers,1.0,,
+CDR ref_1990_2004,shrub,mapped flood extent,2018-Q3,2,2,insufficient_blocks_or_centers,1.0,,
+CDR ref_1990_2004,shrub,outside or unknown,2016-Q3,4,3,insufficient_blocks_or_centers,1.0,,
+CDR ref_1990_2004,shrub,outside or unknown,2017-Q3,4,3,insufficient_blocks_or_centers,1.0,,
+CDR ref_1990_2004,shrub,outside or unknown,2018-Q3,4,3,insufficient_blocks_or_centers,0.9890516409750292,,
+CDR ref_1990_2004,agriculture,all,2016-Q3,5643,127,exploratory_interval,0.962354633844553,0.954113103534854,0.969079038805845
+CDR ref_1990_2004,agriculture,all,2017-Q3,5643,127,exploratory_interval,0.9618312766821522,0.9522658165407051,0.9694483865782482
+CDR ref_1990_2004,agriculture,all,2018-Q3,5643,127,exploratory_interval,0.9419054339617635,0.9200102919650978,0.9596846270876628
+CDR ref_1990_2004,agriculture,mapped flood extent,2016-Q3,468,36,exploratory_interval,0.9649979560708638,0.9432430335925971,0.9782557905601684
+CDR ref_1990_2004,agriculture,mapped flood extent,2017-Q3,468,36,exploratory_interval,0.9390790485182221,0.9186711812708601,0.9552405098183597
+CDR ref_1990_2004,agriculture,mapped flood extent,2018-Q3,468,36,exploratory_interval,0.957528781307496,0.9298386363973994,0.9795515218923826
+CDR ref_1990_2004,agriculture,outside or unknown,2016-Q3,5175,124,exploratory_interval,0.962115585573652,0.9534450750459479,0.9694126073544244
+CDR ref_1990_2004,agriculture,outside or unknown,2017-Q3,5175,124,exploratory_interval,0.9638888694900207,0.9541834510600653,0.9718944235144954
+CDR ref_1990_2004,agriculture,outside or unknown,2018-Q3,5175,124,exploratory_interval,0.940492539940932,0.9155408139226727,0.9606559097826416
+CDR baseline,forest,all,2016-Q3,854,96,exploratory_interval,0.9883077148011832,0.9814053971181117,0.9926803199081663
+CDR baseline,forest,all,2017-Q3,854,96,exploratory_interval,0.985402905482463,0.9749251208804581,0.9927444665162248
+CDR baseline,forest,all,2018-Q3,854,96,exploratory_interval,0.959064483366949,0.9366253832555504,0.9745302946675878
+CDR baseline,forest,mapped flood extent,2016-Q3,50,15,exploratory_interval,0.9934791989349497,0.9816682989065899,0.9998824609162279
+CDR baseline,forest,mapped flood extent,2017-Q3,50,15,exploratory_interval,0.9798772727443668,0.9598199714407889,0.9955021905456443
+CDR baseline,forest,mapped flood extent,2018-Q3,50,15,exploratory_interval,0.9878951236220678,0.9812284983671169,0.994496431365959
+CDR baseline,forest,outside or unknown,2016-Q3,804,96,exploratory_interval,0.9879861050913719,0.9814529888766338,0.9927401605506238
+CDR baseline,forest,outside or unknown,2017-Q3,804,96,exploratory_interval,0.9857465393592102,0.973408274299763,0.9930930681596566
+CDR baseline,forest,outside or unknown,2018-Q3,804,96,exploratory_interval,0.9572715331023274,0.935632513021658,0.9732152631131206
+CDR baseline,woody_wetland,all,2016-Q3,1605,111,exploratory_interval,0.9787371905690158,0.9722781156910902,0.9843029009160977
+CDR baseline,woody_wetland,all,2017-Q3,1605,111,exploratory_interval,0.9757363741599503,0.9667944789769191,0.9824373670154412
+CDR baseline,woody_wetland,all,2018-Q3,1605,111,exploratory_interval,0.9662751362475226,0.9567702177047526,0.974170702479105
+CDR baseline,woody_wetland,mapped flood extent,2016-Q3,174,31,exploratory_interval,0.9753387209662358,0.9601781753619069,0.9859321139278449
+CDR baseline,woody_wetland,mapped flood extent,2017-Q3,174,31,exploratory_interval,0.9262369656117057,0.9013976352829506,0.9468155017770109
+CDR baseline,woody_wetland,mapped flood extent,2018-Q3,174,31,exploratory_interval,0.9677434018480151,0.9477400179439289,0.9846668753418227
+CDR baseline,woody_wetland,outside or unknown,2016-Q3,1431,108,exploratory_interval,0.9791504216737565,0.9720393138390828,0.9852259404105106
+CDR baseline,woody_wetland,outside or unknown,2017-Q3,1431,108,exploratory_interval,0.9817551701679131,0.9730117275448665,0.9879215931362028
+CDR baseline,woody_wetland,outside or unknown,2018-Q3,1431,108,exploratory_interval,0.9660966050005027,0.9564428845213471,0.9737726502529795
+CDR baseline,herbaceous_wetland,all,2016-Q3,674,75,exploratory_interval,0.8921517473020029,0.8536872456658199,0.9230209988227138
+CDR baseline,herbaceous_wetland,all,2017-Q3,674,75,exploratory_interval,0.9045897416339851,0.8745663378623907,0.9319340933227389
+CDR baseline,herbaceous_wetland,all,2018-Q3,674,75,exploratory_interval,0.8995468639751079,0.8628676176405877,0.9299086189845392
+CDR baseline,herbaceous_wetland,mapped flood extent,2016-Q3,148,22,exploratory_interval,0.9635365891125222,0.9466934925190317,0.9806243851314169
+CDR baseline,herbaceous_wetland,mapped flood extent,2017-Q3,148,22,exploratory_interval,0.9116048621855757,0.866920233512212,0.9551712261085813
+CDR baseline,herbaceous_wetland,mapped flood extent,2018-Q3,148,22,exploratory_interval,0.9695126352559416,0.9431250869936648,0.991267932214963
+CDR baseline,herbaceous_wetland,outside or unknown,2016-Q3,526,69,exploratory_interval,0.8720662785036057,0.8247157474410776,0.9135321263746065
+CDR baseline,herbaceous_wetland,outside or unknown,2017-Q3,526,69,exploratory_interval,0.9026159054331573,0.8606237245793582,0.9338630728581362
+CDR baseline,herbaceous_wetland,outside or unknown,2018-Q3,526,69,exploratory_interval,0.8798606773789797,0.8362498803145305,0.9178590576525543
+CDR baseline,grassland,all,2016-Q3,6,6,insufficient_blocks_or_centers,1.0,,
+CDR baseline,grassland,all,2017-Q3,6,6,insufficient_blocks_or_centers,0.9259000949123782,,
+CDR baseline,grassland,all,2018-Q3,6,6,insufficient_blocks_or_centers,1.0,,
+CDR baseline,grassland,mapped flood extent,2016-Q3,3,3,insufficient_blocks_or_centers,1.0,,
+CDR baseline,grassland,mapped flood extent,2017-Q3,3,3,insufficient_blocks_or_centers,0.9838751265766481,,
+CDR baseline,grassland,mapped flood extent,2018-Q3,3,3,insufficient_blocks_or_centers,1.0,,
+CDR baseline,grassland,outside or unknown,2016-Q3,3,3,insufficient_blocks_or_centers,1.0,,
+CDR baseline,grassland,outside or unknown,2017-Q3,3,3,insufficient_blocks_or_centers,0.867925063248108,,
+CDR baseline,grassland,outside or unknown,2018-Q3,3,3,insufficient_blocks_or_centers,1.0,,
+CDR baseline,shrub,all,2016-Q3,6,4,insufficient_blocks_or_centers,1.0,,
+CDR baseline,shrub,all,2017-Q3,6,4,insufficient_blocks_or_centers,1.0,,
+CDR baseline,shrub,all,2018-Q3,6,4,insufficient_blocks_or_centers,0.9908840212027951,,
+CDR baseline,shrub,mapped flood extent,2016-Q3,2,2,insufficient_blocks_or_centers,1.0,,
+CDR baseline,shrub,mapped flood extent,2017-Q3,2,2,insufficient_blocks_or_centers,1.0,,
+CDR baseline,shrub,mapped flood extent,2018-Q3,2,2,insufficient_blocks_or_centers,1.0,,
+CDR baseline,shrub,outside or unknown,2016-Q3,4,3,insufficient_blocks_or_centers,1.0,,
+CDR baseline,shrub,outside or unknown,2017-Q3,4,3,insufficient_blocks_or_centers,1.0,,
+CDR baseline,shrub,outside or unknown,2018-Q3,4,3,insufficient_blocks_or_centers,0.9863260318041926,,
+CDR baseline,agriculture,all,2016-Q3,5650,128,exploratory_interval,0.9673757371028381,0.9598301258598944,0.9736013743502824
+CDR baseline,agriculture,all,2017-Q3,5650,128,exploratory_interval,0.9655772646128481,0.9565410376015362,0.9735501134576373
+CDR baseline,agriculture,all,2018-Q3,5650,128,exploratory_interval,0.9441988894391576,0.9229620709466108,0.9610620325525145
+CDR baseline,agriculture,mapped flood extent,2016-Q3,468,36,exploratory_interval,0.9686556005213103,0.9488151351546258,0.9806914707251355
+CDR baseline,agriculture,mapped flood extent,2017-Q3,468,36,exploratory_interval,0.9404965859393624,0.9204706804483008,0.9568817349886158
+CDR baseline,agriculture,mapped flood extent,2018-Q3,468,36,exploratory_interval,0.9574730012996829,0.9310003180179569,0.9809570905520238
+CDR baseline,agriculture,outside or unknown,2016-Q3,5182,125,exploratory_interval,0.9672601492834934,0.9597370322275565,0.9735794911522375
+CDR baseline,agriculture,outside or unknown,2017-Q3,5182,125,exploratory_interval,0.9678423664305231,0.9579023604250696,0.9760993919846757
+CDR baseline,agriculture,outside or unknown,2018-Q3,5182,125,exploratory_interval,0.943000069610766,0.919942842824403,0.9613785897401841
